@@ -1,6 +1,7 @@
 <ul>
 
   <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/Home">General</a>
+  </li>
 
   <li>Quests
     <ul>
