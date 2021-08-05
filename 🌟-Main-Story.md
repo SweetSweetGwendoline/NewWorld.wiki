@@ -1,4 +1,4 @@
-[Main Story](https://nwdb.info/db/quests/main-story/page/1?sort=level_asc)
+## [Main Story](https://nwdb.info/db/quests/main-story/page/1?sort=level_asc)
 
 | Level | Azoth Staff | Quest Reward
 |:---:|---|---|
