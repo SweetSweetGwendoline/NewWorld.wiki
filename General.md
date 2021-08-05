@@ -1,5 +1,3 @@
-# General
-
 ## [🗺️ Map](https://www.newworld-map.com/)
 https://www.newworld-map.com/
 
