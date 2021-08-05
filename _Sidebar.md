@@ -1,5 +1,14 @@
 <ul>
+
   <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/Home">General</a>
+
+  <li>Quests
+    <ul>
+      <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%F0%9F%8C%9F-Main-Story">🌟 Main Story</a></li>
+      <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%E2%AD%90-Side-Quests">⭐ Side Quests</a></li>
+    </ul>
+  </li>
+
   <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/Crafting">Crafting</a>
     <ul>
       <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%E2%9A%99%EF%B8%8F-Engineering">⚙️ Engineering</a></li>
@@ -21,6 +30,7 @@
       <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%F0%9F%9A%A9-Open-World-Elite-Areas">🚩 Open World Elite Areas</a></li>
     </ul>
   </li>
+
 </ul>
 
 
