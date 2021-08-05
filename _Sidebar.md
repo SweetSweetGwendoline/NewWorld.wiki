@@ -10,8 +10,8 @@
 
   <li>Ingredients
     <ul>
-      <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%E2%9A%99%EF%B8%8F-Engineering">🌿 Herb Plants</a></li>
-      <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%F0%9F%9B%A1%EF%B8%8F-Armoring">📦 Provision Crates</a></li>
+      <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%F0%9F%8C%BF-Herb-Plants">🌿 Herb Plants</a></li>
+      <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%F0%9F%93%A6-Provision-Crates">📦 Provision Crates</a></li>
     </ul>
   </li>
 </ul>
