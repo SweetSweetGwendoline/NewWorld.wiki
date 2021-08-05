@@ -1,6 +1,9 @@
 <ul>
 
   <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/Home">General</a>
+    <ul>
+      <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%F0%9F%9B%A1%EF%B8%8F-Item-Affixes">🛡️ Item Affixes</a></li>
+    </ul>
   </li>
 
   <li>Quests
@@ -29,6 +32,13 @@
     <ul>
       <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%F0%9F%8F%B0-Instanced-Expeditions">🏰 Instanced Expeditions</a></li>
       <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%F0%9F%9A%A9-Open-World-Elite-Areas">🚩 Open World Elite Areas</a></li>
+    </ul>
+  </li>
+
+  <li>Factions
+    <ul>
+      <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F-Faction-Ranks">🏴‍☠️ Faction Ranks</a></li>
+      <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%F0%9F%9B%A1%EF%B8%8F-Faction-Gear">🛡️ Faction Gear</a></li>
     </ul>
   </li>
 
