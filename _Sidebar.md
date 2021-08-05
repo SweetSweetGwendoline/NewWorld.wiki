@@ -25,6 +25,8 @@
     <ul>
       <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%F0%9F%8C%BF-Herb-Plants">🌿 Herb Plants</a></li>
       <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%F0%9F%93%A6-Provision-Crates">📦 Provision Crates</a></li>
+      <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%F0%9F%8E%A8-Pigments">🎨 Pigments</a></li>
+      <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%F0%9F%92%8E-Gems">💎 Gems</a></li>
     </ul>
   </li>
 
