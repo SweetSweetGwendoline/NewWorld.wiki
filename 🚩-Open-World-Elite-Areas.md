@@ -1,6 +1,6 @@
 |   | Level | Expedition | Region |
 |:---:|:---:|:---:|:---:|
-| <img src="https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/fort_elite.png" alt="Deadman's Cove" width="40px"/> | `25` | [Deadman's Cove](<a href="https://www.newworld-map.com/#/?lat=6861.999&lng=2155.9941">) | Cutlass Keys |
+| <img src="https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/fort_elite.png" alt="Deadman's Cove" width="40px"/> | `25` | [Deadman's Cove](https://www.newworld-map.com/#/?lat=6861.999&lng=2155.9941) | Cutlass Keys |
 | <img src="https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/abandoned_village_elite.png" alt="Brightwood Isle" width="40px"/> | `34` | <a href="https://www.newworld-map.com/#/?lat=9598.719&lng=5480.1777">Brightwood Isle</a> | Brightwood |
 | <img src="https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/cave_elite.png" alt="Stone Skull Fort" width="40px"/> | `40` | **Stone Skull Fort** | Cutlass Keys |
 | <img src="https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/abandoned_village_elite.png" alt="Periville" width="40px"/> | `40` | **Periville** | Weaver's Fen |
