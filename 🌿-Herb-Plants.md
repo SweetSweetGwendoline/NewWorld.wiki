@@ -13,6 +13,6 @@
 | [Peppercorn](https://nwdb.info/db/item/PeppercornT1) | Monarch's Bluffs | Cutlass Keys | Mourningdale |
 | [Paprika](https://nwdb.info/db/item/PaprikaT1) | Monarch's Bluffs | Brightwood | Shattered Mountain |
 | [Oregano](https://nwdb.info/db/item/OreganoT1) | Monarch's Bluffs | Restless Shore | Shattered Mountain |
-| [Rosemary](https://nwdb.info/db/item/RosemaryT1) | Weaver's Fen | Restless Shore | Great Cleav |
+| [Rosemary](https://nwdb.info/db/item/RosemaryT1) | Weaver's Fen | Restless Shore | Great Cleave |
 | [Parsley](https://nwdb.info/db/item/ParsleyT1) | Cutlass Keys | Edengrove | Mourningdale |
 | [Tarragon](https://nwdb.info/db/item/TarragonT1) | Brightwood | Reekwater | Brimstone Sands |
