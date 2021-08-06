@@ -1,6 +1,7 @@
 ## [🗺️ Map](https://www.newworld-map.com/)
 https://www.newworld-map.com/
 
+<!--
 **Recommended Filter**
 - Hide All
 
@@ -18,6 +19,7 @@ https://www.newworld-map.com/
 
 **🐙 Monsters**
 - Named
+-->
 
 ## 🗺️ Region Level
 ![Region Level](https://i.redd.it/ianptacqkwc71.png)
