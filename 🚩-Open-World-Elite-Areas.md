@@ -1,7 +1,7 @@
 |   | Level | Expedition | Region |
 |:---:|:---:|:---:|:---:|
-| <img src="https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/fort_elite.png" alt="Deadman's Cove" width="40px"/> | `25` | [Deadman's Cove](https://www.newworld-map.com/#/?lat=6861.999&lng=2155.9941) | Cutlass Keys |
-| <img src="https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/abandoned_village_elite.png" alt="Brightwood Isle" width="40px"/> | `34` | [Brightwood Isle](https://www.newworld-map.com/#/?lat=9598.719&lng=5480.1777) | Brightwood |
+| <img src="https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/fort_elite.png" alt="Deadman's Cove" width="40px"/> | `25` | [Deadman's Cove] | Cutlass Keys |
+| <img src="https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/abandoned_village_elite.png" alt="Brightwood Isle" width="40px"/> | `34` | [Brightwood Isle] | Brightwood |
 | <img src="https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/cave_elite.png" alt="Stone Skull Fort" width="40px"/> | `40` | **Stone Skull Fort** | Cutlass Keys |
 | <img src="https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/abandoned_village_elite.png" alt="Periville" width="40px"/> | `40` | **Periville** | Weaver's Fen |
 | <img src="https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/ancient_lighthouse_elite.png" alt="Eridanus" width="40px"/> | `46` | **Eridanus** | Restless Shore |
@@ -24,3 +24,6 @@
 | <img src="https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/damnedcapitalcity_elite.png" alt="Opulence" width="40px"/> | `63`-`65` | **Opulence** | Shattered Mountain |
 | <img src="https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/abandonedcity_elite.png" alt="Upper Harrow" width="40px"/> | `63`-`65` | **Upper Harrow** | Shattered Mountain |
 | <img src="https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/graveyard_elite.png" alt="Myrkgard Cathedral" width="40px"/> | `63`-`65` | **Myrkgard Cathedral** | Shattered Mountain |
+
+[Deadman's Cove]: https://www.newworld-map.com/#/?lat=6861.999&lng=2155.9941
+[Brightwood Isle]: https://www.newworld-map.com/#/?lat=9598.719&lng=5480.1777
