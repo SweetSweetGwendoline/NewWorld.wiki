@@ -28,7 +28,6 @@
 | ![graveyard_elite] | `63`-`65` | [Myrkgard Cathedral] | Shattered Mountain |
 
 <!-- Icons -->
-
 [fort_elite]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/fort_elite.png
 [abandoned_village_elite]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/abandoned_village_elite.png
 [cave_elite]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/cave_elite.png
