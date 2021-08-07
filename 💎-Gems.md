@@ -11,12 +11,12 @@
 |  |  |  |  |
 | ![diamondcutt4] | [Cut Pristine Diamond] | [Rally IV]<br/>*+15% damage and outgoing healing while at full health.* | [Wilderness Ward IV]<br/>*1.9% Physical and 0.63% Elemental Damage Absorption.* |
 | ![carneliancutt4] | [Cut Pristine Carnelian] | [Taunting IV]<br/>*Taunts are active. You generate +300% more threat.* | [Calming IV]<br/>*You generate 10% less threat.* |
-| ![emeraldcutt4] | [Cut Pristine Emerald] |  |  |
-| ![jaspercutt4] | [Cut Pristine Jasper] |  |  |
-| ![malachitecutt4] | [Cut Pristine Malachite] |  |  |
-| ![moonstonecutt4] | [Cut Pristine Moonstone] |  |  |
-| ![onyxcutt4] | [Cut Pristine Onyx] |  |  |
-| ![opalcutt4] | [Cut Pristine Opal] |  |  |
+| ![emeraldcutt4] | [Cut Pristine Emerald] | [Opportunist IV] | [Thrust Ward IV] |
+| ![jaspercutt4] | [Cut Pristine Jasper] | [Retaliate IV] | [Strike Ward IV] |
+| ![malachitecutt4] | [Cut Pristine Malachite] | [Cruel IV] | [Spectral Ward IV] |
+| ![moonstonecutt4] | [Cut Pristine Moonstone] | [Exhilarate IV] | [Slash Ward IV] |
+| ![onyxcutt4] | [Cut Pristine Onyx] | [Brash IV] | [Physical Ward IV] |
+| ![opalcutt4] | [Cut Pristine Opal] | [Gambit IV] | [Elemental Ward IV] |
 
 <!-- Gems -->
 [Cut Pristine Amber]: https://nwdb.info/db/item/AmberCutT4
@@ -70,3 +70,15 @@
 [Wilderness Ward IV]: https://nwdb.info/db/perk/PerkID_Gem_WildernessWard4
 [Taunting IV]: https://nwdb.info/db/perk/PerkID_Gem_ThreatAdd4
 [Calming IV]: https://nwdb.info/db/perk/PerkID_Gem_ThreatSub4
+[Opportunist IV]: https://nwdb.info/db/perk/perkid_gem_opportunistgem4
+[Thrust Ward IV]: https://nwdb.info/db/perk/perkid_gem_thrustward4
+[Retaliate IV]: https://nwdb.info/db/perk/perkid_gem_retaliategem4
+[Strike Ward IV]: https://nwdb.info/db/perk/perkid_gem_strikeward4
+[Cruel IV]: https://nwdb.info/db/perk/perkid_gem_cruelgem4
+[Spectral Ward IV]: https://nwdb.info/db/perk/perkid_gem_spectralward4
+[Exhilarate IV]: https://nwdb.info/db/perk/perkid_gem_exhilarategem4
+[Slash Ward IV]: https://nwdb.info/db/perk/perkid_gem_slashward4
+[Brash IV]: https://nwdb.info/db/perk/perkid_gem_brashgem4
+[Physical Ward IV]: https://nwdb.info/db/perk/perkid_gem_physicalward4
+[Gambit IV]: https://nwdb.info/db/perk/perkid_gem_gambitgem4
+[Elemental Ward IV]: https://nwdb.info/db/perk/perkid_gem_elementalward4
