@@ -11,12 +11,12 @@
 |  |  |  |  |
 | ![diamondcutt4] | [Cut Pristine Diamond] | [Rally IV]<br/>*+15% damage and outgoing healing while at full health.* | [Wilderness Ward IV]<br/>*1.9% Physical and 0.63% Elemental Damage Absorption.* |
 | ![carneliancutt4] | [Cut Pristine Carnelian] | [Taunting IV]<br/>*Taunts are active. You generate +300% more threat.* | [Calming IV]<br/>*You generate 10% less threat.* |
-| ![emeraldcutt4] | [Cut Pristine Emerald] | [Opportunist IV] | [Thrust Ward IV] |
-| ![jaspercutt4] | [Cut Pristine Jasper] | [Retaliate IV] | [Strike Ward IV] |
-| ![malachitecutt4] | [Cut Pristine Malachite] | [Cruel IV] | [Spectral Ward IV] |
-| ![moonstonecutt4] | [Cut Pristine Moonstone] | [Exhilarate IV] | [Slash Ward IV] |
-| ![onyxcutt4] | [Cut Pristine Onyx] | [Brash IV] | [Physical Ward IV] |
-| ![opalcutt4] | [Cut Pristine Opal] | [Gambit IV] | [Elemental Ward IV] |
+| ![emeraldcutt4] | [Cut Pristine Emerald] | [Opportunist IV]<br/>*+20% damage against targets with less than 30% Health.* | [Thrust Ward IV]<br/>*+3.8% Thrust Damage Absorption.* |
+| ![jaspercutt4] | [Cut Pristine Jasper] | [Retaliate IV]<br/>*+15% damage after receiving 3 hits.* | [Strike Ward IV]<br/>*+3.8% Strike Damage Absorption.*  |
+| ![malachitecutt4] | [Cut Pristine Malachite] | [Cruel IV]<br/>*+12% damage against targets with an active Crowd Control status effect (Slow, Stun, Root.)*  | [Spectral Ward IV]<br/>*1.9% Elemental and 0.63% Physical Damage Absorption.*  |
+| ![moonstonecutt4] | [Cut Pristine Moonstone] | [Exhilarate IV]<br/>*+24% damage when player is below 30% Health.*  | [Slash Ward IV]<br/>*+3.8% Slash Damage Absorption.*  |
+| ![onyxcutt4] | [Cut Pristine Onyx] | [Brash IV]<br/>*+30% damage against targets with full Health.*  | [Physical Ward IV]<br/>*2.5% Physical Damage Absorption.*  |
+| ![opalcutt4] | [Cut Pristine Opal] | [Gambit IV]<br/>*+15% damage while your stamina is not full.*  | [Elemental Ward IV]<br/>*2.5% Elemental Damage Absorption.*  |
 
 <!-- Gems -->
 [Cut Pristine Amber]: https://nwdb.info/db/item/AmberCutT4
