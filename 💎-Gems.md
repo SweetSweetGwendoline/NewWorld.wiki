@@ -9,12 +9,15 @@
 | ![sapphirecutt4] | [Cut Pristine Sapphire] | [Empowered IV]<br/>*50% of damage is converted to Arcane.<br/>Damage scales off base weapon stat or INT, whichever is higher.* | [Arcane Ward IV]<br/>*+3.8% Arcane Damage Absorption.* |
 | ![topazcutt4] | [Cut Pristine Topaz] | [Electrified IV]<br/>*50% of damage is converted to Lightning.<br/>Damage scales off base weapon stat or INT, whichever is higher.* | [Lightning Ward IV]<br/>*+3.8% Lightning Damage Absorption.* |
 |  |  |  |  |
-| ![diamondcutt4] | [Cut Pristine Diamond] | [Rally IV]<br/>*+15% damage and outgoing healing while at full health.* | [Wilderness Ward IV]<br/>*1.9% Physical and 0.63% Elemental Damage Absorption.* |
 | ![carneliancutt4] | [Cut Pristine Carnelian] | [Taunting IV]<br/>*Taunts are active. You generate +300% more threat.* | [Calming IV]<br/>*You generate 10% less threat.* |
+|  |  |  |  |
+| ![diamondcutt4] | [Cut Pristine Diamond] | [Rally IV]<br/>*+15% damage and outgoing healing while at full health.* | [Wilderness Ward IV]<br/>*1.9% Physical and 0.63% Elemental Damage Absorption.* |
+| ![malachitecutt4] | [Cut Pristine Malachite] | [Cruel IV]<br/>*+12% damage against targets with an active Crowd Control status effect (Slow, Stun, Root.)*  | [Spectral Ward IV]<br/>*1.9% Elemental and 0.63% Physical Damage Absorption.*  |
+|  |  |  |  |
 | ![emeraldcutt4] | [Cut Pristine Emerald] | [Opportunist IV]<br/>*+20% damage against targets with less than 30% Health.* | [Thrust Ward IV]<br/>*+3.8% Thrust Damage Absorption.* |
 | ![jaspercutt4] | [Cut Pristine Jasper] | [Retaliate IV]<br/>*+15% damage after receiving 3 hits.* | [Strike Ward IV]<br/>*+3.8% Strike Damage Absorption.*  |
-| ![malachitecutt4] | [Cut Pristine Malachite] | [Cruel IV]<br/>*+12% damage against targets with an active Crowd Control status effect (Slow, Stun, Root.)*  | [Spectral Ward IV]<br/>*1.9% Elemental and 0.63% Physical Damage Absorption.*  |
 | ![moonstonecutt4] | [Cut Pristine Moonstone] | [Exhilarate IV]<br/>*+24% damage when player is below 30% Health.*  | [Slash Ward IV]<br/>*+3.8% Slash Damage Absorption.*  |
+|  |  |  |  |
 | ![onyxcutt4] | [Cut Pristine Onyx] | [Brash IV]<br/>*+30% damage against targets with full Health.*  | [Physical Ward IV]<br/>*2.5% Physical Damage Absorption.*  |
 | ![opalcutt4] | [Cut Pristine Opal] | [Gambit IV]<br/>*+15% damage while your stamina is not full.*  | [Elemental Ward IV]<br/>*2.5% Elemental Damage Absorption.*  |
 
@@ -25,11 +28,11 @@
 [Cut Pristine Ruby]: https://nwdb.info/db/item/RubyCutT4
 [Cut Pristine Sapphire]: https://nwdb.info/db/item/SapphireCutT4
 [Cut Pristine Topaz]: https://nwdb.info/db/item/TopazCutT4
-[Cut Pristine Diamond]: https://nwdb.info/db/item/DiamondCutT4
 [Cut Pristine Carnelian]: https://nwdb.info/db/item/CarnelianCutT4
+[Cut Pristine Diamond]: https://nwdb.info/db/item/DiamondCutT4
+[Cut Pristine Malachite]: https://nwdb.info/db/item/malachitecutt4
 [Cut Pristine Emerald]: https://nwdb.info/db/item/emeraldcutt4
 [Cut Pristine Jasper]: https://nwdb.info/db/item/jaspercutt4
-[Cut Pristine Malachite]: https://nwdb.info/db/item/malachitecutt4
 [Cut Pristine Moonstone]: https://nwdb.info/db/item/moonstonecutt4
 [Cut Pristine Onyx]: https://nwdb.info/db/item/onyxcutt4
 [Cut Pristine Opal]: https://nwdb.info/db/item/opalcutt4
@@ -42,11 +45,11 @@
 [rubycutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/rubycutt4.png
 [sapphirecutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/sapphirecutt4.png
 [topazcutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/topazcutt4.png
-[diamondcutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/diamondcutt4.png
 [carneliancutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/carneliancutt4.png
+[diamondcutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/diamondcutt4.png
+[malachitecutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/malachitecutt4.png
 [emeraldcutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/emeraldcutt4.png
 [jaspercutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/jaspercutt4.png
-[malachitecutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/malachitecutt4.png
 [moonstonecutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/moonstonecutt4.png
 [onyxcutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/onyxcutt4.png
 [opalcutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/opalcutt4.png
@@ -65,17 +68,16 @@
 [Arcane Ward IV]: https://nwdb.info/db/perk/PerkID_Gem_ArcaneWard4
 [Electrified IV]: https://nwdb.info/db/perk/PerkID_Gem_LightningDMG4
 [Lightning Ward IV]: https://nwdb.info/db/perk/PerkID_Gem_LightningWard4
-
-[Rally IV]: https://nwdb.info/db/perk/PerkID_Gem_RallyGem4
-[Wilderness Ward IV]: https://nwdb.info/db/perk/PerkID_Gem_WildernessWard4
 [Taunting IV]: https://nwdb.info/db/perk/PerkID_Gem_ThreatAdd4
 [Calming IV]: https://nwdb.info/db/perk/PerkID_Gem_ThreatSub4
+[Rally IV]: https://nwdb.info/db/perk/PerkID_Gem_RallyGem4
+[Wilderness Ward IV]: https://nwdb.info/db/perk/PerkID_Gem_WildernessWard4
+[Cruel IV]: https://nwdb.info/db/perk/perkid_gem_cruelgem4
+[Spectral Ward IV]: https://nwdb.info/db/perk/perkid_gem_spectralward4
 [Opportunist IV]: https://nwdb.info/db/perk/perkid_gem_opportunistgem4
 [Thrust Ward IV]: https://nwdb.info/db/perk/perkid_gem_thrustward4
 [Retaliate IV]: https://nwdb.info/db/perk/perkid_gem_retaliategem4
 [Strike Ward IV]: https://nwdb.info/db/perk/perkid_gem_strikeward4
-[Cruel IV]: https://nwdb.info/db/perk/perkid_gem_cruelgem4
-[Spectral Ward IV]: https://nwdb.info/db/perk/perkid_gem_spectralward4
 [Exhilarate IV]: https://nwdb.info/db/perk/perkid_gem_exhilarategem4
 [Slash Ward IV]: https://nwdb.info/db/perk/perkid_gem_slashward4
 [Brash IV]: https://nwdb.info/db/perk/perkid_gem_brashgem4
