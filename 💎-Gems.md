@@ -1,6 +1,6 @@
 > Weapon damage scaling can be changed with gems
 
-|   | Gem | Weapon | Armor |
+| Icon | Gem | Weapon | Armor |
 |---|:---|:---|:---|
 | ![ambercutt4] | [Cut Pristine Amber] | [Arboreal IV]<br/>*50% of damage is converted to Nature.<br/>Damage scales off base weapon stat or FOC, whichever is higher.* | [Nature Ward IV]<br/>*+3.8% Nature Damage Absorption.* |
 | ![amethystcutt4] | [Cut Pristine Amethyst] | [Abyssal IV]<br/>*50% of damage is converted to Void.<br/>Damage scales off base weapon stat or INT, whichever is higher.* | [Abyssal Ward IV]<br/>*+6% Void Damage Absorption.* |
