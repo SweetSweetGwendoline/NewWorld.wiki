@@ -8,16 +8,12 @@
 | ![rubycutt4] | [Cut Pristine Ruby] | [Ignited IV]<br/>*50% of damage is converted to Fire.<br/>Damage scales off base weapon stat or INT, whichever is higher.* | [Fire Ward IV]<br/>*+3.8% Fire Damage Absorption.* |
 | ![sapphirecutt4] | [Cut Pristine Sapphire] | [Empowered IV]<br/>*50% of damage is converted to Arcane.<br/>Damage scales off base weapon stat or INT, whichever is higher.* | [Arcane Ward IV]<br/>*+3.8% Arcane Damage Absorption.* |
 | ![topazcutt4] | [Cut Pristine Topaz] | [Electrified IV]<br/>*50% of damage is converted to Lightning.<br/>Damage scales off base weapon stat or INT, whichever is higher.* | [Lightning Ward IV]<br/>*+3.8% Lightning Damage Absorption.* |
-|  |  |  |  |
 | ![carneliancutt4] | [Cut Pristine Carnelian] | [Taunting IV]<br/>*Taunts are active. You generate +300% more threat.* | [Calming IV]<br/>*You generate 10% less threat.* |
-|  |  |  |  |
 | ![diamondcutt4] | [Cut Pristine Diamond] | [Rally IV]<br/>*+15% damage and outgoing healing while at full health.* | [Wilderness Ward IV]<br/>*1.9% Physical and 0.63% Elemental Damage Absorption.* |
 | ![malachitecutt4] | [Cut Pristine Malachite] | [Cruel IV]<br/>*+12% damage against targets with an active Crowd Control status effect (Slow, Stun, Root.)*  | [Spectral Ward IV]<br/>*1.9% Elemental and 0.63% Physical Damage Absorption.*  |
-|  |  |  |  |
 | ![emeraldcutt4] | [Cut Pristine Emerald] | [Opportunist IV]<br/>*+20% damage against targets with less than 30% Health.* | [Thrust Ward IV]<br/>*+3.8% Thrust Damage Absorption.* |
 | ![jaspercutt4] | [Cut Pristine Jasper] | [Retaliate IV]<br/>*+15% damage after receiving 3 hits.* | [Strike Ward IV]<br/>*+3.8% Strike Damage Absorption.*  |
 | ![moonstonecutt4] | [Cut Pristine Moonstone] | [Exhilarate IV]<br/>*+24% damage when player is below 30% Health.*  | [Slash Ward IV]<br/>*+3.8% Slash Damage Absorption.*  |
-|  |  |  |  |
 | ![onyxcutt4] | [Cut Pristine Onyx] | [Brash IV]<br/>*+30% damage against targets with full Health.*  | [Physical Ward IV]<br/>*2.5% Physical Damage Absorption.*  |
 | ![opalcutt4] | [Cut Pristine Opal] | [Gambit IV]<br/>*+15% damage while your stamina is not full.*  | [Elemental Ward IV]<br/>*2.5% Elemental Damage Absorption.*  |
 
