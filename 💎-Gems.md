@@ -11,8 +11,12 @@
 |  |  |  |  |
 | ![diamondcutt4] | [Cut Pristine Diamond] | [Rally IV]<br/>*+15% damage and outgoing healing while at full health.* | [Wilderness Ward IV]<br/>*1.9% Physical and 0.63% Elemental Damage Absorption.* |
 | ![carneliancutt4] | [Cut Pristine Carnelian] | [Taunting IV]<br/>*Taunts are active. You generate +300% more threat.* | [Calming IV]<br/>*You generate 10% less threat.* |
-
-
+| ![emeraldcutt4] | [Cut Pristine Emerald] |  |  |
+| ![jaspercutt4] | [Cut Pristine Jasper] |  |  |
+| ![malachitecutt4] | [Cut Pristine Malachite] |  |  |
+| ![moonstonecutt4] | [Cut Pristine Moonstone] |  |  |
+| ![onyxcutt4] | [Cut Pristine Onyx] |  |  |
+| ![opalcutt4] | [Cut Pristine Opal] |  |  |
 
 <!-- Gems -->
 [Cut Pristine Amber]: https://nwdb.info/db/item/AmberCutT4
@@ -23,6 +27,13 @@
 [Cut Pristine Topaz]: https://nwdb.info/db/item/TopazCutT4
 [Cut Pristine Diamond]: https://nwdb.info/db/item/DiamondCutT4
 [Cut Pristine Carnelian]: https://nwdb.info/db/item/CarnelianCutT4
+[Cut Pristine Emerald]: https://nwdb.info/db/item/emeraldcutt4
+[Cut Pristine Jasper]: https://nwdb.info/db/item/jaspercutt4
+[Cut Pristine Malachite]: https://nwdb.info/db/item/malachitecutt4
+[Cut Pristine Moonstone]: https://nwdb.info/db/item/moonstonecutt4
+[Cut Pristine Onyx]: https://nwdb.info/db/item/onyxcutt4
+[Cut Pristine Opal]: https://nwdb.info/db/item/opalcutt4
+
 
 <!-- Icons -->
 [ambercutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/ambercutt4.png
@@ -33,6 +44,13 @@
 [topazcutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/topazcutt4.png
 [diamondcutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/diamondcutt4.png
 [carneliancutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/carneliancutt4.png
+[emeraldcutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/emeraldcutt4.png
+[jaspercutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/jaspercutt4.png
+[malachitecutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/malachitecutt4.png
+[moonstonecutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/moonstonecutt4.png
+[onyxcutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/onyxcutt4.png
+[opalcutt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gems/opalcutt4.png
+
 
 <!-- Perks -->
 [Arboreal IV]: https://nwdb.info/db/perk/PerkID_Gem_NatureDMG4
