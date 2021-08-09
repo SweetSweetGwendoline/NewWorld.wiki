@@ -7,7 +7,7 @@
 
 > Leveling Armoring
 >
-> `Armoring 50`
+> `Armoring 0 to 50`
 > 
 > | 26 | [Linen Shirt] (Tier II) |
 > |:---:|:---|
