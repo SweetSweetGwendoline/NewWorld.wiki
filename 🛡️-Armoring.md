@@ -9,18 +9,32 @@
 >
 > `Armoring 50`
 > 
-> | 52 [Linen Hat](https://nwdb.info/db/recipe/Procedural_ClothHeadT2) (Tier II) |
-> |:---|
-> | 1144 [Fibers](https://nwdb.info/db/item/FiberT1)<br/>624 [Raw Hide](https://nwdb.info/db/item/RawhideT1)<br/>104 [Iron Ore](https://nwdb.info/db/item/OreT1) |
-> 
+> | 26 | [Linen Shirt] (Tier II) |
+> |:---:|:---|
+> | 2288 | [Fibers] |
+> | 1248 | [Raw Hide] |
+> | 104 | [Iron Ore] |
+
+<!--
 > `Armoring 100`
 > 
-> | 50 [Rugged Fur Gloves](https://nwdb.info/db/recipe/Procedural_FurHandsT3) (Tier III) |
+> | 50 [Rugged Fur Gloves] (Tier III) |
 > |:---|
-> | 2552 [Raw Hide](https://nwdb.info/db/item/RawhideT1)<br/>1276 [Iron Ore](https://nwdb.info/db/item/OreT1)<br/>960 [Fur](https://nwdb.info/db/item/FurT3) |
+> | 2552 [Raw Hide]<br/>1276 [Iron Ore]<br/>960 [Fur] |
 > 
 > `Armoring 150`
 > 
-> | 154 [Layered Fur Coat](https://nwdb.info/db/recipe/Procedural_FurChestT4) (Tier IV) |
+> | 154 [Layered Fur Coat] (Tier IV) |
 > |:---|
-> | 39424 [Raw Hide](https://nwdb.info/db/item/RawhideT1)<br/>616 [Iron Ore](https://nwdb.info/db/item/OreT1)<br/>4004 [Fur](https://nwdb.info/db/item/FurT3) |
+> | 39424 [Raw Hide]<br/>616 [Iron Ore]<br/>4004 [Fur] |
+-->
+
+
+[Fibers]: https://nwdb.info/db/item/FiberT1
+[Raw Hide]: https://nwdb.info/db/item/RawhideT1
+[Iron Ore]: https://nwdb.info/db/item/OreT1
+[Fur]: https://nwdb.info/db/item/FurT3
+
+[Linen Shirt]: https://nwdb.info/db/recipe/procedural_clothchestt2
+[Rugged Fur Gloves]: https://nwdb.info/db/recipe/Procedural_FurHandsT3
+[Layered Fur Coat]: https://nwdb.info/db/recipe/Procedural_FurChestT4
