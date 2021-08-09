@@ -5,9 +5,7 @@
 | `Engineering 100` | [Tools (Tier IV)] | `35`-`40` | 400% |
 | `Engineering 150` | [Tools (Tier V)] | `55`-`60` | 625% |
 
-> Leveling Engineering
-> 
-> `Engineering 0 to 50`
+> Leveling `Engineering 0 to 50`
 > 
 > | 93 | [Iron Hatchet] (Tier II) | 55 | [Treated Wood Spear] (Tier II) | 103 | [Iron Arrow] (Tier II) |
 > |:---|:---|:---|:---|:---|:---|
