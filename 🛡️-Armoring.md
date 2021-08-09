@@ -1,33 +1,53 @@
-| Engineering | Item | Level | Gather Speed |
-|:---|:---|:---:|:---:|
-| `Engineering 0` | [Tools (Tier II)] | `5`-`10` | 125% |
-| `Engineering 50` | [Tools (Tier III)] | `15`-`20` | 250% |
-| `Engineering 100` | [Tools (Tier IV)] | `35`-`40` | 400% |
-| `Engineering 150` | [Tools (Tier V)] | `55`-`60` | 625% |
+| Armoring | Item | Level | Encumbrance | Holding Rune |
+|:---|:---|:---:|:---:|:---:|
+| `Armoring 0` | [Coarse Leather Adventurer's Satchel] | `5`-`10` | +100 | [Minor Rune of Holding]<br/>*(1000 Token and 250 Gold)* |
+| `Armoring 50` | [Rugged Leather Adventurer's Satchel] | `15`-`20` | +150 | [Major Rune of Holding]<br/>*(3000 Token and 500 Gold)* |
+| `Armoring 100` | [Layered Leather Adventurer's Satchel] | `35`-`40` | +225 | [Greater Rune of Holding]<br/>*(5000 Token and 1000 Gold)* |
+| `Armoring 150` | [Infused Leather Adventurer's Satchel] | `55`-`60` | +300 | [Grand Rune of Holding]<br/>*(7500 Token and 1500 Gold)* |
 
-> Leveling Engineering
+> Leveling Armoring
+>
+> `Armoring 0 to 50`
 > 
-> `Engineering 0 to 50`
-> 
-> | 93 | [Iron Hatchet] (Tier II) | 55 | [Treated Wood Spear] (Tier II) | 103 | [Iron Arrow] (Tier II) |
-> |:---|:---|:---|:---|:---|:---|
-> | 2640 | [Iron Ore] | 1100 | [Iron Ore] | 1648 | [Iron Ore] |
-> | 774 | [Green Wood]| 2200 | [Green Wood] | 824 | [Green Wood] |
-> | 372 | [Raw Hide] | 440 | [Raw Hide] | 309 | [Feathers] |
+> | 26 | [Linen Shirt] (Tier II) |
+> |:---:|:---|
+> | 2288 | [Fibers] |
+> | 1248 | [Raw Hide] |
+> | 104 | [Iron Ore] |
 
-<!-- Items -->
-[Iron Hatchet]: https://nwdb.info/db/recipe/Procedural_HatchetT2
-[Treated Wood Spear]: https://nwdb.info/db/recipe/Procedural_SpearT2
-[Iron Arrow]: https://nwdb.info/db/recipe/ArrowT2
+<!--
+> `Armoring 100`
+> 
+> | 50 [Rugged Fur Gloves] (Tier III) |
+> |:---|
+> | 2552 [Raw Hide]<br/>1276 [Iron Ore]<br/>960 [Fur] |
+> 
+> `Armoring 150`
+> 
+> | 154 [Layered Fur Coat] (Tier IV) |
+> |:---|
+> | 39424 [Raw Hide]<br/>616 [Iron Ore]<br/>4004 [Fur] |
+-->
+
+<!-- Bags -->
+[Coarse Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/Procedural_BagAT2
+[Rugged Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/Procedural_BagAT3
+[Layered Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/Procedural_BagAT4
+[Infused Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/Procedural_BagAT5
+
+<!-- Runes -->
+[Minor Rune of Holding]: https://nwdb.info/db/item/HoldingRuneT2
+[Major Rune of Holding]: https://nwdb.info/db/item/HoldingRuneT3
+[Greater Rune of Holding]: https://nwdb.info/db/item/HoldingRuneT4
+[Grand Rune of Holding]: https://nwdb.info/db/item/HoldingRuneT5
 
 <!-- Materials -->
-[Iron Ore]: https://nwdb.info/db/item/OreT1
-[Green Wood]: https://nwdb.info/db/item/WoodT1
+[Fibers]: https://nwdb.info/db/item/FiberT1
 [Raw Hide]: https://nwdb.info/db/item/RawhideT1
-[Feathers]: https://nwdb.info/db/item/FeatherT1
+[Iron Ore]: https://nwdb.info/db/item/OreT1
+[Fur]: https://nwdb.info/db/item/FurT3
 
-<!-- Tools -->
-[Tools (Tier II)]: https://nwdb.info/db/items/tools/page/1?tier=2&sort=gs_desc
-[Tools (Tier III)]: https://nwdb.info/db/items/tools/page/1?tier=3&sort=gs_desc
-[Tools (Tier IV)]: https://nwdb.info/db/items/tools/page/1?tier=4&sort=gs_desc
-[Tools (Tier V)]: https://nwdb.info/db/items/tools/page/1?tier=5&sort=gs_desc
+<!-- Items -->
+[Linen Shirt]: https://nwdb.info/db/recipe/procedural_clothchestt2
+[Rugged Fur Gloves]: https://nwdb.info/db/recipe/Procedural_FurHandsT3
+[Layered Fur Coat]: https://nwdb.info/db/recipe/Procedural_FurChestT4
