@@ -1,9 +1,9 @@
 | Armoring | Item | Level | Encumbrance | Holding Rune |
 |:---|:---|:---:|:---:|:---:|
-| `Armoring 0` | [Coarse Leather Adventurer's Satchel](https://nwdb.info/db/recipe/Procedural_BagAT2) | `5`-`10` | +100 | [Minor Rune of Holding](https://nwdb.info/db/item/HoldingRuneT2)<br/>*(1000 Token and 250 Gold)* |
-| `Armoring 50` | [Rugged Leather Adventurer's Satchel](https://nwdb.info/db/recipe/Procedural_BagAT3) | `15`-`20` | +150 | [Major Rune of Holding](https://nwdb.info/db/item/HoldingRuneT3)<br/>*(3000 Token and 500 Gold)* |
-| `Armoring 100` | [Layered Leather Adventurer's Satchel](https://nwdb.info/db/recipe/Procedural_BagAT4) | `35`-`40` | +225 | [Greater Rune of Holding](https://nwdb.info/db/item/HoldingRuneT4)<br/>*(5000 Token and 1000 Gold)* |
-| `Armoring 150` | [Infused Leather Adventurer's Satchel](https://nwdb.info/db/recipe/Procedural_BagAT5) | `55`-`60` | +300 | [Grand Rune of Holding](https://nwdb.info/db/item/HoldingRuneT5)<br/>*(7500 Token and 1500 Gold)* |
+| `Armoring 0` | [Coarse Leather Adventurer's Satchel] | `5`-`10` | +100 | [Minor Rune of Holding]<br/>*(1000 Token and 250 Gold)* |
+| `Armoring 50` | [Rugged Leather Adventurer's Satchel] | `15`-`20` | +150 | [Major Rune of Holding]<br/>*(3000 Token and 500 Gold)* |
+| `Armoring 100` | [Layered Leather Adventurer's Satchel] | `35`-`40` | +225 | [Greater Rune of Holding]<br/>*(5000 Token and 1000 Gold)* |
+| `Armoring 150` | [Infused Leather Adventurer's Satchel] | `55`-`60` | +300 | [Grand Rune of Holding]<br/>*(7500 Token and 1500 Gold)* |
 
 > Leveling Armoring
 >
@@ -29,12 +29,25 @@
 > | 39424 [Raw Hide]<br/>616 [Iron Ore]<br/>4004 [Fur] |
 -->
 
+<!-- Bags -->
+[Coarse Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/Procedural_BagAT2
+[Rugged Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/Procedural_BagAT3
+[Layered Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/Procedural_BagAT4
+[Infused Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/Procedural_BagAT5
 
+<!-- Runes -->
+[Minor Rune of Holding]: https://nwdb.info/db/item/HoldingRuneT2
+[Major Rune of Holding]: https://nwdb.info/db/item/HoldingRuneT3
+[Greater Rune of Holding]: https://nwdb.info/db/item/HoldingRuneT4
+[Grand Rune of Holding]: https://nwdb.info/db/item/HoldingRuneT5
+
+<!-- Materials -->
 [Fibers]: https://nwdb.info/db/item/FiberT1
 [Raw Hide]: https://nwdb.info/db/item/RawhideT1
 [Iron Ore]: https://nwdb.info/db/item/OreT1
 [Fur]: https://nwdb.info/db/item/FurT3
 
+<!-- Items -->
 [Linen Shirt]: https://nwdb.info/db/recipe/procedural_clothchestt2
 [Rugged Fur Gloves]: https://nwdb.info/db/recipe/Procedural_FurHandsT3
 [Layered Fur Coat]: https://nwdb.info/db/recipe/Procedural_FurChestT4
