@@ -5,9 +5,7 @@
 | `Armoring 100` | [Layered Leather Adventurer's Satchel] | `35`-`40` | +225 | [Greater Rune of Holding]<br/>*(5000 Token and 1000 Gold)* |
 | `Armoring 150` | [Infused Leather Adventurer's Satchel] | `55`-`60` | +300 | [Grand Rune of Holding]<br/>*(7500 Token and 1500 Gold)* |
 
-> Leveling Armoring
->
-> `Armoring 0 to 50`
+> Leveling `Armoring 0 to 50`
 > 
 > | 26 | [Linen Shirt] (Tier II) |
 > |:---:|:---|
