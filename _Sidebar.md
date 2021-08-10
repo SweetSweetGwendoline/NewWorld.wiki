@@ -2,7 +2,7 @@
 
   <li><a href="../wiki/Home">General</a>
     <ul>
-      <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/%F0%9F%9B%A1%EF%B8%8F-Item-Affixes">🛡️ Item Affixes</a></li>
+      <li><a href="../wiki/%F0%9F%9B%A1%EF%B8%8F-Item-Affixes">🛡️ Item Affixes</a></li>
     </ul>
   </li>
 
@@ -13,7 +13,7 @@
     </ul>
   </li>
 
-  <li><a href="https://github.com/SweetSweetGwendoline/NewWorld/wiki/Crafting">Crafting</a>
+  <li><a href="../wiki/Crafting">Crafting</a>
     <ul>
       <li><a href="../wiki/%E2%9A%99%EF%B8%8F-Engineering">⚙️ Engineering</a></li>
       <li><a href="../wiki/%F0%9F%9B%A1%EF%B8%8F-Armoring">🛡️ Armoring</a></li>
