@@ -15,7 +15,7 @@
 >
 > Nekumanesh (The 'lizard' in front of The Depths) will give you Quests
 >
-> - [Meat For Nekumanesh (Expedition)](https://nwdb.info/db/quest/1599_1513_nekumanesh) repeatable The Depths (`45`)
+> - [Meat For Nekumanesh (Expedition)](https://nwdb.info/db/quest/1599_1513_nekumanesh) (repeatable) The Depths (`45`)
 
 
 [Amrine Tuning Orb]: https://nwdb.info/db/recipe/Recipe_KeyAmrine
