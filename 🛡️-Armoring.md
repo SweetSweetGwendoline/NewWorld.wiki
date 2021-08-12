@@ -27,6 +27,27 @@
 > | 39424 [Raw Hide]<br/>616 [Iron Ore]<br/>4004 [Fur] |
 -->
 
+`200 Armoring`
+
+| Source | Min | Max |
+|:---|:---:|:---:|
+| `200 Armoring` | 500 | 525 |
+| Material | 15 | 15 |
+| Material | 15 | 15 |
+| Material | 15 | 15 |
+| [Spicy Cabbage Soup] | 15 | 15 |
+| [Armorer Mastery] Earring | 5 | 0 |
+| [Armorer Expertise] Helmet | 2 | 2 |
+| [Armorer Expertise] Chest | 2 | 2 |
+| [Armorer Expertise] Glove | 2 | 2 |
+| [Armorer Expertise] Pants | 2 | 2 |
+| [Armorer Expertise] Shoes | 2 | 2 |
+| [Major Armoring Crafting Trophy] | 5 | 0 |
+| [Major Armoring Crafting Trophy] | 5 | 0 |
+| [Major Armoring Crafting Trophy] | 5 | 0 |
+| Town Project | 5 | 0 |
+|  | 595 | 595 |
+
 <!-- Bags -->
 [Coarse Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/Procedural_BagAT2
 [Rugged Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/Procedural_BagAT3
@@ -49,3 +70,9 @@
 [Linen Shirt]: https://nwdb.info/db/recipe/procedural_clothchestt2
 [Rugged Fur Gloves]: https://nwdb.info/db/recipe/Procedural_FurHandsT3
 [Layered Fur Coat]: https://nwdb.info/db/recipe/Procedural_FurChestT4
+
+<!-- GS Source -->
+[Spicy Cabbage Soup]: https://nwdb.info/db/item/foodarmorert5
+[Armorer Mastery]: https://nwdb.info/db/perk/perkid_earring_armorer
+[Armorer Expertise]: https://nwdb.info/db/perk/perkid_armor_armorer
+[Major Armoring Crafting Trophy]: https://nwdb.info/db/item/house_housingitem_buff_outfitting_bonus_t3
