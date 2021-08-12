@@ -1,7 +1,7 @@
 |   | Level | Expedition | Key |   |
 |:---:|:---:|:---:|:---:|:---|
 | ![expedition_amrine] | `25` | **Amarine Excavation** | [Amrine Tuning Orb] | Part of Main Quest. |
-| ![expedition_obelisk] | `35` | **Starstone Barrows** | [Starstone Tuning Orb] | Questline starts from NPC on the 2nd floor of the Inn in Everfall. |
+| ![expedition_obelisk] | `35` | **Starstone Barrows** | [Starstone Tuning Orb] | [Center of the Stars](https://nwdb.info/db/quest/0411_0412_center) |
 | ![expedition_depths] | `45` | **The Depths** | [Depths Tuning Orb] | Part of Main Quest. |
 | ![expedition_shipyard] | `55` | **Dynasty Shipyard** | [Dynasty Tuning Orb] |   |
 | ![expedition_genesis] | `65` | **Garden of Genesis** | [Genesis Tuning Orb] |   |
