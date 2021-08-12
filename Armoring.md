@@ -12,7 +12,9 @@
 | [Armorer Expertise] Glove | 2 | 2 |
 | [Armorer Expertise] Pants | 2 | 2 |
 | [Armorer Expertise] Shoes | 2 | 2 |
-| [Major Armoring Crafting Trophy] | 15 | 0 |
+| [Major Armoring Crafting Trophy] | 5 | 0 |
+| [Major Armoring Crafting Trophy] | 5 | 0 |
+| [Major Armoring Crafting Trophy] | 5 | 0 |
 | Town Project | 5 | 0 |
 | 200 Armoring | 0 | 25 |
 |  | 95 | 95 |
