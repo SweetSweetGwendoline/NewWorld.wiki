@@ -12,6 +12,10 @@
 > - [Bones For Barkimedes (Expedition)](https://nwdb.info/db/quest/0699_0103_BarkimedesPup) Amarine Excavation (`25`) 
 > - [Bones For Barkimedes (Expedition)](https://nwdb.info/db/quest/0699_0101_Barkimedes) (repeatable) Amarine Excavation (`25`) 
 > - [More Bones for Barkimedes (Expedition)](https://nwdb.info/db/quest/0699_0102_Barkimedes2) (repeatable) Starstone Barrows (`35`)
+>
+> Nekumanesh (The 'Lizard') will give you Quests
+>
+> - [Meat For Nekumanesh (Expedition)](https://nwdb.info/db/quest/1599_1513_nekumanesh) repeatable The Depths (`45`)
 
 
 [Amrine Tuning Orb]: https://nwdb.info/db/recipe/Recipe_KeyAmrine
