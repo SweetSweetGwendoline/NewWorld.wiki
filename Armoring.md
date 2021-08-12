@@ -1,7 +1,7 @@
 `200 Armoring`
 
 | Source | Min | Max |
-|---|:---:|:---:|
+|:---|:---:|:---:|
 | Material | 15 | 15 |
 | Material | 15 | 15 |
 | Material | 15 | 15 |
