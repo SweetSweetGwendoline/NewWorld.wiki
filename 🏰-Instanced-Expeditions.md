@@ -7,17 +7,21 @@
 | ![expedition_genesis] | `65` | **Garden of Genesis** | [Genesis Tuning Orb] |   |
 | ![expedition_lazarus] | `65` | **Lazarus Instrumentality** | [Lazarus Tuning Orb] |   |
 
-> Barkimedes the wolf outside the Amrine Excavation will give you Quests
+> Barkimedes the wolf outside the Amrine Excavation
 >
 > - [Bones For Barkimedes (Expedition)](https://nwdb.info/db/quest/0699_0103_BarkimedesPup) Amarine Excavation (`25`) 
 > - [Bones For Barkimedes (Expedition)](https://nwdb.info/db/quest/0699_0101_Barkimedes) (repeatable) Amarine Excavation (`25`) 
 > - [More Bones for Barkimedes (Expedition)](https://nwdb.info/db/quest/0699_0102_Barkimedes2) (repeatable) Starstone Barrows (`35`)
 >
-> Nekumanesh the alligator from Corrupted Leaders in The Depths Excavation will give you Quests
+> William Heron in the Everfall
+>
+> - [Foreman's Ledger (Expedition)](https://nwdb.info/db/quest/0411_0413_amrine) Amarine Excavation (`25`) 
+>
+> Nekumanesh the alligator from Corrupted Leaders in The Depths Excavation
 >
 > - [Meat For Nekumanesh (Expedition)](https://nwdb.info/db/quest/1599_1513_nekumanesh) (repeatable) The Depths (`45`)
 >
-> Liberator Guo outside the Dynasty Shipyards In Ebonscale will give you Quests
+> Liberator Guo outside the Dynasty Shipyards In Ebonscale
 >
 > - [Justice For The Dynasty (Expedition)](https://nwdb.info/db/quest/0899_0801_liberation) (repeatable) Dynasty Shipyards (`55`)
 
