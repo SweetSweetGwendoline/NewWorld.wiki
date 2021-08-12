@@ -7,24 +7,32 @@
 | ![expedition_genesis] | `65` | **Garden of Genesis** | [Genesis Tuning Orb] |   |
 | ![expedition_lazarus] | `65` | **Lazarus Instrumentality** | [Lazarus Tuning Orb] |   |
 
-> Barkimedes the wolf outside the Amrine Excavation
->
-> - [Bones For Barkimedes (Expedition)](https://nwdb.info/db/quest/0699_0103_BarkimedesPup) Amarine Excavation (`25`) 
-> - [Bones For Barkimedes (Expedition)](https://nwdb.info/db/quest/0699_0101_Barkimedes) (repeatable) Amarine Excavation (`25`) 
-> - [More Bones for Barkimedes (Expedition)](https://nwdb.info/db/quest/0699_0102_Barkimedes2) (repeatable) Starstone Barrows (`35`)
->
-> William Heron in the Everfall
->
-> - [Foreman's Ledger (Expedition)](https://nwdb.info/db/quest/0411_0413_amrine) Amarine Excavation (`25`) 
->
-> Nekumanesh the alligator from Corrupted Leaders in The Depths Excavation
->
-> - [Meat For Nekumanesh (Expedition)](https://nwdb.info/db/quest/1599_1513_nekumanesh) (repeatable) The Depths (`45`)
->
-> Liberator Guo outside the Dynasty Shipyards In Ebonscale
->
-> - [Justice For The Dynasty (Expedition)](https://nwdb.info/db/quest/0899_0801_liberation) (repeatable) Dynasty Shipyards (`55`)
 
+> Amarine Excavation (`25`) 
+>
+> - [Bones For Barkimedes (Expedition)](https://nwdb.info/db/quest/0699_0103_BarkimedesPup)
+> - [Foreman's Ledger (Expedition)](https://nwdb.info/db/quest/0411_0413_amrine)
+> - [Seeing Clearly (Expedition)](https://nwdb.info/db/quest/0611_0102_seeingclearly)
+> - [Bones For Barkimedes (Expedition)](https://nwdb.info/db/quest/0699_0101_Barkimedes) (repeatable)
+>
+> Starstone Barrows (`35`)
+>
+> - [Reaper's Locus (Expedition)](https://nwdb.info/db/quest/0210_0102_reaperslocus)
+> - [Starstone of Shattering (Expedition)](https://nwdb.info/db/quest/0411_0414_shattered)
+> - [More Bones for Barkimedes (Expedition)](https://nwdb.info/db/quest/0699_0102_Barkimedes2) (repeatable)
+>
+> The Depths (`45`)
+>
+> - [Archdeacon Azamela (Expedition)](https://nwdb.info/db/quest/1502_1511_ultimateenemy)
+> - [Meat For Nekumanesh (Expedition)](https://nwdb.info/db/quest/1599_1513_nekumanesh) (repeatable)
+>
+> Dynasty Shipyard (`55`)
+>
+> - [End of Her Reign (Expedition)](https://nwdb.info/db/quest/0811_0803_endofherreign)
+> - [Justice For The Dynasty (Expedition)](https://nwdb.info/db/quest/0899_0801_liberation) (repeatable)
+> - [Justice For The Dynasty (Expedition)](https://nwdb.info/db/quest/0899_0801_liberation) (repeatable)
+>
+>
 
 [Amrine Tuning Orb]: https://nwdb.info/db/recipe/Recipe_KeyAmrine
 [Starstone Tuning Orb]: https://nwdb.info/db/recipe/Recipe_KeyShattered
