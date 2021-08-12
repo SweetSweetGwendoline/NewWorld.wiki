@@ -1,4 +1,4 @@
-|   | Level | Expedition | Key |   |
+| Icon | Level | Expedition | Key |  |
 |:---:|:---:|:---:|:---:|:---|
 | ![expedition_amrine] | `25` | **Amarine Excavation** | [Amrine Tuning Orb] | Part of Main Quest. |
 | ![expedition_obelisk] | `35` | **Starstone Barrows** | [Starstone Tuning Orb] | Questline starts from NPC on the 2nd floor of the Inn in Everfall. |
