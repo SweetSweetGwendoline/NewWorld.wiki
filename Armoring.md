@@ -14,6 +14,8 @@
 | [Armorer Expertise] Shoes | 2 | 2 |
 | [Major Armoring Crafting Trophy] | 15 | 0 |
 | Town Project | 5 | 0 |
+| 200 Armoring | 0 | 25 |
+|  | 95 | 100 |
 
 [Spicy Cabbage Soup]: https://nwdb.info/db/item/foodarmorert5
 [Armorer Mastery]: https://nwdb.info/db/perk/perkid_earring_armorer
