@@ -30,7 +30,6 @@
 >
 > - [End of Her Reign (Expedition)](https://nwdb.info/db/quest/0811_0803_endofherreign)
 > - [Justice For The Dynasty (Expedition)](https://nwdb.info/db/quest/0899_0801_liberation) (repeatable)
-> - [Justice For The Dynasty (Expedition)](https://nwdb.info/db/quest/0899_0801_liberation) (repeatable)
 >
 >
 
