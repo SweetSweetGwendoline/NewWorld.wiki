@@ -14,28 +14,28 @@
 |  `12` | Trading Tax | Faction Tokens | Storage || Storage |
 |  `13` | Standing Gain | Station fee | Gather ||   |
 |  `14` | Trading Tax | Faction Tokens | Storage || Storage |
-|  `15` |  |  |  ||  |
-|  `16` |  |  |  ||  |
-|  `17` |  |  |  ||  |
-|  `18` |  |  |  ||  |
-|  `19` |  |  |  ||  |
-|  `20` |  |  |  ||  |
-|  `21` |  |  |  ||  |
-|  `22` |  |  |  ||  |
-|  `23` |  |  |  ||  |
-|  `24` |  |  |  ||  |
-|  `25` |  |  |  ||  |
-|  `26` |  |  |  ||  |
-|  `27` |  |  |  ||  |
-|  `28` |  |  |  ||  |
-|  `29` |  |  |  ||  |
-|  `30` |  |  |  ||  |
-|  `31` |  |  |  ||  |
-|  `32` |  |  |  ||  |
-|  `33` |  |  |  ||  |
-|  `34` |  |  |  ||  |
-|  `35` |  |  |  ||  |
-|  `36` |  |  |  ||  |
-|  `37` |  |  |  ||  |
-|  `38` |  |  |  ||  |
-|  `39` |  |  |  ||  |
+|  `15` | Standing Gain | Station fee | Gather ||  |
+|  `16` | Trading Tax | Faction Tokens | Storage || Storage |
+|  `17` | Property tax | Trading Tax | Station fee ||  |
+|  `18` | Standing Gain | Faction Tokens | Storage || Storage |
+|  `19` | Station fee | Trading Tax | Property tax ||  |
+|  `20` | Standing Gain | Faction Tokens | Gather ||  |
+|  `21` | Station fee | House Items | Property tax || House Items |
+|  `22` | Standing Gain | Faction Tokens | Gather ||  |
+|  `23` | Station fee | Trading Tax | Storage || Storage |
+|  `24` | Standing Gain | Faction Tokens | Gather ||  |
+|  `25` | Station fee | Trading Tax | Property tax ||  |
+|  `26` | Standing Gain | Faction Tokens | Gather ||  |
+|  `27` | Station fee | Trading Tax | Property tax ||  |
+|  `28` | Standing Gain | Storage | Gather || Storage |
+|  `29` | Station fee | Trading Tax | Property tax ||  |
+|  `30` | Standing Gain | Faction Tokens | Gather ||  |
+|  `31` | Station fee | Trading Tax | Property tax ||  |
+|  `32` | Standing Gain | Faction Tokens | Gather ||  |
+|  `33` | Station fee | Storage | Property tax || Storage |
+|  `34` | Standing Gain | Faction Tokens | Gather ||  |
+|  `35` | Station fee | Trading Tax | Property tax ||  |
+|  `36` | Standing Gain | House Items | Gather || House Items |
+|  `37` | Station fee | Trading Tax | Property tax ||  |
+|  `38` | Storage | Faction Tokens | Gather || Storage |
+|  `39` | Station fee | Trading Tax | Property tax ||  |
