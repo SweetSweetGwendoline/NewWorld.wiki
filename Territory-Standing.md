@@ -31,11 +31,10 @@
 |  `29` | Station fee | Trading Tax | Property tax || Station fee | 13.1% |
 |  `30` | Standing Gain | Faction Tokens | Gather || Faction Tokens | 13.1% |
 |  `31` | Station fee | Trading Tax | Property tax || Trading Tax | 13.1% |
-|  `32` | Standing Gain | Faction Tokens | Gather || Standing Gain | 21.5 |
+|  `32` | Standing Gain | Faction Tokens | Gather || Standing Gain | 21.5% |
 |  `33` | Station fee | Storage | Property tax || Storage | 275 |
-|  `34` | Standing Gain | Faction Tokens | Gather || Faction Tokens | 16.3 |
+|  `34` | Standing Gain | Faction Tokens | Gather || Faction Tokens | 16.3% |
 |  `35` | Station fee | Trading Tax | Property tax || Station fee | 16.3% |
 |  `36` | Standing Gain | House Items | Gather || House Items |  |
 |  `37` | Station fee | Trading Tax | Property tax || Trading Tax | 16.3% |
 |  `38` | Storage | Faction Tokens | Gather || Storage | 300 |
-|  `39` | Station fee | Trading Tax | Property tax ||  |  |
