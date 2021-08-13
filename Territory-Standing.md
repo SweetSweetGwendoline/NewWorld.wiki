@@ -1,3 +1,5 @@
+> Always pick Storage and House Items!
+
 | Level | Option 1 | Option 2 | Option 3 |   | Upgrade | Bonus |
 |:-----:|:--------:|:--------:|:--------:|---|:-------:|:-----:|
 |   `1` | Standing Gain | XP Gain | Gather || XP Gain |  |
