@@ -1,28 +1,28 @@
 | Level | Option 1 | Option 2 | Option 3 |   | Upgrade | Bonus |
 |:-----:|:--------:|:--------:|:--------:|---|:-------:|:-----:|
 |   `1` | Standing Gain | XP Gain | Gather || XP Gain |  |
-|   `2` | Station fee | Trading Tax | Storage || Storage |  |
+|   `2` | Station fee | Trading Tax | Storage || Storage | 25 |
 |   `3` | Standing Gain | Station fee | Gather ||   |  |
-|   `4` | Trading Tax | XP Gain | Storage || Storage |  |
+|   `4` | Trading Tax | XP Gain | Storage || Storage | 50 |
 |   `5` | Standing Gain | Station fee | Gather ||   |  |
-|   `6` | XP Gain | Trading Tax | Storage || Storage |  |
+|   `6` | XP Gain | Trading Tax | Storage || Storage | 75 |
 |   `7` | Standing Gain | Station fee | Gather ||   |  |
-|   `8` | Trading Tax | XP Gain | Storage || Storage |  |
+|   `8` | Trading Tax | XP Gain | Storage || Storage | 100 |
 |   `9` | Standing Gain | Station fee | Gather ||   |  |
 |  `10` | House Ownership |   |   || House Ownership |  |
 |  `11` | Standing Gain | Station fee | Gather ||   |  |
-|  `12` | Trading Tax | Faction Tokens | Storage || Storage |  |
+|  `12` | Trading Tax | Faction Tokens | Storage || Storage | 125 |
 |  `13` | Standing Gain | Station fee | Gather ||   |  |
-|  `14` | Trading Tax | Faction Tokens | Storage || Storage |  |
+|  `14` | Trading Tax | Faction Tokens | Storage || Storage | 150 |
 |  `15` | Standing Gain | Station fee | Gather ||  |  |
-|  `16` | Trading Tax | Faction Tokens | Storage || Storage |  |
+|  `16` | Trading Tax | Faction Tokens | Storage || Storage | 175 |
 |  `17` | Property tax | Trading Tax | Station fee ||  |  |
-|  `18` | Standing Gain | Faction Tokens | Storage || Storage |  |
+|  `18` | Standing Gain | Faction Tokens | Storage || Storage | 200 |
 |  `19` | Station fee | Trading Tax | Property tax ||  |  |
 |  `20` | Standing Gain | Faction Tokens | Gather ||  |  |
 |  `21` | Station fee | House Items | Property tax || House Items |  |
 |  `22` | Standing Gain | Faction Tokens | Gather ||  |  |
-|  `23` | Station fee | Trading Tax | Storage || Storage |  |
+|  `23` | Station fee | Trading Tax | Storage || Storage | 225 |
 |  `24` | Standing Gain | Faction Tokens | Gather ||  |  |
 |  `25` | Station fee | Trading Tax | Property tax ||  |  |
 |  `26` | Standing Gain | Faction Tokens | Gather ||  |  |
@@ -32,10 +32,10 @@
 |  `30` | Standing Gain | Faction Tokens | Gather ||  |  |
 |  `31` | Station fee | Trading Tax | Property tax ||  |  |
 |  `32` | Standing Gain | Faction Tokens | Gather ||  |  |
-|  `33` | Station fee | Storage | Property tax || Storage |  |
+|  `33` | Station fee | Storage | Property tax || Storage | 250 |
 |  `34` | Standing Gain | Faction Tokens | Gather ||  |  |
 |  `35` | Station fee | Trading Tax | Property tax ||  |  |
 |  `36` | Standing Gain | House Items | Gather || House Items |  |
 |  `37` | Station fee | Trading Tax | Property tax ||  |  |
-|  `38` | Storage | Faction Tokens | Gather || Storage |  |
+|  `38` | Storage | Faction Tokens | Gather || Storage | 275 |
 |  `39` | Station fee | Trading Tax | Property tax ||  |  |
