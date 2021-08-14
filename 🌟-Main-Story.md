@@ -11,4 +11,4 @@
 > Requirements for [Tier I Azoth Staff](https://nwdb.info/db/item/Darkness_AzothStaff_T1)
 > | Gathering | Resource |
 > |:---|:---|
-> | Level `20` Characer<br/>Level `30` Harvesting<br/>Level `10` Mining | 3 [Rivercress Stem](https://nwdb.info/db/item/RivercressT1)<br/>3 [Petalcap](https://nwdb.info/db/item/PetalcapT1)<br/>5 [Silver Ingot](https://nwdb.info/db/item/IngotPreciousT1) |
+> | `12`-`20` Characer<br/>`30` Harvesting<br/>`10` Mining | 3 [Rivercress Stem](https://nwdb.info/db/item/RivercressT1)<br/>3 [Petalcap](https://nwdb.info/db/item/PetalcapT1)<br/>5 [Silver Ingot](https://nwdb.info/db/item/IngotPreciousT1) |
