@@ -2,7 +2,8 @@
 
   <li><a href="../wiki/Home">General</a>
     <ul>
-      <li><a href="../wiki/%F0%9F%9B%A1%EF%B8%8F-Item-Affixes">🛡️ Item Affixes</a></li>
+      <li><a href="../wiki/%F0%9F%9B%A1%EF%B8%8F-Item-Affixes">🎓 Level Rewards</a></li>
+      <li><a href="../wiki/%F0%9F%8E%93-Level-Rewards">🛡️ Item Affixes</a></li>
     </ul>
   </li>
 
