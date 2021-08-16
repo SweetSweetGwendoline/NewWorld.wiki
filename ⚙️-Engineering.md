@@ -29,3 +29,21 @@
 [Tools (Tier III)]: https://nwdb.info/db/items/tools/page/1?tier=3&sort=gs_desc
 [Tools (Tier IV)]: https://nwdb.info/db/items/tools/page/1?tier=4&sort=gs_desc
 [Tools (Tier V)]: https://nwdb.info/db/items/tools/page/1?tier=5&sort=gs_desc
+
+<!-- Perks -->
+[Harvesting Luck]: https://nwdb.info/db/perk/perkid_tools_harvestingluck
+[Logging Luck]: https://nwdb.info/db/perk/perkid_tools_loggingluck
+[Mining Luck]: https://nwdb.info/db/perk/perkid_tools_miningluck
+[Skinning Luck]: https://nwdb.info/db/perk/perkid_tools_skinningluck
+
+[Harvesting Yield]: https://nwdb.info/db/perk/perkid_tools_harvestingyield
+[Logging Yield]: https://nwdb.info/db/perk/perkid_tools_loggingyield
+[Mining Yield]: https://nwdb.info/db/perk/perkid_tools_miningyield
+[Skinning Yield]: https://nwdb.info/db/perk/perkid_tools_skinningyield
+
+[Horticulture Discipline]: https://nwdb.info/db/perk/perkid_tools_harvestingxp
+[Lumberjack's Discipline]: https://nwdb.info/db/perk/perkid_tools_loggingxp
+[Prospector's Discipline]: https://nwdb.info/db/perk/perkid_tools_miningxp
+[Tanner's Discipline]: https://nwdb.info/db/perk/perkid_tools_skinningxp
+
+[Azoth Extraction]: https://nwdb.info/db/perk/perkid_tools_azothgain
