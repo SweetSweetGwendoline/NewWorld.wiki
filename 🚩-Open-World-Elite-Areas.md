@@ -20,9 +20,9 @@
 | ![mine_elite] | `63` | [Ambusti Inferior] | Shattered Mountain |
 | ![mine_elite] | `63` | [Ambusti Superior] | Shattered Mountain |
 | ![angryearth_ruins_elite] | `63`-`64` | [Eternal Pool] | Reekwater |
-| ![outpost_elite]| `62`-`65` | [The Tangle] | Shattered Mountain |
+| ![outpost_elite] | `62`-`65` | [The Tangle] | Shattered Mountain |
 | ![abandoned_fishing_village_elite] | `63`-`65` | [Forecastle Drift] | Reekwater |
-| ![ancient_shrine_elite] | `63`-`65` | [Greater Tribulngion] | Shattered Mountain |
+| ![ancient_shrine_elite] | `63`-`65` | [Greater Tribulation] | Shattered Mountain |
 | ![damnedcapitalcity_elite] | `63`-`65` | [Opulence] | Shattered Mountain |
 | ![abandonedcity_elite] | `63`-`65` | [Upper Harrow] | Shattered Mountain |
 | ![graveyard_elite] | `63`-`65` | [Myrkgard Cathedral] | Shattered Mountain |
@@ -65,7 +65,7 @@
 [Eternal Pool]: https://www.newworld-map.com/#/?lng=10855.333&lat=3840.4736
 [The Tangle]: https://www.newworld-map.com/#/?lng=9804.792&lat=9387.995
 [Forecastle Drift]: https://www.newworld-map.com/#/?lng=11426.064&lat=2993.8584
-[Greater Tribulngion]: https://www.newworld-map.com/#/?lng=9504.341&lat=9469.245
+[Greater Tribulation]: https://www.newworld-map.com/#/?lng=9504.341&lat=9469.245
 [Opulence]: https://www.newworld-map.com/#/?lng=9934.861&lat=9517.389
 [Upper Harrow]: https://www.newworld-map.com/#/?lng=9772.781&lat=9545.797
 [Myrkgard Cathedral]: https://www.newworld-map.com/#/?lng=9694.467&lat=9632.912
