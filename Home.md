@@ -1,3 +1,6 @@
+## [🗃️Item Database](https://nwdb.info/db/items/page/1)
+https://nwdb.info/
+
 ## [🗺️ Map](https://www.newworld-map.com/)
 https://www.newworld-map.com/
 
@@ -23,9 +26,6 @@ https://www.newworld-map.com/
 
 ## 🗺️ Region Level
 ![Region Level](https://i.redd.it/ianptacqkwc71.png)
-
-## [🗃️Item Database](https://nwdb.info/db/items/page/1)
-https://nwdb.info/
 
 ## [🦚 New World Fans](https://newworldfans.com/)
 https://newworldfans.com/
