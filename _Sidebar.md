@@ -44,9 +44,11 @@
       <li><a href="../wiki/%F0%9F%9B%A1%EF%B8%8F-Faction-Gear">🛡️ Faction Gear</a></li>
     </ul>
   </li>
+
   <li>Housing
     <ul>
       <li><a href="../wiki/%F0%9F%8F%A0-Houses">🏠 Houses</a></li>
+      <li><a href="../wiki/%F0%9F%8F%86-Trophies">🏆 Trophies</a></li>
     </ul>
   </li>
 
