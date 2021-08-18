@@ -13,6 +13,24 @@
 > | 774 | [Green Wood]| 2200 | [Green Wood] | 824 | [Green Wood] |
 > | 372 | [Raw Hide] | 440 | [Raw Hide] | 309 | [Feathers] |
 
+# Tool Perks
+
+| Perk | Effect |
+|---|---|
+| [Harvesting Luck] | While Harvesting gain 9.3% chance at finding rare items. |
+| [Logging Luck] | While Logging gain 9.3% chance at finding rare items. |
+| [Mining Luck] | While Mining gain 9.3% chance at finding rare items. |
+| [Skinning Luck] | While Skinning gain 9.3% chance at finding rare items. |
+| [Harvesting Yield] | Harvesting yields 19% more resources. |
+| [Logging Yield] | Logging yields 19% more resources. |
+| [Mining Yield] | Mining yields 19% more resources. |
+| [Skinning Yield] | Skinning yields 19% more resources. |
+| [Horticulture Discipline] | Gain 9.4% more Harvesting experience. |
+| [Lumberjack's Discipline] | Gain 9.4% more Logging experience. |
+| [Prospector's Discipline] | Gain 9.4% more Mining experience. |
+| [Tanner's Discipline] | Gain 9.4% more Skinning experience. |
+| [Azoth Extraction] | 48% chance when finish gathering a node to gain 1 Azoth. |
+
 <!-- Items -->
 [Iron Hatchet]: https://nwdb.info/db/recipe/Procedural_HatchetT2
 [Treated Wood Spear]: https://nwdb.info/db/recipe/Procedural_SpearT2
