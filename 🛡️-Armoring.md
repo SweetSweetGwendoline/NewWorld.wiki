@@ -36,7 +36,7 @@
 | Material | 15 | 15 |
 | Material | 15 | 15 |
 | [Spicy Cabbage Soup] | 15 | 15 |
-| [Armorer Mastery] Earring | 5 | 0 |
+| [Armorer Mastery] Earring | 5 | 5 |
 | [Armorer Expertise] Helmet | 2 | 2 |
 | [Armorer Expertise] Chest | 2 | 2 |
 | [Armorer Expertise] Glove | 2 | 2 |
@@ -46,7 +46,7 @@
 | [Major Armoring Crafting Trophy] | 5 | 0 |
 | [Major Armoring Crafting Trophy] | 5 | 0 |
 | Town Project | 5 | 0 |
-|  | 595 | 595 |
+|  | 595 | 600 |
 
 <!-- Bags -->
 [Coarse Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/Procedural_BagAT2
