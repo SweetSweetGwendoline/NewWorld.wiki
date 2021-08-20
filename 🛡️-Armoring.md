@@ -27,7 +27,7 @@
 > | 39424 [Raw Hide]<br/>616 [Iron Ore]<br/>4004 [Fur] |
 -->
 
-`200 Armoring`
+## 🔰 200 Armoring
 
 | Source | Min | Max |
 |:---|:---:|:---:|
