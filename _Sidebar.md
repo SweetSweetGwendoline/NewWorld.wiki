@@ -32,7 +32,7 @@
     </ul>
   </li>
 
-  <li>Expeditions
+  <li><a href="../wiki/Expeditions">Expeditions</a>
     <ul>
       <li><a href="../wiki/%F0%9F%8F%B0-Instanced-Expeditions">🏰 Instanced Expeditions</a></li>
       <li><a href="../wiki/%F0%9F%9A%A9-Open-World-Elite-Areas">🚩 Open World Elite Areas</a></li>
