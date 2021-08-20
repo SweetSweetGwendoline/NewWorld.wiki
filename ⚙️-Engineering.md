@@ -13,26 +13,7 @@
 > | 774 | [Green Wood]| 2200 | [Green Wood] | 824 | [Green Wood] |
 > | 372 | [Raw Hide] | 440 | [Raw Hide] | 309 | [Feathers] |
 
-`Tool Perks`
-
-| Perk | Effect |
-|---|---|
-| [Harvesting Luck] | While Harvesting gain 9.3% chance at finding rare items. |
-| [Logging Luck] | While Logging gain 9.3% chance at finding rare items. |
-| [Mining Luck] | While Mining gain 9.3% chance at finding rare items. |
-| [Skinning Luck] | While Skinning gain 9.3% chance at finding rare items. |
-| [Harvesting Yield] | Harvesting yields 19% more resources. |
-| [Logging Yield] | Logging yields 19% more resources. |
-| [Mining Yield] | Mining yields 19% more resources. |
-| [Skinning Yield] | Skinning yields 19% more resources. |
-| [Horticulture Discipline] | Gain 9.4% more Harvesting experience. |
-| [Lumberjack's Discipline] | Gain 9.4% more Logging experience. |
-| [Prospector's Discipline] | Gain 9.4% more Mining experience. |
-| [Tanner's Discipline] | Gain 9.4% more Skinning experience. |
-| [Azoth Extraction] | 48% chance when finish gathering a node to gain 1 Azoth. |
-
-
-`200 Engineering`
+## 🔰 200 Engineering
 
 | Source | Min | Max |
 |:---|:---:|:---:|
@@ -53,10 +34,23 @@
 | Town Project | 5 | 0 |
 |  | 595 | 600 |
 
-[Savory Vegetable Medley]: https://nwdb.info/db/item/foodweaponsmitht5
-[Weaponsmith Mastery]: https://nwdb.info/db/perk/perkid_earring_weaponsmith
-[Weaponsmith Expertise]: https://nwdb.info/db/perk/perkid_armor_weaponsmith
-[Major Weaponsmithing Crafting Trophy]: https://nwdb.info/db/item/house_housingitem_buff_blacksmithing_bonus_t3
+## ⚒️ Tool Perks
+
+| Perk | Effect |
+|---|---|
+| [Harvesting Luck] | While Harvesting gain 9.3% chance at finding rare items. |
+| [Logging Luck] | While Logging gain 9.3% chance at finding rare items. |
+| [Mining Luck] | While Mining gain 9.3% chance at finding rare items. |
+| [Skinning Luck] | While Skinning gain 9.3% chance at finding rare items. |
+| [Harvesting Yield] | Harvesting yields 19% more resources. |
+| [Logging Yield] | Logging yields 19% more resources. |
+| [Mining Yield] | Mining yields 19% more resources. |
+| [Skinning Yield] | Skinning yields 19% more resources. |
+| [Horticulture Discipline] | Gain 9.4% more Harvesting experience. |
+| [Lumberjack's Discipline] | Gain 9.4% more Logging experience. |
+| [Prospector's Discipline] | Gain 9.4% more Mining experience. |
+| [Tanner's Discipline] | Gain 9.4% more Skinning experience. |
+| [Azoth Extraction] | 48% chance when finish gathering a node to gain 1 Azoth. |
 
 
 <!-- Items -->
