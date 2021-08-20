@@ -24,8 +24,8 @@ https://www.newworld-map.com/
 - Named
 -->
 
-## 🗺️ Region Level
-![Region Level](https://i.redd.it/ianptacqkwc71.png)
+## 🗺️ Region Levels
+![Region Levels](https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/maps/region_levels.png)
 
 ## [🦚 New World Fans](https://newworldfans.com/)
 https://newworldfans.com/
