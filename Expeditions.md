@@ -1,0 +1,1 @@
+![expeditions](https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/maps/expeditions.png)
