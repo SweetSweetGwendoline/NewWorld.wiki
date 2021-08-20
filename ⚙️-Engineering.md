@@ -13,23 +13,51 @@
 > | 774 | [Green Wood]| 2200 | [Green Wood] | 824 | [Green Wood] |
 > | 372 | [Raw Hide] | 440 | [Raw Hide] | 309 | [Feathers] |
 
-> Tool Perks
->
-> | Perk | Effect |
-> |---|---|
-> | [Harvesting Luck] | While Harvesting gain 9.3% chance at finding rare items. |
-> | [Logging Luck] | While Logging gain 9.3% chance at finding rare items. |
-> | [Mining Luck] | While Mining gain 9.3% chance at finding rare items. |
-> | [Skinning Luck] | While Skinning gain 9.3% chance at finding rare items. |
-> | [Harvesting Yield] | Harvesting yields 19% more resources. |
-> | [Logging Yield] | Logging yields 19% more resources. |
-> | [Mining Yield] | Mining yields 19% more resources. |
-> | [Skinning Yield] | Skinning yields 19% more resources. |
-> | [Horticulture Discipline] | Gain 9.4% more Harvesting experience. |
-> | [Lumberjack's Discipline] | Gain 9.4% more Logging experience. |
-> | [Prospector's Discipline] | Gain 9.4% more Mining experience. |
-> | [Tanner's Discipline] | Gain 9.4% more Skinning experience. |
-> | [Azoth Extraction] | 48% chance when finish gathering a node to gain 1 Azoth. |
+`Tool Perks`
+
+| Perk | Effect |
+|---|---|
+| [Harvesting Luck] | While Harvesting gain 9.3% chance at finding rare items. |
+| [Logging Luck] | While Logging gain 9.3% chance at finding rare items. |
+| [Mining Luck] | While Mining gain 9.3% chance at finding rare items. |
+| [Skinning Luck] | While Skinning gain 9.3% chance at finding rare items. |
+| [Harvesting Yield] | Harvesting yields 19% more resources. |
+| [Logging Yield] | Logging yields 19% more resources. |
+| [Mining Yield] | Mining yields 19% more resources. |
+| [Skinning Yield] | Skinning yields 19% more resources. |
+| [Horticulture Discipline] | Gain 9.4% more Harvesting experience. |
+| [Lumberjack's Discipline] | Gain 9.4% more Logging experience. |
+| [Prospector's Discipline] | Gain 9.4% more Mining experience. |
+| [Tanner's Discipline] | Gain 9.4% more Skinning experience. |
+| [Azoth Extraction] | 48% chance when finish gathering a node to gain 1 Azoth. |
+
+
+`200 Engineering`
+
+| Source | Min | Max |
+|:---|:---:|:---:|
+| 200 Engineering | 500 | 525 |
+| Material | 15 | 15 |
+| Material | 15 | 15 |
+| Material | 15 | 15 |
+| [Herb-Crusted Vegetables] | 15 | 15 |
+| [Engineer Mastery] Earring | 5 | 5 |
+| [Engineer Expertise] Helmet | 2 | 2 |
+| [Engineer Expertise] Chest | 2 | 2 |
+| [Engineer Expertise] Glove | 2 | 2 |
+| [Engineer Expertise] Pants | 2 | 2 |
+| [Engineer Expertise] Shoes | 2 | 2 |
+| [Major Engineering Crafting Trophy] | 5 | 0 |
+| [Major Engineering Crafting Trophy] | 5 | 0 |
+| [Major Engineering Crafting Trophy] | 5 | 0 |
+| Town Project | 5 | 0 |
+|  | 595 | 600 |
+
+[Savory Vegetable Medley]: https://nwdb.info/db/item/foodweaponsmitht5
+[Weaponsmith Mastery]: https://nwdb.info/db/perk/perkid_earring_weaponsmith
+[Weaponsmith Expertise]: https://nwdb.info/db/perk/perkid_armor_weaponsmith
+[Major Weaponsmithing Crafting Trophy]: https://nwdb.info/db/item/house_housingitem_buff_blacksmithing_bonus_t3
+
 
 <!-- Items -->
 [Iron Hatchet]: https://nwdb.info/db/recipe/Procedural_HatchetT2
@@ -65,3 +93,9 @@
 [Tanner's Discipline]: https://nwdb.info/db/perk/perkid_tools_skinningxp
 
 [Azoth Extraction]: https://nwdb.info/db/perk/perkid_tools_azothgain
+
+<!-- GS -->
+[Herb-Crusted Vegetables]: https://nwdb.info/db/item/foodengineert5
+[Engineer Mastery]: https://nwdb.info/db/perk/perkid_earring_engineer
+[Engineer Expertise]: https://nwdb.info/db/perk/perkid_armor_engineer
+[Major Engineering Crafting Trophy]: https://nwdb.info/db/item/house_housingitem_buff_engineering_bonus_t3
