@@ -1,4 +1,4 @@
-`200 Weaponsmithing `
+## 🔰 200 Weaponsmithing
 
 | Source | Min | Max |
 |:---|:---:|:---:|
