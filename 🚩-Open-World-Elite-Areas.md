@@ -1,6 +1,6 @@
 <!-- <img src="https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/fort_elite.png" alt="Deadman's Cove" width="40px"/> -->
 
-|   | Level | Elite Area | Region |
+| Icon | Level | Elite Area | Region |
 |:---:|:---:|:---:|:---:|
 | ![fort_elite] | `25` | [Deadman's Cove] | Cutlass Keys |
 | ![abandoned_village_elite] | `34` | [Brightwood Isle] | Brightwood |
