@@ -1,8 +1,8 @@
-#🌿 Harvesting
+## 🌿 Harvesting
 ![Harvesting](https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/cheatsheets/harvesting_cheatsheet.png)
 
-#⛏️ Mining
+## ⛏️ Mining
 ![Mining](https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/cheatsheets/mining_cheatsheet.png)
 
-#🪓 Logging
+## 🪓 Logging
 ![Logging](https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/cheatsheets/logging_cheatsheet.png)
