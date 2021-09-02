@@ -29,7 +29,7 @@
     </ul>
   </li>
 
-  <li>Ingredients
+  <li>Resources
     <ul>
       <li><a href="../wiki/%F0%9F%8C%BF-Herb-Plants">🌿 Herb Plants</a></li>
       <li><a href="../wiki/%F0%9F%93%A6-Provision-Crates">📦 Provision Crates</a></li>
