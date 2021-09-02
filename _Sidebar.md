@@ -25,7 +25,7 @@
 
   <li>Gathering
     <ul>
-      <li><a href="../wiki/%E2%9A%99%EF%B8%8F-Engineering">🐟 Fishing</a></li>
+      <li><a href="../wiki/%F0%9F%90%9F-Fishing">🐟 Fishing</a></li>
     </ul>
   </li>
 
