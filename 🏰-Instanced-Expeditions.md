@@ -7,6 +7,12 @@
 | ![expedition_genesis] | `65` | **Garden of Genesis** | [Genesis Tuning Orb] |   |
 | ![expedition_lazarus] | `65` | **Lazarus Instrumentality** | [Lazarus Tuning Orb] |   |
 
+| Arena | Key | Region |
+|:---:|:---:|:---:|
+| **Monoecious Cleft** | [Monoecious Tuning Orb] | Edengrove |
+| **Protector Arena of the Eternal Pools** | [Protector's Tuning Orb] | Reekwater |
+| **Siren's Stand** | [Siren Tuning Orb] | Reekwater |
+
 
 > Amarine Excavation (`25`) 
 >
@@ -46,3 +52,7 @@
 [expedition_shipyard]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/expedition_shipyard.png
 [expedition_genesis]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/expedition_genesis.png
 [expedition_lazarus]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/expedition_lazarus.png
+
+[Monoecious Tuning Orb]: https://nwdb.info/db/item/spriggankey
+[Protector's Tuning Orb]: https://nwdb.info/db/item/reekwater05wc10bosskey
+[Siren Tuning Orb]: https://nwdb.info/db/item/reekwater05wc11bosskey
