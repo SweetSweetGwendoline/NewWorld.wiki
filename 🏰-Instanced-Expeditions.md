@@ -7,13 +7,6 @@
 | ![expedition_genesis] | `65` | **Garden of Genesis** | [Genesis Tuning Orb] |   |
 | ![expedition_lazarus] | `65` | **Lazarus Instrumentality** | [Lazarus Tuning Orb] |   |
 
-| Arena | Key | Region |
-|:---:|:---:|:---:|
-| **Monoecious Cleft** | [Monoecious Tuning Orb] | Edengrove |
-| **Protector Arena of the Eternal Pools** | [Protector's Tuning Orb] | Reekwater |
-| **Siren's Stand** | [Siren Tuning Orb] | Reekwater |
-
-
 > Amarine Excavation (`25`) 
 >
 > - [Bones For Barkimedes (Expedition)](https://nwdb.info/db/quest/0699_0103_BarkimedesPup)
@@ -38,6 +31,14 @@
 > - [Justice For The Dynasty (Expedition)](https://nwdb.info/db/quest/0899_0801_liberation) (repeatable)
 >
 >
+
+## 🏟️ Arenas
+
+| Arena | Key | Region |
+|:---:|:---:|:---:|
+| **Monoecious Cleft** | [Monoecious Tuning Orb] | Edengrove |
+| **Protector Arena of the Eternal Pools** | [Protector's Tuning Orb] | Reekwater |
+| **Siren's Stand** | [Siren Tuning Orb] | Reekwater |
 
 [Amrine Tuning Orb]: https://nwdb.info/db/recipe/Recipe_KeyAmrine
 [Starstone Tuning Orb]: https://nwdb.info/db/recipe/Recipe_KeyShattered
