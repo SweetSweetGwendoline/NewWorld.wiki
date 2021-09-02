@@ -23,6 +23,12 @@
     </ul>
   </li>
 
+  <li>Gathering
+    <ul>
+      <li><a href="../wiki/%E2%9A%99%EF%B8%8F-Engineering">🐟 Fishing</a></li>
+    </ul>
+  </li>
+
   <li>Ingredients
     <ul>
       <li><a href="../wiki/%F0%9F%8C%BF-Herb-Plants">🌿 Herb Plants</a></li>
