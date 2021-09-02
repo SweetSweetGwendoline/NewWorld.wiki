@@ -1,5 +1,5 @@
 ## Closed Alpha
-Ocotober: https://www.newworld.com/en-us/news/articles/alpha-testing-resumes
+October: https://www.newworld.com/en-us/news/articles/alpha-testing-resumes
 
 November: [Reekwater] https://www.newworld.com/en-us/news/articles/secrets-of-the-swamp-november-alpha-update
 
