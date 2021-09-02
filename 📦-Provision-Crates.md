@@ -2,6 +2,7 @@
 |:---|:---:|:---:|:---:|
 | [Salt](https://nwdb.info/db/item/SaltT1) | Everfall | Brightwood | Brimstone Sands |
 | [String Bean](https://nwdb.info/db/item/StringBeanT1) | Everfall | Ebonscale Reach | Reekwater |
+| [Wheat](https://nwdb.info/db/item/wheatt1) | Everfall | Great Cleave | Brimstone Sands |
 | [Coconut](https://nwdb.info/db/item/CoconutT1) | Windsward | Weaver's Fen | Restless Shore |
 | [Sugar](https://nwdb.info/db/item/SugarT1) | Windsward | Ebonscale Reach | Reekwater |
 | [Cauliflower](https://nwdb.info/db/item/CauliflowerT1) | First Light | Edengrove | Mourningdale |
