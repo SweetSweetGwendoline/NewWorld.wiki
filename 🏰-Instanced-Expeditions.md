@@ -29,6 +29,16 @@
 >
 > - [End of Her Reign (Expedition)](https://nwdb.info/db/quest/0811_0803_endofherreign)
 > - [Justice For The Dynasty (Expedition)](https://nwdb.info/db/quest/0899_0801_liberation) (repeatable)
+>
+> Garden of Genesis (`60`)
+>
+> - [Anguine Anguish (Expedition)](https://nwdb.info/db/quest/1403a_0301_gkw)
+> - [Ultimate Blight Defense (Expedition)](https://nwdb.info/db/quest/0718_0103_ultimatedefense)
+>
+> Lazarus Instrumentality (`60`)
+>
+> - [Baetylus Headpiece (Expedition)](https://nwdb.info/db/quest/0714_0105_baetylusheadpiece)
+> - [The Original Guardian (Expedition)](https://nwdb.info/db/quest/0502_0106_primevalcyclops)
 
 
 [Amrine Tuning Orb]: https://nwdb.info/db/recipe/Recipe_KeyAmrine
