@@ -60,6 +60,8 @@
     </ul>
   </li>
 
+  <li><a href="../wiki/Patch-Notes">Patch Notes</a></li>
+
 </ul>
 
 
