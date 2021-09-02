@@ -23,7 +23,7 @@
     </ul>
   </li>
 
-  <li>Gathering
+  <li><a href="../wiki/Gathering">Gathering</a>
     <ul>
       <li><a href="../wiki/%F0%9F%90%9F-Fishing">🐟 Fishing</a></li>
     </ul>
