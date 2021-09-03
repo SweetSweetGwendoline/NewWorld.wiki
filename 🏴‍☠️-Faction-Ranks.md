@@ -1,13 +1,19 @@
-| Tier | Level | Reputation | 🟢 | 🟣 | 🟡 | Quest |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| I  | `0` | 0 | Soldier | Adept | Initiate |  |
-| II | `20` | 3000 | Gladiator | Scrivener | Templar | [Trial of the Gladiator] |
-| III  | `35` | 11000 | Ravager | Chronicler | Excubitor | [Trial of the Ravager] |
-| IV  | `45` | 26000 | Destroyer | Cabalist | Lumen | [Trial of the Destroyer] |
-| V | `55` | 49000 | Commander | Alchemist | Adjudicator | [Trial of the Commander] |
+| Tier | Level | Reputation | 🟢 | 🟣 | 🟡 |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| I  | `0` | 0 | Soldier | Adept | Initiate |
+| II | `20` | 3000 | Gladiator<br/>[Trial of the Gladiator] | Scrivener<br/>[Trial of the Scrivener] | Templar |
+| III  | `35` | 11000 | Ravager<br/>[Trial of the Ravager] | Chronicler<br/>[Trial of the Chronicler] | Excubitor |
+| IV  | `45` | 26000 | Destroyer<br/>[Trial of the Destroyer] | Cabalist<br/>[Trial of the Cabalist] | Lumen |
+| V | `55` | 49000 | Commander<br/>[Trial of the Commander] | Alchemist<br/>[Trial of the Alchemist] | Adjudicator |
 
 <!-- Marauder -->
 [Trial of the Gladiator]: https://nwdb.info/db/quest/98_m_01_combatprowess
 [Trial of the Ravager]: https://nwdb.info/db/quest/98_m_01b_fenravager
 [Trial of the Destroyer]: https://nwdb.info/db/quest/98_m_02_ultimatewarrior
 [Trial of the Commander]: https://nwdb.info/db/quest/98_m_03_darkvengeance
+
+<!-- Syndicate -->
+[Trial of the Scrivener]: https://nwdb.info/db/quest/98_s_01_theexperiment
+[Trial of the Chronicler]: https://nwdb.info/db/quest/98_s_01b_fenscholar
+[Trial of the Cabalist]: https://nwdb.info/db/quest/98_s_02_necromanticchemistry
+[Trial of the Alchemist]: https://nwdb.info/db/quest/98_s_03_lostnotlost
