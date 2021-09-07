@@ -6,3 +6,6 @@
 
 ## 🪓 Logging
 ![Logging](https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/cheatsheets/logging_cheatsheet.png)
+
+## 🦌 Skinning
+![Skinning](https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/cheatsheets/skinning_cheatsheet.png)
