@@ -10,7 +10,6 @@
   <li>Quests
     <ul>
       <li><a href="../wiki/%F0%9F%8C%9F-Main-Story">🌟 Main Story</a></li>
-      <li><a href="../wiki/%E2%AD%90-Side-Quests">⭐ Side Quests</a></li>
     </ul>
   </li>
 
