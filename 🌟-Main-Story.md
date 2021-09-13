@@ -14,3 +14,68 @@
 > | Gathering | Resource |
 > |:---|:---|
 > | `12`-`20` Characer<br/>`30` Harvesting<br/>`10` Mining | 3 [Rivercress Stem](https://nwdb.info/db/item/RivercressT1)<br/>3 [Petalcap](https://nwdb.info/db/item/PetalcapT1)<br/>5 [Silver Ingot](https://nwdb.info/db/item/IngotPreciousT1) |
+
+
+
+| Level | Quest | Region | Comment |
+|:---:|---|---|---|
+| `12` | [The Old Man Who Cried Corruption] | Windsward | Talk to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
+|  | [Old Stone Remembers] | Monarch's Bluff | Go to [Alioth](https://mapgenie.io/new-world/maps/aeternum?locationIds=114093) |
+|  |  |  | Everfall Side Quests |
+|  | [A Lost Cause] | Everfall | Go to [Arcturus Tower](https://mapgenie.io/new-world/maps/aeternum?locationIds=116045) |
+|  | [The Last Soulwarden] | Monarch's Bluff | Go to [Adamant Mine](https://mapgenie.io/new-world/maps/aeternum?locationIds=92849)  |
+|  | [New Initiate, Old Order] | First Light | Go to [Saircor Bridge](https://mapgenie.io/new-world/maps/aeternum?locationIds=116007) |
+|  | [The First Component] | Monarch's Bluff | Go to [Traitor's Hold](https://mapgenie.io/new-world/maps/aeternum?locationIds=113851) |
+|  |  |  | 3 [Water](https://nwdb.info/db/item/watert1)<br/>3 [Rivercress Stem](https://nwdb.info/db/item/RivercressT1)<br/>3 [Petalcap](https://nwdb.info/db/item/PetalcapT1)<br/>5 [Silver Ingot](https://nwdb.info/db/item/IngotPreciousT1) |
+|  | [The Living Seed] | Everfall | Talk to [Adiana Theron](https://nwdb.info/db/npc/9902_msq_adiana) |
+|  | [Adiana's Fountain] | Everfall | Go to [Canary Mine](https://mapgenie.io/new-world/maps/aeternum?locationIds=116063) |
+|  | [Weakness of the Ego] | Everfall | Craft 3x [Common Corruption Tincture](https://nwdb.info/db/item/tincturecorruptiont2) |
+|  | [Plans of the Pestilent] | Everfall | Go to [Ebonrock Cavern](https://mapgenie.io/new-world/maps/aeternum?locationIds=116064) |
+|  | [Nature's Gifts] | Windsward | Return to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
+
+[The Old Man Who Cried Corruption]: https://nwdb.info/db/quest/0904_0901_thehermitfl
+[Old Stone Remembers]: https://nwdb.info/db/quest/9901_0008_oldstoneremembers
+[A Lost Cause]: https://nwdb.info/db/quest/9901_0009_thetower
+[The Last Soulwarden]: https://nwdb.info/db/quest/9901_0010_inthequiet
+[New Initiate, Old Order]: https://nwdb.info/db/quest/9901_0011_afreshsoul
+[The First Component]: https://nwdb.info/db/quest/9901_0012_overseaunderstone
+[The Living Seed]: https://nwdb.info/db/quest/9901_0014_oldfoesoldfavors
+[Adiana's Fountain]: https://nwdb.info/db/quest/9902_0015_itmustflow
+[Weakness of the Ego]: https://nwdb.info/db/quest/9902_0016_corruptiontincture
+[Plans of the Pestilent]: https://nwdb.info/db/quest/9902_0017_landcriesout
+[Nature's Gifts]: https://nwdb.info/db/quest/9902_0018_returntoyonas
+[Argent and Aether]: https://nwdb.info/db/quest/9901_0013_argentandaether
+[Forge Your Azoth Staff]: https://nwdb.info/db/quest/9901_0019_forgethestaff
+[Into the Breaches]: https://nwdb.info/db/quest/9901_0020_healtherift
+[Destiny Unearthed]: https://nwdb.info/db/quest/9901_0021_destinyunearthed
+[Bones For Barkimedes (Expedition)]: https://nwdb.info/db/quest/0699_0103_barkimedespup
+[The Ritual]: https://nwdb.info/db/quest/9901_0022_theritual
+[Allies for the New Order]: https://nwdb.info/db/quest/9901_0023_agreatmovement
+[Spark of Hope]: https://nwdb.info/db/quest/9903_0024_alostcause
+[Chain of Command]: https://nwdb.info/db/quest/9903_0025_chainofcommand
+[Covenant Commitment]: https://nwdb.info/db/quest/9903_0026_heartsandsouls
+[The Syndicate's Support]: https://nwdb.info/db/quest/9901_0027_thesyndicatesupport
+
+
+
+
+
+[Sole Survivor (Everfall)]: https://nwdb.info/db/quest/04_getoffbeach
+
+[Among the Drowned (Windsward)]: https://nwdb.info/db/quest/0601_0101_culldrowned
+
+[Feeling Welcome]: https://nwdb.info/db/quest/0401_0102_campandtools
+
+[Campfire Feast (Windsward)]: https://nwdb.info/db/quest/0601_0103_boarproblem
+[A Fine Meal]: https://nwdb.info/db/quest/0901_0103_boarproblem
+[Basics of Survival]: https://nwdb.info/db/quest/0901_0103_boarproblem
+[A Proper Feast]: https://nwdb.info/db/quest/0401_0103_boarproblem
+
+[All That Remains (Windsward)]: https://nwdb.info/db/quest/0601_0104_xmarksthespot
+[Legacies of the Storm]: https://nwdb.info/db/quest/0401_0104_xmarksthespot_p1
+[Splinters on the Shore]: https://nwdb.info/db/quest/0901_0104_xmarksthespot
+[Stories Among Ships]: https://nwdb.info/db/quest/1201_0104_xmarksthespot_p1
+
+[Remnant of Doom (Windsward)]: https://nwdb.info/db/quest/0601_0107_preciouscargo
+
+[Watcher's Report (Windsward)]: https://nwdb.info/db/quest/0601_0108_introtosettlement
