@@ -1,37 +1,24 @@
-## [Main Story](https://nwdb.info/db/quests/main-story/page/1?sort=level_asc)
-
-| Level | Azoth Staff | Quest Reward
-|:---:|---|---|
-| `12`-`20` | [Tier I Azoth Staff](https://nwdb.info/db/item/Darkness_AzothStaff_T1) | [Forge Your Azoth Staff](https://nwdb.info/db/quest/9901_0019_forgethestaff) |
-| `20`-`30` | [Tier II Azoth Staff](https://nwdb.info/db/item/Darkness_AzothStaff_T2) | [Covenant Commitment](https://nwdb.info/db/quest/9903_0026_heartsandsouls) |
-| `30`-`40` | [Tier III Azoth Staff](https://nwdb.info/db/item/Darkness_AzothStaff_T3) | [The Alliance](https://nwdb.info/db/quest/9905_0034_thealliance)  |
-<!--
-| `40` | [Tier IV Azoth Staff](https://nwdb.info/db/item/Darkness_AzothStaff_T4) |  |
-| `50` | [Tier V Azoth Staff](https://nwdb.info/db/item/Darkness_AzothStaff_T5) |  |
--->
-
 > Requirements for [Tier I Azoth Staff](https://nwdb.info/db/item/Darkness_AzothStaff_T1)
-> | Gathering | Resource |
+> |  | Resource |
 > |:---|:---|
-> | `12`-`20` Characer<br/>`30` Harvesting<br/>`10` Mining | 3 [Rivercress Stem](https://nwdb.info/db/item/RivercressT1)<br/>3 [Petalcap](https://nwdb.info/db/item/PetalcapT1)<br/>5 [Silver Ingot](https://nwdb.info/db/item/IngotPreciousT1) |
+> | `12` Characer<br/>`30` Harvesting<br/>`10` Mining | 3 [Water](https://nwdb.info/db/item/watert1)<br/>3 [Rivercress Stem](https://nwdb.info/db/item/RivercressT1)<br/>3 [Petalcap](https://nwdb.info/db/item/PetalcapT1)<br/>5 [Silver Ingot](https://nwdb.info/db/item/IngotPreciousT1) |
 
 
-
-| Level | Quest | Region | Comment |
-|:---:|---|---|---|
-| `12` | [The Old Man Who Cried Corruption] | Windsward | Talk to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
-|  | [Old Stone Remembers] | Monarch's Bluff | Go to [Alioth](https://mapgenie.io/new-world/maps/aeternum?locationIds=114093) |
-|  |  |  | Everfall Side Quests |
-|  | [A Lost Cause] | Everfall | Go to [Arcturus Tower](https://mapgenie.io/new-world/maps/aeternum?locationIds=116045) |
-|  | [The Last Soulwarden] | Monarch's Bluff | Go to [Adamant Mine](https://mapgenie.io/new-world/maps/aeternum?locationIds=92849)  |
-|  | [New Initiate, Old Order] | First Light | Go to [Saircor Bridge](https://mapgenie.io/new-world/maps/aeternum?locationIds=116007) |
-|  | [The First Component] | Monarch's Bluff | Go to [Traitor's Hold](https://mapgenie.io/new-world/maps/aeternum?locationIds=113851) |
-|  |  |  | 3 [Water](https://nwdb.info/db/item/watert1)<br/>3 [Rivercress Stem](https://nwdb.info/db/item/RivercressT1)<br/>3 [Petalcap](https://nwdb.info/db/item/PetalcapT1)<br/>5 [Silver Ingot](https://nwdb.info/db/item/IngotPreciousT1) |
-|  | [The Living Seed] | Everfall | Talk to [Adiana Theron](https://nwdb.info/db/npc/9902_msq_adiana) |
-|  | [Adiana's Fountain] | Everfall | Go to [Canary Mine](https://mapgenie.io/new-world/maps/aeternum?locationIds=116063) |
-|  | [Weakness of the Ego] | Everfall | Craft 3x [Common Corruption Tincture](https://nwdb.info/db/item/tincturecorruptiont2) |
-|  | [Plans of the Pestilent] | Everfall | Go to [Ebonrock Cavern](https://mapgenie.io/new-world/maps/aeternum?locationIds=116064) |
-|  | [Nature's Gifts] | Windsward | Return to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
+| Quest | Region | Comment |
+|---|---|---|
+| [The Old Man Who Cried Corruption] | Windsward | Talk to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
+| [Old Stone Remembers] | Monarch's Bluff | Go to [Alioth](https://mapgenie.io/new-world/maps/aeternum?locationIds=114093) |
+|  |  | Everfall Side Quests |
+| [A Lost Cause] | Everfall | Go to [Arcturus Tower](https://mapgenie.io/new-world/maps/aeternum?locationIds=116045) |
+| [The Last Soulwarden] | Monarch's Bluff | Go to [Adamant Mine](https://mapgenie.io/new-world/maps/aeternum?locationIds=92849)  |
+| [New Initiate, Old Order] | First Light | Go to [Saircor Bridge](https://mapgenie.io/new-world/maps/aeternum?locationIds=116007) |
+| [The First Component] | Monarch's Bluff | Go to [Traitor's Hold](https://mapgenie.io/new-world/maps/aeternum?locationIds=113851) |
+|  |  | Make sure you have the following items in your inventory:<br/>3 [Water](https://nwdb.info/db/item/watert1)<br/>3 [Rivercress Stem](https://nwdb.info/db/item/RivercressT1)<br/>3 [Petalcap](https://nwdb.info/db/item/PetalcapT1)<br/>5 [Silver Ingot](https://nwdb.info/db/item/IngotPreciousT1) |
+| [The Living Seed] | Everfall | Talk to [Adiana Theron](https://nwdb.info/db/npc/9902_msq_adiana) |
+| [Adiana's Fountain] | Everfall | Go to [Canary Mine](https://mapgenie.io/new-world/maps/aeternum?locationIds=116063) |
+| [Weakness of the Ego] | Everfall | Craft 3x [Common Corruption Tincture](https://nwdb.info/db/item/tincturecorruptiont2) |
+| [Plans of the Pestilent] | Everfall | Go to [Ebonrock Cavern](https://mapgenie.io/new-world/maps/aeternum?locationIds=116064) |
+| [Nature's Gifts] | Windsward | Return to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
 
 [The Old Man Who Cried Corruption]: https://nwdb.info/db/quest/0904_0901_thehermitfl
 [Old Stone Remembers]: https://nwdb.info/db/quest/9901_0008_oldstoneremembers
@@ -58,7 +45,17 @@
 
 
 
+<!-- ## [Main Story](https://nwdb.info/db/quests/main-story/page/1?sort=level_asc)
 
+| Level | Azoth Staff | Quest Reward
+|:---:|---|---|
+| `12`-`20` | [Tier I Azoth Staff](https://nwdb.info/db/item/Darkness_AzothStaff_T1) | [Forge Your Azoth Staff](https://nwdb.info/db/quest/9901_0019_forgethestaff) |
+| `20`-`30` | [Tier II Azoth Staff](https://nwdb.info/db/item/Darkness_AzothStaff_T2) | [Covenant Commitment](https://nwdb.info/db/quest/9903_0026_heartsandsouls) |
+| `30`-`40` | [Tier III Azoth Staff](https://nwdb.info/db/item/Darkness_AzothStaff_T3) | [The Alliance](https://nwdb.info/db/quest/9905_0034_thealliance)  |
+
+| `40` | [Tier IV Azoth Staff](https://nwdb.info/db/item/Darkness_AzothStaff_T4) |  |
+| `50` | [Tier V Azoth Staff](https://nwdb.info/db/item/Darkness_AzothStaff_T5) |  |
+-->
 
 [Sole Survivor (Everfall)]: https://nwdb.info/db/quest/04_getoffbeach
 
