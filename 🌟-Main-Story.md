@@ -19,10 +19,11 @@
 | [Weakness of the Ego] | Everfall | Craft 3x [Common Corruption Tincture](https://nwdb.info/db/item/tincturecorruptiont2) |
 | [Plans of the Pestilent] | Everfall | Go to [Ebonrock Cavern](https://mapgenie.io/new-world/maps/aeternum?locationIds=116064) |
 | [Nature's Gifts] | Windsward | Return to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
-| [Argent and Aether] | Windsward | Go to [Ancient Forge](https://mapgenie.io/new-world/maps/aeternum?locationIds=97212) |
-| [Forge Your Azoth Staff] | Windsward | Go to [Shattered Obelisk](https://mapgenie.io/new-world/maps/aeternum?locationIds=97211) |
+| [Argent and Aether] | Windsward | Acquire 5 [Silver Ingot](https://nwdb.info/db/item/IngotPreciousT1) |
+| [Forge Your Azoth Staff] | Windsward | Go to [Ancient Forge](https://mapgenie.io/new-world/maps/aeternum?locationIds=97212) |
 | [Into the Breaches] | Windsward | Go to [Harplass Homestead](https://mapgenie.io/new-world/maps/aeternum?locationIds=114141) |
 | [Destiny Unearthed]<br/>[Bones For Barkimedes (Expedition)] | Windsward | Level `23`<br/>Go to [The Amrine Excavation](https://mapgenie.io/new-world/maps/aeternum?locationIds=114171) |
+| [The Ritual] | Windsward | Go to [Amrine Temple](https://mapgenie.io/new-world/maps/aeternum?locationIds=97211) |
 
 [The Old Man Who Cried Corruption]: https://nwdb.info/db/quest/0904_0901_thehermitfl
 [Old Stone Remembers]: https://nwdb.info/db/quest/9901_0008_oldstoneremembers
