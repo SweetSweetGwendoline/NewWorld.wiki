@@ -2,7 +2,7 @@
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | I  | `0` | 0 | Soldier | Adept | Initiate |
 | II | `24` | 3000 | Gladiator<br/>[Trial of the Gladiator] | Scrivener<br/>[Trial of the Scrivener] | Templar<br/>[Trial of the Templar] |
-| III  | `35` | 11000 | Ravager<br/>[Trial of the Ravager] | Chronicler<br/>[Trial of the Chronicler] | Excubitor<br/>[Trial of the Excubitor] |
+| III  | `34` | 11000 | Ravager<br/>[Trial of the Ravager] | Chronicler<br/>[Trial of the Chronicler] | Excubitor<br/>[Trial of the Excubitor] |
 | IV  | `45` | 26000 | Destroyer<br/>[Trial of the Destroyer] | Cabalist<br/>[Trial of the Cabalist] | Lumen<br/>[Trial of the Lumen] |
 | V | `55` | 49000 | Commander<br/>[Trial of the Commander] | Alchemist<br/>[Trial of the Alchemist] | Adjudicator<br/>[Trial of the Adjudicator] |
 
