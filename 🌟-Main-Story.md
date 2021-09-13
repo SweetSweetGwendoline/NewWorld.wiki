@@ -8,7 +8,7 @@
 |---|---|---|
 | [The Old Man Who Cried Corruption] | Windsward | Talk to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
 | [Old Stone Remembers] | Monarch's Bluff | Go to [Alioth](https://mapgenie.io/new-world/maps/aeternum?locationIds=114093) |
-|  |  | Everfall Side Quests |
+|  |  | Complete everfall side quests until you kill [Master Henry](https://mapgenie.io/new-world/maps/aeternum?locationIds=113997) |
 | [A Lost Cause] | Everfall | Go to [Arcturus Tower](https://mapgenie.io/new-world/maps/aeternum?locationIds=116045) |
 | [The Last Soulwarden] | Monarch's Bluff | Go to [Adamant Mine](https://mapgenie.io/new-world/maps/aeternum?locationIds=92849)  |
 | [New Initiate, Old Order] | First Light | Go to [Saircor Bridge](https://mapgenie.io/new-world/maps/aeternum?locationIds=116007) |
