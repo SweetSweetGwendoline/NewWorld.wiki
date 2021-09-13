@@ -8,7 +8,7 @@
 |---|---|---|
 | [The Old Man Who Cried Corruption] | Windsward | Level `12`<br/>Talk to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
 | [Old Stone Remembers] | Monarch's Bluff | Go to [Ancient ruins at Alioth](https://mapgenie.io/new-world/maps/aeternum?locationIds=114093) |
-|  |  | Complete everfall side quests until you kill [Master Henry](https://mapgenie.io/new-world/maps/aeternum?locationIds=113997) |
+|  | Everfall  | Complete everfall side quests until you kill [Master Henry](https://mapgenie.io/new-world/maps/aeternum?locationIds=113997) |
 | [A Lost Cause] | Everfall | Go to [Arcturus Tower](https://mapgenie.io/new-world/maps/aeternum?locationIds=116045) |
 | [The Last Soulwarden] | Monarch's Bluff | Go to [Adamant Mine](https://mapgenie.io/new-world/maps/aeternum?locationIds=92849)  |
 | [New Initiate, Old Order] | First Light | Go to [Saircor Bridge](https://mapgenie.io/new-world/maps/aeternum?locationIds=116007) |
@@ -16,6 +16,7 @@
 |  |  | Make sure you have the following items in your inventory:<br/>3 [Water](https://nwdb.info/db/item/watert1)<br/>3 [Rivercress Stem](https://nwdb.info/db/item/RivercressT1)<br/>3 [Petalcap](https://nwdb.info/db/item/PetalcapT1)<br/>5 [Silver Ingot](https://nwdb.info/db/item/IngotPreciousT1) |
 | [The Living Seed] | Everfall | Talk to [Adiana Theron](https://nwdb.info/db/npc/9902_msq_adiana) |
 | [Adiana's Fountain] | Everfall | Go to [Canary Mine](https://mapgenie.io/new-world/maps/aeternum?locationIds=116063) |
+| | Everfall | Complete everfall side quests |
 | [Weakness of the Ego] | Everfall | Craft 3x [Common Corruption Tincture](https://nwdb.info/db/item/tincturecorruptiont2) |
 | [Plans of the Pestilent] | Everfall | Go to [Ebonrock Cavern](https://mapgenie.io/new-world/maps/aeternum?locationIds=116064) |
 | [Nature's Gifts] | Windsward | Return to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
