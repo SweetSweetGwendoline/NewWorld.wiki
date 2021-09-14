@@ -21,6 +21,6 @@ June: [Part 2] https://www.newworld.com/en-us/june-alpha-update-part-2
 July: https://web.archive.org/web/20210720164234/https://forums.newworld.com/t/closed-beta-release-notes/105264
 
 ## Open Beta
-September: https://forums.newworld.com/t/open-beta-2021-update-release-notes/220580
+September: https://web.archive.org/web/20210909022119/https://forums.newworld.com/t/open-beta-2021-update-release-notes/220580
 
 ## Release
