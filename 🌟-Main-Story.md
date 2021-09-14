@@ -7,12 +7,12 @@
 | Quest | Region | Comment |
 |---|---|---|
 | [The Old Man Who Cried Corruption] | Windsward | Level `12`<br/>Talk to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
-| [Old Stone Remembers] | Monarch's Bluff | Go to [Ancient ruins at Alioth](https://mapgenie.io/new-world/maps/aeternum?locationIds=114093) |
+| [Old Stone Remembers] | Monarch's Bluffs | Go to [Ancient ruins at Alioth](https://mapgenie.io/new-world/maps/aeternum?locationIds=114093) |
 |  | Everfall  | Complete everfall side quests until you kill [Master Henry](https://mapgenie.io/new-world/maps/aeternum?locationIds=113997) |
 | [A Lost Cause] | Everfall | Go to [Arcturus Tower](https://mapgenie.io/new-world/maps/aeternum?locationIds=116045) |
-| [The Last Soulwarden] | Monarch's Bluff | Go to [Adamant Mine](https://mapgenie.io/new-world/maps/aeternum?locationIds=92849)  |
+| [The Last Soulwarden] | Monarch's Bluffs | Go to [Adamant Mine](https://mapgenie.io/new-world/maps/aeternum?locationIds=92849)  |
 | [New Initiate, Old Order] | First Light | Go to [Saircor Bridge](https://mapgenie.io/new-world/maps/aeternum?locationIds=116007) |
-| [The First Component] | Monarch's Bluff | Go to [Traitor's Hold](https://mapgenie.io/new-world/maps/aeternum?locationIds=113851) |
+| [The First Component] | Monarch's Bluffs | Go to [Traitor's Hold](https://mapgenie.io/new-world/maps/aeternum?locationIds=113851) |
 |  |  | Make sure you have the following items in your inventory:<br/>3 [Water](https://nwdb.info/db/item/watert1)<br/>3 [Rivercress Stem](https://nwdb.info/db/item/RivercressT1)<br/>3 [Petalcap](https://nwdb.info/db/item/PetalcapT1)<br/>5 [Silver Ingot](https://nwdb.info/db/item/IngotPreciousT1) |
 | [The Living Seed] | Everfall | Talk to [Adiana Theron](https://nwdb.info/db/npc/9902_msq_adiana) |
 | [Adiana's Fountain] | Everfall | Go to [Canary Mine](https://mapgenie.io/new-world/maps/aeternum?locationIds=116063) |
