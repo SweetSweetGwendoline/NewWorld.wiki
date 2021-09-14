@@ -2,7 +2,7 @@
 
 | Icon | Level | Elite Area | Region |
 |:---:|:---:|:---:|:---:|
-| ![fort_elite] | `25` | [Deadman's Cove] | Cutlass Keys |
+| ![fort_elite] | `25` | [Deadman's Cove] | Monarch's Bluffs |
 | ![abandoned_village_elite] | `34` | [Brightwood Isle] | Brightwood |
 | ![cave_elite] | `40` | [Stone Skull Fort] | Cutlass Keys |
 | ![abandoned_village_elite] | `40` | [Periville] | Weaver's Fen |
