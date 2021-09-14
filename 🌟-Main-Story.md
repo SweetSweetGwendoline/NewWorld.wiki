@@ -26,7 +26,7 @@
 | [Destiny Unearthed]<br/>[Bones For Barkimedes (Expedition)] | Windsward | Level `23`<br/>Go to [The Amrine Excavation](https://mapgenie.io/new-world/maps/aeternum?locationIds=114171) |
 | [The Ritual] | Windsward | Go to [Amrine Temple](https://mapgenie.io/new-world/maps/aeternum?locationIds=97211) |
 | [Trial of the Gladiator] | Cutlass Keys | Level `24` + 1000 Reputation<br/>Talk to [Winifred Silas](https://nwdb.info/db/npc/1007_commander)<br/> Kill [Captain Hamidou](https://mapgenie.io/new-world/maps/aeternum?locationIds=113932) |
-| | Monarch's Bluffs | [Deadman's Cove](https://mapgenie.io/new-world/maps/aeternum?locationIds=114080) |
+| | Monarch's Bluffs | This is a good time to do [Deadman's Cove](https://mapgenie.io/new-world/maps/aeternum?locationIds=114080) |
 
 [The Old Man Who Cried Corruption]: https://nwdb.info/db/quest/0904_0901_thehermitfl
 [Old Stone Remembers]: https://nwdb.info/db/quest/9901_0008_oldstoneremembers
