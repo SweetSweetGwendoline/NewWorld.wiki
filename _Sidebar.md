@@ -24,6 +24,7 @@
 
   <li><a href="../wiki/Gathering">Gathering</a>
     <ul>
+      <li><a href="../wiki/%F0%9F%8C%BF-Harvesting">🌿 Harvesting</a></li>
       <li><a href="../wiki/%F0%9F%90%9F-Fishing">🐟 Fishing</a></li>
     </ul>
   </li>
