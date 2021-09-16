@@ -1,6 +1,6 @@
 | Icon | Level | Expedition | Key | Quests |
 |:---:|:---:|:---:|:---:|:---|
-| ![expedition_amrine] | `25` | **Amarine Excavation** | [Amrine Tuning Orb] | [Bones For Barkimedes (Expedition)]<br/>[Foreman's Ledger (Expedition)]<br/>[Seeing Clearly (Expedition)]<br/>[Bones For Barkimedes (Expedition)] * |
+| ![expedition_amrine] | `25` | **[Amrine Excavation]** | **[Amrine Tuning Orb]** | [Bones For Barkimedes (Expedition)]<br/>[Foreman's Ledger (Expedition)]<br/>[Seeing Clearly (Expedition)]<br/>[Bones For Barkimedes (Expedition)] * |
 | ![expedition_obelisk] | `35` | **Starstone Barrows** | [Starstone Tuning Orb] | [Reaper's Locus (Expedition)]<br/>[Starstone of Shattering (Expedition)]<br/>[More Bones for Barkimedes (Expedition)] * |
 | ![expedition_depths] | `45` | **The Depths** | [Depths Tuning Orb] | [Archdeacon Azamela (Expedition)]<br/>[Meat For Nekumanesh (Expedition)] * |
 | ![expedition_shipyard] | `55` | **Dynasty Shipyard** | [Dynasty Tuning Orb] | [End of Her Reign (Expedition)]<br/>[Justice For The Dynasty (Expedition)] * |
@@ -44,7 +44,9 @@
 > - [The Original Guardian (Expedition)](https://nwdb.info/db/quest/0502_0106_primevalcyclops)
 -->
 
-[Amrine Tuning Orb]: https://nwdb.info/db/recipe/Recipe_KeyAmrine
+[Amrine Excavation]: https://mapgenie.io/new-world/maps/aeternum?locationIds=114171
+
+[Amrine Tuning Orb]: https://nwdb.info/db/recipe/keyamrine
 [Starstone Tuning Orb]: https://nwdb.info/db/recipe/Recipe_KeyShattered
 [Depths Tuning Orb]: https://nwdb.info/db/recipe/Recipe_KeyDepts
 [Dynasty Tuning Orb]: https://nwdb.info/db/recipe/Recipe_KeyDynasty
