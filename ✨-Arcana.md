@@ -1,0 +1,25 @@
+## 🔰 200 Arcana
+
+| Source | Min | Max |
+|:---|:---:|:---:|
+| 200 Arcana | 500 | 525 |
+| Material | 15 | 15 |
+| Material | 15 | 15 |
+| Material | 15 | 15 |
+| [Sweet Wild Berry Infusion] | 15 | 15 |
+| [Arcanist Mastery] Earring | 5 | 5 |
+| [Arcanist Expertise] Helmet | 2 | 2 |
+| [Arcanist Expertise] Chest | 2 | 2 |
+| [Arcanist Expertise] Glove | 2 | 2 |
+| [Arcanist Expertise] Pants | 2 | 2 |
+| [Arcanist Expertise] Shoes | 2 | 2 |
+| [Major Arcana Crafting Trophy] | 5 | 0 |
+| [Major Arcana Crafting Trophy] | 5 | 0 |
+| [Major Arcana Crafting Trophy] | 5 | 0 |
+| Town Project | 5 | 0 |
+|  | 595 | 600 |
+
+[Sweet Wild Berry Infusion]: https://nwdb.info/db/item/foodarcanistt5
+[Arcanist Mastery]: https://nwdb.info/db/perk/perkid_earring_arcanist
+[Arcanist Expertise]: https://nwdb.info/db/perk/perkid_armor_arcanist
+[Major Arcana Crafting Trophy]: https://nwdb.info/db/item/house_housingitem_buff_alchemy_bonus_t3
