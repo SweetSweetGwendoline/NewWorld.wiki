@@ -1,11 +1,11 @@
 ## Harvesting Sickle
-| Image| Item | Engineering | Level | Gather Speed |
-|---|:---|:---|:---:|:---:|
-| ![1hsicklet1] | [Flint Harvesting Sickle] | `Engineering 0` | `0` | 100% |
-| ![1hsicklet2] | [Iron Harvesting Sickle] | `Engineering 0` | `5`-`10` | 225% |
-| ![1hsicklet3] | [Steel Harvesting Sickle] | `Engineering 50` | `15`-`20` | 350% |
-| ![1hsicklet4] | [Starmetal Harvesting Sickle] | `Engineering 100` | `35`-`40` | 550% |
-| ![1hsicklet5] | [Orichalcum Harvesting Sickle] | `Engineering 150` | `55`-`60` | 850% |
+| Image| Item | Engineering | Level | GS | Gather Speed |
+|---|:---|:---|:---:|:---:|:---:|
+| ![1hsicklet1] | [Flint Harvesting Sickle (T1)] | `Engineering 0` | `0` | 100 | 100% |
+| ![1hsicklet2] | [Iron Harvesting Sickle (T2)] | `Engineering 0` | `5`-`19` | 200-300 | 225% |
+| ![1hsicklet3] | [Steel Harvesting Sickle (T3)] | `Engineering 50` | `20`-`39` | 300-400 | 350% |
+| ![1hsicklet4] | [Starmetal Harvesting Sickle (T4)] | `Engineering 100` | `40`-`59` | 400-500 | 550% |
+| ![1hsicklet5] | [Orichalcum Harvesting Sickle (T5)] | `Engineering 150` | `60` | 500-600 | 850% |
 
 ## Harvester T3
 | Image | Item | Stats | Buff |
@@ -35,11 +35,11 @@
 | ![feet_horticulturistt2] | [Harvester Shoes (T5)] | +25 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
 
 <!-- Items -->
-[Flint Harvesting Sickle]: https://nwdb.info/db/item/1hsicklet1
-[Iron Harvesting Sickle]: https://nwdb.info/db/item/1hsicklet2
-[Steel Harvesting Sickle]: https://nwdb.info/db/item/1hsicklet3
-[Starmetal Harvesting Sickle]: https://nwdb.info/db/item/1hsicklet4
-[Orichalcum Harvesting Sickle]: https://nwdb.info/db/item/1hsicklet5
+[Flint Harvesting Sickle (T1)]: https://nwdb.info/db/item/1hsicklet1
+[Iron Harvesting Sickle (T2)]: https://nwdb.info/db/item/1hsicklet2
+[Steel Harvesting Sickle (T3)]: https://nwdb.info/db/item/1hsicklet3
+[Starmetal Harvesting Sickle (T4)]: https://nwdb.info/db/item/1hsicklet4
+[Orichalcum Harvesting Sickle (T5)]: https://nwdb.info/db/item/1hsicklet5
 
 [Reinforced Harvesting Luck]: https://nwdb.info/db/perk/perkid_armor_harvestingluck
 
