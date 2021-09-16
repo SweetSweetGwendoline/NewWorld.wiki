@@ -69,7 +69,7 @@
 [Fur]: https://nwdb.info/db/item/furt3
 
 <!-- Items -->
-[Linen Shirt (T2)]: https://nwdb.info/db/recipe/procedural_clothchestt2
+[Linen Shirt (T2)]: https://nwdb.info/db/item/lightchest_clotht2
 [Rugged Fur Gloves (T3)]: https://nwdb.info/db/recipe/Procedural_FurHandsT3
 [Layered Fur Coat (T4)]: https://nwdb.info/db/recipe/Procedural_FurChestT4
 
