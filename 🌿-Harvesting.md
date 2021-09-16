@@ -1,11 +1,11 @@
 ## T3
 | Image | Item | Stats | Buff |
 |---|---|---|---|
-| ![m_harvester_head] | [Harvester’s Hat] | +15 Int | **[Reinforced Harvesting Luck]** While Harvesting gain 3.8% chance at finding rare items. |
-| ![m_harvester_chest] | [Harvester Shirt] | +15 Int | **[Reinforced Harvesting Luck]** While Harvesting gain 3.8% chance at finding rare items. |
-| ![m_harvester_hands] | [Harvester Gloves] | +15 Int | **[Reinforced Harvesting Luck]** While Harvesting gain 3.8% chance at finding rare items. |
-| ![m_harvester_legs] | [Harvester Pants] | +15 Int | **[Reinforced Harvesting Luck]** While Harvesting gain 3.8% chance at finding rare items. |
-| ![m_harvester_feet] | [Harvester Shoes] | +15 Int | **[Reinforced Harvesting Luck]** While Harvesting gain 3.8% chance at finding rare items. |
+| ![m_harvester_head] | [Harvester’s Hat] | +15 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 3.8% chance at finding rare items. |
+| ![m_harvester_chest] | [Harvester Shirt] | +15 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 3.8% chance at finding rare items. |
+| ![m_harvester_hands] | [Harvester Gloves] | +15 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 3.8% chance at finding rare items. |
+| ![m_harvester_legs] | [Harvester Pants] | +15 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 3.8% chance at finding rare items. |
+| ![m_harvester_feet] | [Harvester Shoes] | +15 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 3.8% chance at finding rare items. |
 
 <!-- Items -->
 [Reinforced Harvesting Luck]: https://nwdb.info/db/perk/perkid_armor_harvestingluck
