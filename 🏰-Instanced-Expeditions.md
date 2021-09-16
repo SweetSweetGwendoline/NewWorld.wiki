@@ -1,9 +1,9 @@
 | Icon | Level | Expedition | Key | Quests |
 |:---:|:---:|:---:|:---:|:---|
-| ![expedition_amrine] | `25` | [Amrine Excavation] | **[Amrine Tuning Orb]** | [Bones For Barkimedes (Expedition)]<br/>[Foreman's Ledger (Expedition)]<br/>[Seeing Clearly (Expedition)]<br/>[Bones For Barkimedes (Expedition)] * |
-| ![expedition_obelisk] | `35` | [Starstone Barrows] | **[Starstone Tuning Orb]** | [Reaper's Locus (Expedition)]<br/>[Starstone of Shattering (Expedition)]<br/>[More Bones for Barkimedes (Expedition)] * |
-| ![expedition_depths] | `45` | [The Depths] | **[Depths Tuning Orb]** | [Archdeacon Azamela (Expedition)]<br/>[Meat For Nekumanesh (Expedition)] * |
-| ![expedition_shipyard] | `55` | [Dynasty Shipyard] | **[Dynasty Tuning Orb]** | [End of Her Reign (Expedition)]<br/>[Justice For The Dynasty (Expedition)] * |
+| ![expedition_amrine] | `25` | [Amrine Excavation] | **[Amrine Tuning Orb]** | [Bones For Barkimedes (Expedition)]<br/>[Foreman's Ledger (Expedition)]<br/>[Seeing Clearly (Expedition)]<br/>[Bones For Barkimedes (Expedition) *] |
+| ![expedition_obelisk] | `35` | [Starstone Barrows] | **[Starstone Tuning Orb]** | [Reaper's Locus (Expedition)]<br/>[Starstone of Shattering (Expedition)]<br/>[More Bones for Barkimedes (Expedition) *] |
+| ![expedition_depths] | `45` | [The Depths] | **[Depths Tuning Orb]** | [Archdeacon Azamela (Expedition)]<br/>[Meat For Nekumanesh (Expedition) *] |
+| ![expedition_shipyard] | `55` | [Dynasty Shipyard] | **[Dynasty Tuning Orb]** | [End of Her Reign (Expedition)]<br/>[Justice For The Dynasty (Expedition) *] |
 | ![expedition_genesis] | `65` | [Garden of Genesis] | **[Genesis Tuning Orb]** | [Anguine Anguish (Expedition)]<br/>[Ultimate Blight Defense (Expedition)] |
 | ![expedition_lazarus] | `65` | [Lazarus Instrumentality] | **[Lazarus Tuning Orb]** | [Baetylus Headpiece (Expedition)]<br/>[The Original Guardian (Expedition)] |
 > \* Quest is repeatable
@@ -36,17 +36,17 @@
 [Bones For Barkimedes (Expedition)]: https://nwdb.info/db/quest/0699_0103_BarkimedesPup
 [Foreman's Ledger (Expedition)]: https://nwdb.info/db/quest/0411_0413_amrine
 [Seeing Clearly (Expedition)]: https://nwdb.info/db/quest/0611_0102_seeingclearly
-[Bones For Barkimedes (Expedition)]: https://nwdb.info/db/quest/0699_0101_Barkimedes
+[Bones For Barkimedes (Expedition) *]: https://nwdb.info/db/quest/0699_0101_Barkimedes
 
 [Reaper's Locus (Expedition)]: https://nwdb.info/db/quest/0210_0102_reaperslocus
 [Starstone of Shattering (Expedition)]: https://nwdb.info/db/quest/0411_0414_shattered
-[More Bones for Barkimedes (Expedition)]: https://nwdb.info/db/quest/0699_0102_Barkimedes2
+[More Bones for Barkimedes (Expedition) *]: https://nwdb.info/db/quest/0699_0102_Barkimedes2
 
 [Archdeacon Azamela (Expedition)]: https://nwdb.info/db/quest/1502_1511_ultimateenemy
-[Meat For Nekumanesh (Expedition)]: https://nwdb.info/db/quest/1599_1513_nekumanesh
+[Meat For Nekumanesh (Expedition) *]: https://nwdb.info/db/quest/1599_1513_nekumanesh
 
 [End of Her Reign (Expedition)]: https://nwdb.info/db/quest/0811_0803_endofherreign
-[Justice For The Dynasty (Expedition)]: https://nwdb.info/db/quest/0899_0801_liberation
+[Justice For The Dynasty (Expedition) *]: https://nwdb.info/db/quest/0899_0801_liberation
 
 [Anguine Anguish (Expedition)]: https://nwdb.info/db/quest/1403a_0301_gkw
 [Ultimate Blight Defense (Expedition)]: https://nwdb.info/db/quest/0718_0103_ultimatedefense
