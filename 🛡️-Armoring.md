@@ -1,13 +1,15 @@
+## 👜 Bags
 | Armoring | Item | Level | Encumbrance | Holding Rune |
 |:---|:---|:---:|:---:|:---:|
-| `Armoring 0` | [Coarse Leather Adventurer's Satchel] | `5`-`10` | +100 | [Minor Rune of Holding]<br/>*(1000 Token and 250 Gold)* |
-| `Armoring 50` | [Rugged Leather Adventurer's Satchel] | `15`-`20` | +150 | [Major Rune of Holding]<br/>*(3000 Token and 500 Gold)* |
-| `Armoring 100` | [Layered Leather Adventurer's Satchel] | `35`-`40` | +225 | [Greater Rune of Holding]<br/>*(5000 Token and 1000 Gold)* |
-| `Armoring 150` | [Infused Leather Adventurer's Satchel] | `55`-`60` | +300 | [Grand Rune of Holding]<br/>*(7500 Token and 1500 Gold)* |
+| `Armoring 0` | **[Coarse Leather Adventurer's Satchel]** | `5`-`10` | +100 | **[Minor Rune of Holding]**<br/>*(1000 Token and 250 Gold)* |
+| `Armoring 50` | **[Rugged Leather Adventurer's Satchel]** | `15`-`20` | +150 | **[Major Rune of Holding]**<br/>*(3000 Token and 500 Gold)* |
+| `Armoring 100` | **[Layered Leather Adventurer's Satchel]** | `35`-`40` | +225 | **[Greater Rune of Holding]**<br/>*(5000 Token and 1000 Gold)* |
+| `Armoring 150` | **[Infused Leather Adventurer's Satchel]** | `55`-`60` | +300 | **[Grand Rune of Holding]**<br/>*(7500 Token and 1500 Gold)* |
 
-> Leveling `Armoring 0 to 50`
+🎓 Leveling
+> `0 to 50`
 > 
-> | 26 | [Linen Shirt] (Tier II) |
+> | 26 | [Linen Shirt (T2)] |
 > |:---:|:---|
 > | 2288 | [Fibers] |
 > | 1248 | [Raw Hide] |
@@ -67,9 +69,9 @@
 [Fur]: https://nwdb.info/db/item/FurT3
 
 <!-- Items -->
-[Linen Shirt]: https://nwdb.info/db/recipe/procedural_clothchestt2
-[Rugged Fur Gloves]: https://nwdb.info/db/recipe/Procedural_FurHandsT3
-[Layered Fur Coat]: https://nwdb.info/db/recipe/Procedural_FurChestT4
+[Linen Shirt (T2)]: https://nwdb.info/db/recipe/procedural_clothchestt2
+[Rugged Fur Gloves (T3)]: https://nwdb.info/db/recipe/Procedural_FurHandsT3
+[Layered Fur Coat (T4)]: https://nwdb.info/db/recipe/Procedural_FurChestT4
 
 <!-- GS Source -->
 [Spicy Cabbage Soup]: https://nwdb.info/db/item/foodarmorert5
