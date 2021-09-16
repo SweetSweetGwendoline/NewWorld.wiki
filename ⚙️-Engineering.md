@@ -1,13 +1,13 @@
 | Engineering | Item | Level | Gather Speed |
 |:---|:---|:---:|:---:|
-| `Engineering 0` | [Tools (Tier II)] | `5`-`10` | 125% |
-| `Engineering 50` | [Tools (Tier III)] | `15`-`20` | 250% |
-| `Engineering 100` | [Tools (Tier IV)] | `35`-`40` | 400% |
-| `Engineering 150` | [Tools (Tier V)] | `55`-`60` | 625% |
+| `Engineering 0` | **[Tools (T2)]** | `5`-`10` | 125% |
+| `Engineering 50` | **[Tools (T3)]** | `15`-`20` | 250% |
+| `Engineering 100` | **[Tools (T4)]** | `35`-`40` | 400% |
+| `Engineering 150` | **[Tools (T5)]** | `55`-`60` | 625% |
 
 > Leveling `Engineering 0 to 50`
 > 
-> | 93 | [Iron Hatchet] (Tier II) | 55 | [Treated Wood Spear] (Tier II) | 103 | [Iron Arrow] (Tier II) |
+> | 93 | [Iron Hatchet (T2)] | 55 | [Treated Wood Spear (T2)] | 103 | [Iron Arrow (T2)] |
 > |:---|:---|:---|:---|:---|:---|
 > | 2640 | [Iron Ore] | 1100 | [Iron Ore] | 1648 | [Iron Ore] |
 > | 774 | [Green Wood]| 2200 | [Green Wood] | 824 | [Green Wood] |
@@ -54,9 +54,9 @@
 
 
 <!-- Items -->
-[Iron Hatchet]: https://nwdb.info/db/recipe/Procedural_HatchetT2
-[Treated Wood Spear]: https://nwdb.info/db/recipe/Procedural_SpearT2
-[Iron Arrow]: https://nwdb.info/db/recipe/ArrowT2
+[Iron Hatchet (T2)]: https://nwdb.info/db/recipe/Procedural_HatchetT2
+[Treated Wood Spear (T2)]: https://nwdb.info/db/recipe/Procedural_SpearT2
+[Iron Arrow (T2)]: https://nwdb.info/db/recipe/ArrowT2
 
 <!-- Materials -->
 [Iron Ore]: https://nwdb.info/db/item/OreT1
@@ -65,10 +65,10 @@
 [Feathers]: https://nwdb.info/db/item/FeatherT1
 
 <!-- Tools -->
-[Tools (Tier II)]: https://nwdb.info/db/items/tools/page/1?tier=2&sort=gs_desc
-[Tools (Tier III)]: https://nwdb.info/db/items/tools/page/1?tier=3&sort=gs_desc
-[Tools (Tier IV)]: https://nwdb.info/db/items/tools/page/1?tier=4&sort=gs_desc
-[Tools (Tier V)]: https://nwdb.info/db/items/tools/page/1?tier=5&sort=gs_desc
+[Tools (T2)]: https://nwdb.info/db/items/tools/page/1?tier=2&sort=gs_desc
+[Tools (T3)]: https://nwdb.info/db/items/tools/page/1?tier=3&sort=gs_desc
+[Tools (T4)]: https://nwdb.info/db/items/tools/page/1?tier=4&sort=gs_desc
+[Tools (T5)]: https://nwdb.info/db/items/tools/page/1?tier=5&sort=gs_desc
 
 <!-- Perks -->
 [Harvesting Luck]: https://nwdb.info/db/perk/perkid_tools_harvestingluck
