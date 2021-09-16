@@ -1,11 +1,11 @@
-## Tools
+## Harvesting Sickle
 | Image| Item | Engineering | Level | Gather Speed |
 |---|:---|:---|:---:|:---:|
-| | [Flint Harvesting Sickle] | `Engineering 0` | `0` | 100% |
-| | [Iron Harvesting Sickle] | `Engineering 0` | `5`-`10` | 225% |
-| | [Steel Harvesting Sickle] | `Engineering 50` | `15`-`20` | 350% |
-| | [Starmetal Harvesting Sickle] | `Engineering 100` | `35`-`40` | 550% |
-| | [Orichalcum Harvesting Sickle] | `Engineering 150` | `55`-`60` | 850% |
+| ![1hsicklet1] | [Flint Harvesting Sickle] | `Engineering 0` | `0` | 100% |
+| ![1hsicklet2] | [Iron Harvesting Sickle] | `Engineering 0` | `5`-`10` | 225% |
+| ![1hsicklet3] | [Steel Harvesting Sickle] | `Engineering 50` | `15`-`20` | 350% |
+| ![1hsicklet4] | [Starmetal Harvesting Sickle] | `Engineering 100` | `35`-`40` | 550% |
+| ![1hsicklet5] | [Orichalcum Harvesting Sickle] | `Engineering 150` | `55`-`60` | 850% |
 
 ## Harvester T3
 | Image | Item | Stats | Buff |
@@ -62,6 +62,12 @@
 [Harvester Shoes (T5)]: https://nwdb.info/db/item/clothingfeet_horticulturistt5
 
 <!-- Images -->
+[1hsicklet1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/1hsicklet1.png
+[1hsicklet2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/1hsicklet2.png
+[1hsicklet3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/1hsicklet3.png
+[1hsicklet4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/1hsicklet4.png
+[1hsicklet5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/1hsicklet5.png
+
 [m_harvester_head]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/m_harvester_head.png
 [m_harvester_chest]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/m_harvester_chest.png
 [m_harvester_hands]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/m_harvester_hands.png
