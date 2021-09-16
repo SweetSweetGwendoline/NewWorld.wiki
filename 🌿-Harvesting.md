@@ -1,4 +1,4 @@
-## T3 (400 GS)
+## Harvester T3
 | Image | Item | Stats | Buff |
 |---|---|---|---|
 | ![m_harvester_head] | [Harvester Hat (T3)] | +15 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 3.8% chance at finding rare items. |
