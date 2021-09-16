@@ -51,22 +51,22 @@
 |  | 595 | 600 |
 
 <!-- Bags -->
-[Coarse Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/Procedural_BagAT2
-[Rugged Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/Procedural_BagAT3
-[Layered Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/Procedural_BagAT4
-[Infused Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/Procedural_BagAT5
+[Coarse Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/bagat2
+[Rugged Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/bagat3
+[Layered Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/bagat4
+[Infused Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/bagat5
 
 <!-- Runes -->
-[Minor Rune of Holding]: https://nwdb.info/db/item/HoldingRuneT2
-[Major Rune of Holding]: https://nwdb.info/db/item/HoldingRuneT3
-[Greater Rune of Holding]: https://nwdb.info/db/item/HoldingRuneT4
-[Grand Rune of Holding]: https://nwdb.info/db/item/HoldingRuneT5
+[Minor Rune of Holding]: https://nwdb.info/db/item/holdingrunet2
+[Major Rune of Holding]: https://nwdb.info/db/item/holdingrunet3
+[Greater Rune of Holding]: https://nwdb.info/db/item/holdingrunet4
+[Grand Rune of Holding]: https://nwdb.info/db/item/holdingrunet5
 
 <!-- Materials -->
-[Fibers]: https://nwdb.info/db/item/FiberT1
-[Raw Hide]: https://nwdb.info/db/item/RawhideT1
-[Iron Ore]: https://nwdb.info/db/item/OreT1
-[Fur]: https://nwdb.info/db/item/FurT3
+[Fibers]: https://nwdb.info/db/item/fibert1
+[Raw Hide]: https://nwdb.info/db/item/rawhidet1
+[Iron Ore]: https://nwdb.info/db/item/oret1
+[Fur]: https://nwdb.info/db/item/furt3
 
 <!-- Items -->
 [Linen Shirt (T2)]: https://nwdb.info/db/recipe/procedural_clothchestt2
