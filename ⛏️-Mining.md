@@ -17,6 +17,13 @@
 | ![m_miner_feet] | **[Miner Shoes (T3)]** | **[15 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 3.8% chance at finding rare items. |
 
 ## Miner T4
+| Image | Item | Attribute | Perk |
+|---|---|---|---|
+| ![m_miner_head] | **[Miner Hat (T4)]** | **[20 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 4.4% chance at finding rare items. |
+| ![m_miner_chest] | **[Miner Shirt (T4)]** | **[20 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 4.4% chance at finding rare items. |
+| ![m_miner_hands] | **[Miner Gloves (T4)]** | **[20 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 4.4% chance at finding rare items. |
+| ![m_miner_legs] | **[Miner Pants (T4)]** | **[20 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 4.4% chance at finding rare items. |
+| ![m_miner_feet] | **[Miner Shoes (T4)]** | **[20 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 4.4% chance at finding rare items. |
 
 ## Miner T5
 
@@ -37,6 +44,13 @@
 [Miner Gloves (T3)]: https://nwdb.info/db/item/clothinghands_minert3
 [Miner Pants (T3)]: https://nwdb.info/db/item/clothinglegs_minert3
 [Miner Shoes (T3)]: https://nwdb.info/db/item/clothingfeet_minert3
+
+[20 Strength]: https://nwdb.info/db/perk/perkid_stat_armorsoldier
+[Miner Hat (T4)]: https://nwdb.info/db/item/clothinghead_minert4
+[Miner Shirt (T4)]: https://nwdb.info/db/item/clothingchest_minert4
+[Miner Gloves (T4)]: https://nwdb.info/db/item/clothinghands_minert4
+[Miner Pants (T4)]: https://nwdb.info/db/item/clothinglegs_minert4
+[Miner Shoes (T4)]: https://nwdb.info/db/item/clothingfeet_minert4
 
 <!-- Images -->
 [1hpickt1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/1hpickt1.png
