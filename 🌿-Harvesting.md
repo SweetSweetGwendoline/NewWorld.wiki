@@ -1,3 +1,12 @@
+## Tools
+| Image| Item | Engineering | Level | Gather Speed |
+|---|:---|:---|:---:|:---:|
+| | [Flint Harvesting Sickle] | `Engineering 0` | `0` | 100% |
+| | [Iron Harvesting Sickle] | `Engineering 0` | `5`-`10` | 225% |
+| | [Steel Harvesting Sickle] | `Engineering 50` | `15`-`20` | 350% |
+| | [Starmetal Harvesting Sickle] | `Engineering 100` | `35`-`40` | 550% |
+| | [Orichalcum Harvesting Sickle] | `Engineering 150` | `55`-`60` | 850% |
+
 ## Harvester T3
 | Image | Item | Stats | Buff |
 |---|---|---|---|
@@ -26,7 +35,14 @@
 | ![feet_horticulturistt2] | [Harvester Shoes (T5)] | +25 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
 
 <!-- Items -->
+[Flint Harvesting Sickle]: https://nwdb.info/db/item/1hsicklet1
+[Iron Harvesting Sickle]: https://nwdb.info/db/item/1hsicklet2
+[Steel Harvesting Sickle]: https://nwdb.info/db/item/1hsicklet3
+[Starmetal Harvesting Sickle]: https://nwdb.info/db/item/1hsicklet4
+[Orichalcum Harvesting Sickle]: https://nwdb.info/db/item/1hsicklet5
+
 [Reinforced Harvesting Luck]: https://nwdb.info/db/perk/perkid_armor_harvestingluck
+
 [Harvester Hat (T3)]: https://nwdb.info/db/item/clothinghead_horticulturistt3
 [Harvester Shirt (T3)]: https://nwdb.info/db/item/clothingchest_horticulturistt3
 [Harvester Gloves (T3)]: https://nwdb.info/db/item/clothinghands_horticulturistt3
