@@ -1,11 +1,11 @@
 ## Harvesting Sickle
-| Image| Item | Engineering | Level | GS | Gather Speed |
-|---|:---|:---|:---:|:---:|:---:|
-| ![1hsicklet1] | [Flint Harvesting Sickle (T1)] | `Engineering 0` | `0` | 100 | 100% |
-| ![1hsicklet2] | [Iron Harvesting Sickle (T2)] | `Engineering 0` | `5`-`19` | 200-300 | 225% |
-| ![1hsicklet3] | [Steel Harvesting Sickle (T3)] | `Engineering 50` | `20`-`39` | 300-400 | 350% |
-| ![1hsicklet4] | [Starmetal Harvesting Sickle (T4)] | `Engineering 100` | `40`-`59` | 400-500 | 550% |
-| ![1hsicklet5] | [Orichalcum Harvesting Sickle (T5)] | `Engineering 150` | `60` | 500-600 | 850% |
+| Image| Item | Engineering | Level | Gather Speed |
+|---|:---|:---|:---:|:---:|
+| ![1hsicklet1] | [Flint Harvesting Sickle (T1)] | `Engineering 0` | `0` | 100% |
+| ![1hsicklet2] | [Iron Harvesting Sickle (T2)] | `Engineering 0` | `5`-`19` | 225% |
+| ![1hsicklet3] | [Steel Harvesting Sickle (T3)] | `Engineering 50` | `20`-`39` | 350% |
+| ![1hsicklet4] | [Starmetal Harvesting Sickle (T4)] | `Engineering 100` | `40`-`59` | 550% |
+| ![1hsicklet5] | [Orichalcum Harvesting Sickle (T5)] | `Engineering 150` | `60` | 850% |
 
 ## Harvester T3
 | Image | Item | Stats | Buff |
