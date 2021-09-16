@@ -7,6 +7,24 @@
 | ![m_harvester_legs] | [Harvester Pants (T3)] | +15 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 3.8% chance at finding rare items. |
 | ![m_harvester_feet] | [Harvester Shoes (T3)] | +15 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 3.8% chance at finding rare items. |
 
+## Harvester T4
+| Image | Item | Stats | Buff |
+|---|---|---|---|
+| ![m_harvester_head] | [Harvester Hat (T4)] | +20 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 4.4% chance at finding rare items. |
+| ![m_harvester_chest] | [Harvester Shirt (T4)] | +20 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 4.4% chance at finding rare items. |
+| ![m_harvester_hands] | [Harvester Gloves (T4)] | +20 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 4.4% chance at finding rare items. |
+| ![m_harvester_legs] | [Harvester Pants (T4)] | +20 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 4.4% chance at finding rare items. |
+| ![m_harvester_feet] | [Harvester Shoes (T4)] | +20 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 4.4% chance at finding rare items. |
+
+## Harvester T5
+| Image | Item | Stats | Buff |
+|---|---|---|---|
+| ![m_harvester_head] | [Harvester Hat (T5)] | +25 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
+| ![m_harvester_chest] | [Harvester Shirt (T5)] | +25 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
+| ![m_harvester_hands] | [Harvester Gloves (T5)] | +25 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
+| ![m_harvester_legs] | [Harvester Pants (T5)] | +25 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
+| ![m_harvester_feet] | [Harvester Shoes (T5)] | +25 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
+
 <!-- Items -->
 [Reinforced Harvesting Luck]: https://nwdb.info/db/perk/perkid_armor_harvestingluck
 [Harvester Hat (T3)]: https://nwdb.info/db/item/clothinghead_horticulturistt3
@@ -14,6 +32,18 @@
 [Harvester Gloves (T3)]: https://nwdb.info/db/item/clothinghands_horticulturistt3
 [Harvester Pants (T3)]: https://nwdb.info/db/item/clothinglegs_horticulturistt3
 [Harvester Shoes (T3)]: https://nwdb.info/db/item/clothingfeet_horticulturistt3
+
+[Harvester Hat (T4)]: https://nwdb.info/db/item/clothinghead_horticulturistt4
+[Harvester Shirt (T4)]: https://nwdb.info/db/item/clothingchest_horticulturistt4
+[Harvester Gloves (T4)]: https://nwdb.info/db/item/clothinghands_horticulturistt4
+[Harvester Pants (T4)]: https://nwdb.info/db/item/clothinglegs_horticulturistt4
+[Harvester Shoes (T4)]: https://nwdb.info/db/item/clothingfeet_horticulturistt4
+
+[Harvester Hat (T5)]: https://nwdb.info/db/item/clothinghead_horticulturistt5
+[Harvester Shirt (T5)]: https://nwdb.info/db/item/clothingchest_horticulturistt5
+[Harvester Gloves (T5)]: https://nwdb.info/db/item/clothinghands_horticulturistt5
+[Harvester Pants (T5)]: https://nwdb.info/db/item/clothinglegs_horticulturistt5
+[Harvester Shoes (T5)]: https://nwdb.info/db/item/clothingfeet_horticulturistt5
 
 <!-- Images -->
 [m_harvester_head]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/m_harvester_head.png
