@@ -1,8 +1,9 @@
 ## [🗃️Item Database](https://nwdb.info/db/items/page/1)
 https://nwdb.info/
 
-## [🗺️ Map](https://www.newworld-map.com/)
+## 🗺️ Map
 https://www.newworld-map.com/
+https://mapgenie.io/new-world/maps/aeternum
 
 <!--
 **Recommended Filter**
