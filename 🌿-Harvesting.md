@@ -9,7 +9,7 @@
 
 ## Harvesting Gathering Trophy
 | Image| Item | Engineering |
-|---|:---:|:---|
+|---|:---:|:---:|
 | ![house_housingitem_buff_harvesting_bonus_t1] | **[Minor Harvesting Gathering Trophy (T3)]** | `Furnishing 75` |
 | ![house_housingitem_buff_harvesting_bonus_t2] | **[Basic Harvesting Gathering Trophy (T4)]** | `Furnishing 150` |
 | ![house_housingitem_buff_harvesting_bonus_t3] | **[Major Harvesting Gathering Trophy (T5)]** | `Furnishing 200` |
