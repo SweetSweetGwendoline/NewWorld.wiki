@@ -1,11 +1,18 @@
 ## Mining Pick
 | Image| Item | Engineering | Level | Gather Speed |
-|---|:---|:---|:---:|:---:|
+|---|:---:|:---:|:---:|:---:|
 | ![1hpickt1] | **[Flint Mining Pick (T1)]** | `Engineering 0` | `0` | 100% |
 | ![2hpickt2] | **[Iron Mining Pickaxe (T2)]** | `Engineering 0` | `5`-`19` | 225% |
 | ![2hpickt3] | **[Steel Mining Pickaxe (T3)]** | `Engineering 50` | `20`-`39` | 350% |
 | ![2hpickt4] | **[Starmetal Mining Pickaxe (T4)]** | `Engineering 100` | `40`-`59` | 550% |
 | ![2hpickt5] | **[Orichalcum Mining Pickaxe (T5)]** | `Engineering 150` | `60` | 850% |
+
+## Mining Gathering Trophy
+| Image| Item | Engineering |
+|---|:---:|:---:|
+| ![house_housingitem_buff_mining_bonus_t1] | **[Minor Mining Gathering Trophy (T2)]** | `Furnishing 75` |
+| ![house_housingitem_buff_mining_bonus_t2] | **[Basic Mining Gathering Trophy (T3)]** | `Furnishing 150` |
+| ![house_housingitem_buff_mining_bonus_t3] | **[Major Mining Gathering Trophy (T4)]** | `Furnishing 200` |
 
 ## Miner T3
 | Image | Item | Attribute | Perk |
@@ -41,6 +48,10 @@
 [Starmetal Mining Pickaxe (T4)]: https://nwdb.info/db/item/2hpickt4
 [Orichalcum Mining Pickaxe (T5)]: https://nwdb.info/db/item/2hpickt5
 
+[Minor Mining Gathering Trophy (T2)]: https://nwdb.info/db/item/house_housingitem_buff_mining_bonus_t1
+[Basic Mining Gathering Trophy (T3)]: https://nwdb.info/db/item/house_housingitem_buff_mining_bonus_t2
+[Major Mining Gathering Trophy (T4)]: https://nwdb.info/db/item/house_housingitem_buff_mining_bonus_t3
+
 [Reinforced Mining Luck]: https://nwdb.info/db/perk/perkid_armor_miningluck
 
 [15 Strength]: https://nwdb.info/db/perk/perkid_stat_armorsoldier
@@ -70,6 +81,10 @@
 [2hpickt3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/2hpickt3.png
 [2hpickt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/2hpickt4.png
 [2hpickt5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/2hpickt5.png
+
+[house_housingitem_buff_mining_bonus_t1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_mining_bonus_t1.png
+[house_housingitem_buff_mining_bonus_t2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_mining_bonus_t2.png
+[house_housingitem_buff_mining_bonus_t3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_mining_bonus_t3.png
 
 [m_miner_head]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_miner_head.png
 [m_miner_chest]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_miner_chest.png
