@@ -1,5 +1,4 @@
 ## Mining Pick
-
 | Image| Item | Engineering | Level | Gather Speed |
 |---|:---|:---|:---:|:---:|
 | ![1hpickt1] | [Flint Mining Pick (T1)] | `Engineering 0` | `0` | 100% |
@@ -9,6 +8,13 @@
 | ![2hpickt5] | [Orichalcum Mining Pickaxe (T5)] | `Engineering 150` | `60` | 850% |
 
 ## Miner T3
+| Image | Item | Attribute | Perk |
+|---|---|---|---|
+| ![m_miner_head] | **[Miner Hat (T3)]** | **[15 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 3.8% chance at finding rare items. |
+| ![m_miner_chest] | **[Miner Shirt (T3)]** | **[15 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 3.8% chance at finding rare items. |
+| ![m_miner_hands] | **[Miner Gloves (T3)]** | **[15 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 3.8% chance at finding rare items. |
+| ![m_miner_legs] | **[Miner Pants (T3)]** | **[15 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 3.8% chance at finding rare items. |
+| ![m_miner_feet] | **[Miner Shoes (T3)]** | **[15 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 3.8% chance at finding rare items. |
 
 ## Miner T4
 
@@ -23,9 +29,24 @@
 [Starmetal Mining Pickaxe (T4)]: https://nwdb.info/db/item/2hpickt4
 [Orichalcum Mining Pickaxe (T5)]: https://nwdb.info/db/item/2hpickt5
 
+[Reinforced Mining Luck]: https://nwdb.info/db/perk/perkid_armor_miningluck
+
+[15 Strength]: https://nwdb.info/db/perk/perkid_stat_armorsoldier
+[Miner Hat (T3)]: https://nwdb.info/db/item/clothinghead_minert3
+[Miner Shirt (T3)]: https://nwdb.info/db/item/clothingchest_minert3
+[Miner Gloves (T3)]: https://nwdb.info/db/item/clothinghands_minert3
+[Miner Pants (T3)]: https://nwdb.info/db/item/clothinglegs_minert3
+[Miner Shoes (T3)]: https://nwdb.info/db/item/clothingfeet_minert3
+
 <!-- Images -->
 [1hpickt1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/1hpickt1.png
 [2hpickt2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/2hpickt2.png
 [2hpickt3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/2hpickt3.png
 [2hpickt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/2hpickt4.png
 [2hpickt5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/2hpickt5.png
+
+[m_miner_head]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_miner_head.png
+[m_miner_chest]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_miner_chest.png
+[m_miner_hands]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_miner_hands.png
+[m_miner_legs]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_miner_legs.png
+[m_miner_feet]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_miner_feet.png
