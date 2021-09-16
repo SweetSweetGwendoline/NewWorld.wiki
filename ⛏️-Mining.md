@@ -28,12 +28,11 @@
 ## Miner T5
 | Image | Item | Attribute | Perk |
 |---|---|---|---|
-| ![m_miner_head] | **[Miner Hat (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
-| ![m_miner_chest] | **[Miner Shirt (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
-| ![m_miner_hands] | **[Miner Gloves (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
-| ![m_miner_legs] | **[Miner Pants (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
-| ![m_miner_feet] | **[Miner Shoes (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
-
+| ![m_cavedivervar1_head] | **[Miner Hat (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
+| ![m_cavedivervar1_chest] | **[Miner Shirt (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
+| ![m_cavedivervar1_hands] | **[Miner Gloves (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
+| ![m_cavedivervar1_legs] | **[Miner Pants (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
+| ![m_cavedivervar1_feet] | **[Miner Shoes (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
 
 <!-- Items -->
 [Flint Mining Pick (T1)]: https://nwdb.info/db/item/1hpickt1
@@ -83,3 +82,9 @@
 [m_cavedivervar2_hands]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar2_hands.png
 [m_cavedivervar2_legs]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar2_legs.png
 [m_cavedivervar2_feet]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar2_feet.png
+
+[m_cavedivervar1_head]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar1_head.png
+[m_cavedivervar1_chest]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar1_chest.png
+[m_cavedivervar1_hands]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar1_hands.png
+[m_cavedivervar1_legs]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar1_legs.png
+[m_cavedivervar1_feet]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar1_feet.png
