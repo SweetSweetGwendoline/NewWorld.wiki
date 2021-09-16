@@ -1,6 +1,6 @@
 ## Harvesting Sickle
 | Image| Item | Engineering | Level | Gather Speed |
-|---|:---:|:---|:---:|:---:|
+|---|:---:|:---:|:---:|:---:|
 | ![1hsicklet1] | **[Flint Harvesting Sickle (T1)]** | `Engineering 0` | `0` | 100% |
 | ![1hsicklet2] | **[Iron Harvesting Sickle (T2)]** | `Engineering 0` | `5`-`19` | 225% |
 | ![1hsicklet3] | **[Steel Harvesting Sickle (T3)]** | `Engineering 50` | `20`-`39` | 350% |
