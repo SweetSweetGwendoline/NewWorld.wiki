@@ -1,4 +1,4 @@
-## Mining Pick
+## Mining Pickaxe
 | Image| Item | Engineering | Level | Gather Speed |
 |---|:---:|:---:|:---:|:---:|
 | ![1hpickt1] | **[Flint Mining Pick (T1)]** | `Engineering 0` | `0` | 100% |
