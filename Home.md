@@ -2,8 +2,9 @@
 https://nwdb.info/
 
 ## 🗺️ Map
-https://www.newworld-map.com/
 https://mapgenie.io/new-world/maps/aeternum
+
+https://www.newworld-map.com/
 
 <!--
 **Recommended Filter**
