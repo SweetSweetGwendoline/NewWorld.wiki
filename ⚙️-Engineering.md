@@ -78,8 +78,8 @@
 [Azoth Extraction]: https://nwdb.info/db/perk/perkid_tools_azothgain
 
 <!-- Items -->
-[Iron Hatchet (T2)]: https://nwdb.info/db/item/hatchett2
-[Treated Wood Spear (T2)]: https://nwdb.info/db/item/speart2
+[Iron Hatchet (T2)]: https://nwdb.info/db/item/1hhatchett2
+[Treated Wood Spear (T2)]: https://nwdb.info/db/item/2hspeart2
 [Iron Arrow (T2)]: https://nwdb.info/db/item/arrowt2
 
 <!-- Materials -->
