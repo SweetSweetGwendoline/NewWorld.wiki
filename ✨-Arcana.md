@@ -1,5 +1,4 @@
 ## 🔰 200 Arcana
-
 | Source | Min | Max |
 |:---|:---:|:---:|
 | 200 Arcana | 500 | 525 |
