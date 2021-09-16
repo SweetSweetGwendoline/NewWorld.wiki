@@ -1,3 +1,4 @@
+## ⚒️ Tools
 | Engineering | Item | Level | Gather Speed |
 |:---|:---:|:---:|:---:|
 | `Engineering 0` | **[Tools (T2)]** | `5`-`10` | 125% |
@@ -5,7 +6,25 @@
 | `Engineering 100` | **[Tools (T4)]** | `35`-`40` | 400% |
 | `Engineering 150` | **[Tools (T5)]** | `55`-`60` | 625% |
 
-> Leveling `Engineering 0 to 50`
+## 🔹 Tool Perks
+| Perk | Effect |
+|:---:|:---|
+| **[Harvesting Luck]** | While Harvesting gain 9.3% chance at finding rare items. |
+| **[Logging Luck]** | While Logging gain 9.3% chance at finding rare items. |
+| **[Mining Luck]** | While Mining gain 9.3% chance at finding rare items. |
+| **[Skinning Luck]** | While Skinning gain 9.3% chance at finding rare items. |
+| **[Harvesting Yield]** | Harvesting yields 19% more resources. |
+| **[Logging Yield]** | Logging yields 19% more resources. |
+| **[Mining Yield]** | Mining yields 19% more resources. |
+| **[Skinning Yield]** | Skinning yields 19% more resources. |
+| **[Horticulture Discipline]** | Gain 9.4% more Harvesting experience. |
+| **[Lumberjack's Discipline]** | Gain 9.4% more Logging experience. |
+| **[Prospector's Discipline]** | Gain 9.4% more Mining experience. |
+| **[Tanner's Discipline]** | Gain 9.4% more Skinning experience. |
+| **[Azoth Extraction]** | 48% chance when finish gathering a node to gain 1 Azoth. |
+
+## 🎓 Leveling
+> `0 to 50`
 > 
 > | 93 | [Iron Hatchet (T2)] | 55 | [Treated Wood Spear (T2)] | 103 | [Iron Arrow (T2)] |
 > |:---|:---|:---|:---|:---|:---|
@@ -14,7 +33,6 @@
 > | 372 | [Raw Hide] | 440 | [Raw Hide] | 309 | [Feathers] |
 
 ## 🔰 200 Engineering
-
 | Source | Min | Max |
 |:---|:---:|:---:|
 | 200 Engineering | 500 | 525 |
@@ -34,35 +52,6 @@
 | Town Project | 5 | 0 |
 |  | 595 | 600 |
 
-## ⚒️ Tool Perks
-
-| Perk | Effect |
-|---|---|
-| [Harvesting Luck] | While Harvesting gain 9.3% chance at finding rare items. |
-| [Logging Luck] | While Logging gain 9.3% chance at finding rare items. |
-| [Mining Luck] | While Mining gain 9.3% chance at finding rare items. |
-| [Skinning Luck] | While Skinning gain 9.3% chance at finding rare items. |
-| [Harvesting Yield] | Harvesting yields 19% more resources. |
-| [Logging Yield] | Logging yields 19% more resources. |
-| [Mining Yield] | Mining yields 19% more resources. |
-| [Skinning Yield] | Skinning yields 19% more resources. |
-| [Horticulture Discipline] | Gain 9.4% more Harvesting experience. |
-| [Lumberjack's Discipline] | Gain 9.4% more Logging experience. |
-| [Prospector's Discipline] | Gain 9.4% more Mining experience. |
-| [Tanner's Discipline] | Gain 9.4% more Skinning experience. |
-| [Azoth Extraction] | 48% chance when finish gathering a node to gain 1 Azoth. |
-
-
-<!-- Items -->
-[Iron Hatchet (T2)]: https://nwdb.info/db/recipe/Procedural_HatchetT2
-[Treated Wood Spear (T2)]: https://nwdb.info/db/recipe/Procedural_SpearT2
-[Iron Arrow (T2)]: https://nwdb.info/db/recipe/ArrowT2
-
-<!-- Materials -->
-[Iron Ore]: https://nwdb.info/db/item/OreT1
-[Green Wood]: https://nwdb.info/db/item/WoodT1
-[Raw Hide]: https://nwdb.info/db/item/RawhideT1
-[Feathers]: https://nwdb.info/db/item/FeatherT1
 
 <!-- Tools -->
 [Tools (T2)]: https://nwdb.info/db/items/tools/page/1?tier=2&sort=gs_desc
@@ -87,6 +76,17 @@
 [Tanner's Discipline]: https://nwdb.info/db/perk/perkid_tools_skinningxp
 
 [Azoth Extraction]: https://nwdb.info/db/perk/perkid_tools_azothgain
+
+<!-- Items -->
+[Iron Hatchet (T2)]: https://nwdb.info/db/recipe/Procedural_HatchetT2
+[Treated Wood Spear (T2)]: https://nwdb.info/db/recipe/Procedural_SpearT2
+[Iron Arrow (T2)]: https://nwdb.info/db/recipe/ArrowT2
+
+<!-- Materials -->
+[Iron Ore]: https://nwdb.info/db/item/OreT1
+[Green Wood]: https://nwdb.info/db/item/WoodT1
+[Raw Hide]: https://nwdb.info/db/item/RawhideT1
+[Feathers]: https://nwdb.info/db/item/FeatherT1
 
 <!-- GS -->
 [Herb-Crusted Vegetables]: https://nwdb.info/db/item/foodengineert5
