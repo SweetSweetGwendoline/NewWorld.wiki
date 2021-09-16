@@ -51,10 +51,10 @@
 |  | 595 | 600 |
 
 <!-- Bags -->
-[Coarse Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/bagat2
-[Rugged Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/bagat3
-[Layered Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/bagat4
-[Infused Leather Adventurer's Satchel]: https://nwdb.info/db/recipe/bagat5
+[Coarse Leather Adventurer's Satchel]: https://nwdb.info/db/item/bagat2
+[Rugged Leather Adventurer's Satchel]: https://nwdb.info/db/item/bagat3
+[Layered Leather Adventurer's Satchel]: https://nwdb.info/db/item/bagat4
+[Infused Leather Adventurer's Satchel]: https://nwdb.info/db/item/bagat5
 
 <!-- Runes -->
 [Minor Rune of Holding]: https://nwdb.info/db/item/holdingrunet2
