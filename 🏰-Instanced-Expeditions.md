@@ -6,6 +6,7 @@
 | ![expedition_shipyard] | `55` | **[Dynasty Shipyard]** | **[Dynasty Tuning Orb]** | [End of Her Reign (Expedition)]<br/>[Justice For The Dynasty (Expedition)] * |
 | ![expedition_genesis] | `65` | **[Garden of Genesis]** | **[Genesis Tuning Orb]** | [Anguine Anguish (Expedition)]<br/>[Ultimate Blight Defense (Expedition)] |
 | ![expedition_lazarus] | `65` | **[Lazarus Instrumentality]** | **[Lazarus Tuning Orb]** | [Baetylus Headpiece (Expedition)]<br/>[The Original Guardian (Expedition)] |
+> \* Quest is repeatable
 
 <!-- Locations -->
 [Amrine Excavation]: https://mapgenie.io/new-world/maps/aeternum?locationIds=114171
