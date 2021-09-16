@@ -1,11 +1,18 @@
 ## Harvesting Sickle
 | Image| Item | Engineering | Level | Gather Speed |
-|---|:---|:---|:---:|:---:|
+|---|:---:|:---|:---:|:---:|
 | ![1hsicklet1] | **[Flint Harvesting Sickle (T1)]** | `Engineering 0` | `0` | 100% |
 | ![1hsicklet2] | **[Iron Harvesting Sickle (T2)]** | `Engineering 0` | `5`-`19` | 225% |
 | ![1hsicklet3] | **[Steel Harvesting Sickle (T3)]** | `Engineering 50` | `20`-`39` | 350% |
 | ![1hsicklet4] | **[Starmetal Harvesting Sickle (T4)]** | `Engineering 100` | `40`-`59` | 550% |
 | ![1hsicklet5] | **[Orichalcum Harvesting Sickle (T5)]** | `Engineering 150` | `60` | 850% |
+
+## Harvesting Gathering Trophy
+| Image| Item | Engineering |
+|---|:---:|:---|
+| ![house_housingitem_buff_harvesting_bonus_t1] | **[Minor Harvesting Gathering Trophy (T3)]** | `Furnishing 75` |
+| ![house_housingitem_buff_harvesting_bonus_t2] | **[Basic Harvesting Gathering Trophy (T4)]** | `Furnishing 150` |
+| ![house_housingitem_buff_harvesting_bonus_t3] | **[Major Harvesting Gathering Trophy (T5)]** | `Furnishing 200` |
 
 ## Harvester T3
 | Image | Item | Attribute | Perk |
@@ -41,6 +48,10 @@
 [Starmetal Harvesting Sickle (T4)]: https://nwdb.info/db/item/1hsicklet4
 [Orichalcum Harvesting Sickle (T5)]: https://nwdb.info/db/item/1hsicklet5
 
+[Minor Harvesting Gathering Trophy (T3)]: https://nwdb.info/db/item/house_housingitem_buff_harvesting_bonus_t1
+[Basic Harvesting Gathering Trophy (T4)]: https://nwdb.info/db/item/house_housingitem_buff_harvesting_bonus_t2
+[Major Harvesting Gathering Trophy (T5)]: https://nwdb.info/db/item/house_housingitem_buff_harvesting_bonus_t3
+
 [Reinforced Harvesting Luck]: https://nwdb.info/db/perk/perkid_armor_harvestingluck
 
 [15 Intelligence]: https://nwdb.info/db/perk/perkid_stat_armorscholar
@@ -70,6 +81,10 @@
 [1hsicklet3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/1hsicklet3.png
 [1hsicklet4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/1hsicklet4.png
 [1hsicklet5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/1hsicklet5.png
+
+[house_housingitem_buff_harvesting_bonus_t1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_harvesting_bonus_t1.png
+[house_housingitem_buff_harvesting_bonus_t2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_harvesting_bonus_t2.png
+[house_housingitem_buff_harvesting_bonus_t3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_harvesting_bonus_t3.png
 
 [m_harvester_head]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/m_harvester_head.png
 [m_harvester_chest]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/m_harvester_chest.png
