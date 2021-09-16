@@ -19,11 +19,11 @@
 ## Harvester T5
 | Image | Item | Stats | Buff |
 |---|---|---|---|
-| ![m_harvester_head] | [Harvester Hat (T5)] | +25 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
-| ![m_harvester_chest] | [Harvester Shirt (T5)] | +25 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
-| ![m_harvester_hands] | [Harvester Gloves (T5)] | +25 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
-| ![m_harvester_legs] | [Harvester Pants (T5)] | +25 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
-| ![m_harvester_feet] | [Harvester Shoes (T5)] | +25 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
+| ![head_horticulturistt2] | [Harvester Hat (T5)] | +25 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
+| ![m_harvestervar1_chest] | [Harvester Shirt (T5)] | +25 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
+| ![m_harvestervar1_hands] | [Harvester Gloves (T5)] | +25 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
+| ![m_harvestervar1_legs] | [Harvester Pants (T5)] | +25 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
+| ![feet_horticulturistt2] | [Harvester Shoes (T5)] | +25 Intelligence | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
 
 <!-- Items -->
 [Reinforced Harvesting Luck]: https://nwdb.info/db/perk/perkid_armor_harvestingluck
@@ -57,3 +57,9 @@
 [m_harvestervar2_hands]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/m_harvestervar2_hands.png
 [m_harvestervar2_legs]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/m_harvestervar2_legs.png
 [m_harvestervar2_feet]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/m_harvestervar2_feet.png
+
+[head_horticulturistt2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/head_horticulturistt2.png
+[m_harvestervar1_chest]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/m_harvestervar1_chest.png
+[m_harvestervar1_hands]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/m_harvestervar1_hands.png
+[m_harvestervar1_legs]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/m_harvestervar1_legs.png
+[feet_horticulturistt2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/feet_horticulturistt2.png
