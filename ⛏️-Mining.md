@@ -59,11 +59,11 @@
 [Miner Shoes (T4)]: https://nwdb.info/db/item/clothingfeet_minert4
 
 [25 Strength]: https://nwdb.info/db/perk/perkid_stat_armorsoldier
-[Miner Hat (T5)]: https://nwdb.info/db/item/clothinghead_minert4
-[Miner Shirt (T5)]: https://nwdb.info/db/item/clothingchest_minert4
-[Miner Gloves (T5)]: https://nwdb.info/db/item/clothinghands_minert4
-[Miner Pants (T5)]: https://nwdb.info/db/item/clothinglegs_minert4
-[Miner Shoes (T5)]: https://nwdb.info/db/item/clothingfeet_minert4
+[Miner Hat (T5)]: https://nwdb.info/db/item/clothinghead_minert5
+[Miner Shirt (T5)]: https://nwdb.info/db/item/clothingchest_minert5
+[Miner Gloves (T5)]: https://nwdb.info/db/item/clothinghands_minert5
+[Miner Pants (T5)]: https://nwdb.info/db/item/clothinglegs_minert5
+[Miner Shoes (T5)]: https://nwdb.info/db/item/clothingfeet_minert5
 
 <!-- Images -->
 [1hpickt1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/1hpickt1.png
