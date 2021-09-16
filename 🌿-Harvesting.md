@@ -10,9 +10,9 @@
 ## Harvesting Gathering Trophy
 | Image| Item | Engineering |
 |---|:---:|:---:|
-| ![house_housingitem_buff_harvesting_bonus_t1] | **[Minor Harvesting Gathering Trophy (T3)]** | `Furnishing 75` |
-| ![house_housingitem_buff_harvesting_bonus_t2] | **[Basic Harvesting Gathering Trophy (T4)]** | `Furnishing 150` |
-| ![house_housingitem_buff_harvesting_bonus_t3] | **[Major Harvesting Gathering Trophy (T5)]** | `Furnishing 200` |
+| ![house_housingitem_buff_harvesting_bonus_t1] | **[Minor Harvesting Gathering Trophy (T2)]** | `Furnishing 75` |
+| ![house_housingitem_buff_harvesting_bonus_t2] | **[Basic Harvesting Gathering Trophy (T3)]** | `Furnishing 150` |
+| ![house_housingitem_buff_harvesting_bonus_t3] | **[Major Harvesting Gathering Trophy (T4)]** | `Furnishing 200` |
 
 ## Harvester T3
 | Image | Item | Attribute | Perk |
@@ -48,9 +48,9 @@
 [Starmetal Harvesting Sickle (T4)]: https://nwdb.info/db/item/1hsicklet4
 [Orichalcum Harvesting Sickle (T5)]: https://nwdb.info/db/item/1hsicklet5
 
-[Minor Harvesting Gathering Trophy (T3)]: https://nwdb.info/db/item/house_housingitem_buff_harvesting_bonus_t1
-[Basic Harvesting Gathering Trophy (T4)]: https://nwdb.info/db/item/house_housingitem_buff_harvesting_bonus_t2
-[Major Harvesting Gathering Trophy (T5)]: https://nwdb.info/db/item/house_housingitem_buff_harvesting_bonus_t3
+[Minor Harvesting Gathering Trophy (T2)]: https://nwdb.info/db/item/house_housingitem_buff_harvesting_bonus_t1
+[Basic Harvesting Gathering Trophy (T3)]: https://nwdb.info/db/item/house_housingitem_buff_harvesting_bonus_t2
+[Major Harvesting Gathering Trophy (T4)]: https://nwdb.info/db/item/house_housingitem_buff_harvesting_bonus_t3
 
 [Reinforced Harvesting Luck]: https://nwdb.info/db/perk/perkid_armor_harvestingluck
 
