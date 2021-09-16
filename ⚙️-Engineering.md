@@ -78,15 +78,15 @@
 [Azoth Extraction]: https://nwdb.info/db/perk/perkid_tools_azothgain
 
 <!-- Items -->
-[Iron Hatchet (T2)]: https://nwdb.info/db/recipe/Procedural_HatchetT2
-[Treated Wood Spear (T2)]: https://nwdb.info/db/recipe/Procedural_SpearT2
-[Iron Arrow (T2)]: https://nwdb.info/db/recipe/ArrowT2
+[Iron Hatchet (T2)]: https://nwdb.info/db/item/hatchett2
+[Treated Wood Spear (T2)]: https://nwdb.info/db/item/speart2
+[Iron Arrow (T2)]: https://nwdb.info/db/item/arrowt2
 
 <!-- Materials -->
-[Iron Ore]: https://nwdb.info/db/item/OreT1
-[Green Wood]: https://nwdb.info/db/item/WoodT1
-[Raw Hide]: https://nwdb.info/db/item/RawhideT1
-[Feathers]: https://nwdb.info/db/item/FeatherT1
+[Iron Ore]: https://nwdb.info/db/item/oret1
+[Green Wood]: https://nwdb.info/db/item/woodt1
+[Raw Hide]: https://nwdb.info/db/item/rawhidet1
+[Feathers]: https://nwdb.info/db/item/feathert1
 
 <!-- GS -->
 [Herb-Crusted Vegetables]: https://nwdb.info/db/item/foodengineert5
