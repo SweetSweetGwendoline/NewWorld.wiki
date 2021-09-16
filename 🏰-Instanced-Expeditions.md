@@ -1,11 +1,11 @@
 | Icon | Level | Expedition | Key | Quests |
 |:---:|:---:|:---:|:---:|:---|
-| ![expedition_amrine] | `25` | **[Amrine Excavation]** | **[Amrine Tuning Orb]** | [Bones For Barkimedes (Expedition)]<br/>[Foreman's Ledger (Expedition)]<br/>[Seeing Clearly (Expedition)]<br/>[Bones For Barkimedes (Expedition)] * |
-| ![expedition_obelisk] | `35` | **[Starstone Barrows]** | **[Starstone Tuning Orb]** | [Reaper's Locus (Expedition)]<br/>[Starstone of Shattering (Expedition)]<br/>[More Bones for Barkimedes (Expedition)] * |
-| ![expedition_depths] | `45` | **[The Depths]** | **[Depths Tuning Orb]** | [Archdeacon Azamela (Expedition)]<br/>[Meat For Nekumanesh (Expedition)] * |
-| ![expedition_shipyard] | `55` | **[Dynasty Shipyard]** | **[Dynasty Tuning Orb]** | [End of Her Reign (Expedition)]<br/>[Justice For The Dynasty (Expedition)] * |
-| ![expedition_genesis] | `65` | **[Garden of Genesis]** | **[Genesis Tuning Orb]** | [Anguine Anguish (Expedition)]<br/>[Ultimate Blight Defense (Expedition)] |
-| ![expedition_lazarus] | `65` | **[Lazarus Instrumentality]** | **[Lazarus Tuning Orb]** | [Baetylus Headpiece (Expedition)]<br/>[The Original Guardian (Expedition)] |
+| ![expedition_amrine] | `25` | [Amrine Excavation] | **[Amrine Tuning Orb]** | [Bones For Barkimedes (Expedition)]<br/>[Foreman's Ledger (Expedition)]<br/>[Seeing Clearly (Expedition)]<br/>[Bones For Barkimedes (Expedition)] * |
+| ![expedition_obelisk] | `35` | [Starstone Barrows] | **[Starstone Tuning Orb]** | [Reaper's Locus (Expedition)]<br/>[Starstone of Shattering (Expedition)]<br/>[More Bones for Barkimedes (Expedition)] * |
+| ![expedition_depths] | `45` | [The Depths] | **[Depths Tuning Orb]** | [Archdeacon Azamela (Expedition)]<br/>[Meat For Nekumanesh (Expedition)] * |
+| ![expedition_shipyard] | `55` | [Dynasty Shipyard] | **[Dynasty Tuning Orb]** | [End of Her Reign (Expedition)]<br/>[Justice For The Dynasty (Expedition)] * |
+| ![expedition_genesis] | `65` | [Garden of Genesis] | **[Genesis Tuning Orb]** | [Anguine Anguish (Expedition)]<br/>[Ultimate Blight Defense (Expedition)] |
+| ![expedition_lazarus] | `65` | [Lazarus Instrumentality] | **[Lazarus Tuning Orb]** | [Baetylus Headpiece (Expedition)]<br/>[The Original Guardian (Expedition)] |
 > \* Quest is repeatable
 
 <!-- Locations -->
