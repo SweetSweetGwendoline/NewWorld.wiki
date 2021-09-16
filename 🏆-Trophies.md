@@ -4,9 +4,9 @@
 | ![house_housingitem_buff_fishing_bonus_t3] | [Major Fishing Gathering Trophy] | Increases your Luck when Fishing by 9000 points. |
 | ![house_housingitem_buff_harvesting_bonus_t3] | [Major Harvesting Gathering Trophy] | Increases your Luck when Harvesting by 1500 points. |
 | ![house_housingitem_buff_logging_bonus_t3] | [Major Logging Gathering Trophy] | Increases your Luck when Logging by 1500 points. |
-|  | [Major Mining Gathering Trophy] | Increases your Luck when Mining by 1500 points. |
-|  | [Major Skinning Gathering Trophy] | Increases your Luck when Skinning by 1500 points. |
-|  | [Major Cooking Crafting Trophy] | Increases your Luck when Cooking by 3000 points. |
+| ![house_housingitem_buff_mining_bonus_t3] | [Major Mining Gathering Trophy] | Increases your Luck when Mining by 1500 points. |
+| ![house_housingitem_buff_skinning_bonus_t3] | [Major Skinning Gathering Trophy] | Increases your Luck when Skinning by 1500 points. |
+| ![house_housingitem_buff_cooking_bonus_t3] | [Major Cooking Crafting Trophy] | Increases your Luck when Cooking by 3000 points. |
 | ![house_housingitem_buff_alchemy_bonus_t3] | [Major Arcana Crafting Trophy] | You have +5 minimum gear score when using crafting stations for your 'Arcana' profession. |
 |  | [Major Weaponsmithing Crafting Trophy] | You have +5 minimum gear score when using crafting stations for your 'Weaponsmithing' profession. |
 |  | [Major Engineering Crafting Trophy] | You have +5 minimum gear score when using crafting stations for your 'Engineering' profession. |
@@ -39,7 +39,9 @@
 [house_housingitem_buff_fishing_bonus_t3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_fishing_bonus_t3.png
 [house_housingitem_buff_harvesting_bonus_t3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_harvesting_bonus_t3.png
 [house_housingitem_buff_logging_bonus_t3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_logging_bonus_t3.png
-[]:
+[house_housingitem_buff_mining_bonus_t3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_mining_bonus_t3.png
+[house_housingitem_buff_skinning_bonus_t3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_skinning_bonus_t3.png
+[house_housingitem_buff_cooking_bonus_t3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_cooking_bonus_t3.png
 [house_housingitem_buff_alchemy_bonus_t3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_alchemy_bonus_t3.png
 []:
 []:
