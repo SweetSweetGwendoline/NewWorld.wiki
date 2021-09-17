@@ -85,3 +85,15 @@
 [house_housingitem_buff_logging_bonus_t1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_logging_bonus_t1.png
 [house_housingitem_buff_logging_bonus_t2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_logging_bonus_t2.png
 [house_housingitem_buff_logging_bonus_t3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_logging_bonus_t3.png
+
+[m_lumberjack_head]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/logging/m_lumberjack_head.png
+[m_lumberjack_chest]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/logging/m_lumberjack_chest.png
+[m_lumberjack_hands]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/logging/m_lumberjack_hands.png
+[m_lumberjack_legs]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/logging/m_lumberjack_legs.png
+[m_lumberjack_feet]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/logging/m_lumberjack_feet.png
+
+[head_lumberjackt2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/logging/head_lumberjackt2.png
+[chest_lumberjackt2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/logging/chest_lumberjackt2.png
+[hands_lumberjackt2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/logging/hands_lumberjackt2.png
+[legs_lumberjackt2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/logging/legs_lumberjackt2.png
+[feet_lumberjackt2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/logging/feet_lumberjackt2.png
