@@ -2,9 +2,9 @@
 | Source | Min | Max |
 |:---|:---:|:---:|
 | 200 Jewelcrafting | 500 | 525 |
-| Material | 15 | 15 |
-| Material | 15 | 15 |
-| Material | 15 | 15 |
+| [Asmodeum Chain]<br/>[Asmodeum Band]<br/>[Asmodeum Hook]| 15 | 15 |
+| [Asmodeum Setting] | 15 | 15 |
+| [Asmodeum] | 15 | 15 |
 | [Glazed Melon Bread] | 15 | 15 |
 | [Jewelcrafter Mastery] Earring | 5 | 5 |
 | [Jewelcrafter Expertise] Helmet | 2 | 2 |
@@ -17,6 +17,12 @@
 | [Major Armoring Crafting Trophy] | 5 | 0 |
 | Town Project | 5 | 0 |
 |  | 595 | 600 |
+
+[Asmodeum Chain]: https://nwdb.info/db/item/trinket_chaint51
+[Asmodeum Band]: https://nwdb.info/db/item/trinket_bandt51
+[Asmodeum Hook]: https://nwdb.info/db/item/trinket_hookt51
+[Asmodeum Setting]: https://nwdb.info/db/item/trinket_settingt51
+[Asmodeum]: https://nwdb.info/db/item/ingott51
 
 [Glazed Melon Bread]: https://nwdb.info/db/item/foodjewelcraftert5
 [Jewelcrafter Mastery]: https://nwdb.info/db/perk/perkid_earring_jeweler
