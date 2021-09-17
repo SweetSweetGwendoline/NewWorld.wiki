@@ -1,5 +1,5 @@
 ## 👜 Bags
-| Image | Item | Armoring | Level | Encumbrance | Holding Rune |
+| Image | Item | Armoring | Level |  | Holding Rune |
 |:---:|:---|:---:|:---:|:---:|:---:|
 | ![bagat2] | **[Coarse Leather Adventurer's Satchel]** | `Armoring 0`<br/>`Outfitter T2`  | `5`-`10` | +100 | **[Minor Rune of Holding]**<br/>*(1000 Token and 250 Gold)* |
 | ![bagat3] | **[Rugged Leather Adventurer's Satchel]** | `Armoring 50`<br/>`Outfitter T3` | `15`-`20` | +150 | **[Major Rune of Holding]**<br/>*(3000 Token and 500 Gold)* |
