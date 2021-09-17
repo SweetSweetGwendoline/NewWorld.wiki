@@ -52,6 +52,29 @@
 [Basic Logging Gathering Trophy (T3)]: https://nwdb.info/db/item/house_housingitem_buff_logging_bonus_t2
 [Major Logging Gathering Trophy (T4)]: https://nwdb.info/db/item/house_housingitem_buff_logging_bonus_t3
 
+[Reinforced Logging Luck]: https://nwdb.info/db/perk/perkid_armor_loggingluck
+
+[15 Constitution]: https://nwdb.info/db/perk/perkid_stat_armorsentry
+[Lumberjack Hat (T3)]: https://nwdb.info/db/item/clothinghead_lumberjackt3
+[Lumberjack Shirt (T3)]: https://nwdb.info/db/item/clothingchest_lumberjackt3
+[Lumberjack Gloves (T3)]: https://nwdb.info/db/item/clothinghands_lumberjackt3
+[Lumberjack Pants (T3)]: https://nwdb.info/db/item/clothinglegs_lumberjackt3
+[Lumberjack Shoes (T3)]: https://nwdb.info/db/item/clothingfeet_lumberjackt3
+
+[20 Constitution]: https://nwdb.info/db/perk/perkid_stat_armorsentry
+[Lumberjack Hat (T4)]: https://nwdb.info/db/item/clothinghead_lumberjackt4
+[Lumberjack Shirt (T4)]: https://nwdb.info/db/item/clothingchest_lumberjackt4
+[Lumberjack Gloves (T4)]: https://nwdb.info/db/item/clothinghands_lumberjackt4
+[Lumberjack Pants (T4)]: https://nwdb.info/db/item/clothinglegs_lumberjackt4
+[Lumberjack Shoes (T4)]: https://nwdb.info/db/item/clothingfeet_lumberjackt4
+
+[25 Constitution]: https://nwdb.info/db/perk/perkid_stat_armorsentry
+[Lumberjack Hat (T5)]: https://nwdb.info/db/item/clothinghead_lumberjackt5
+[Lumberjack Shirt (T5)]: https://nwdb.info/db/item/clothingchest_lumberjackt5
+[Lumberjack Gloves (T5)]: https://nwdb.info/db/item/clothinghands_lumberjackt5
+[Lumberjack Pants (T5)]: https://nwdb.info/db/item/clothinglegs_lumberjackt5
+[Lumberjack Shoes (T5)]: https://nwdb.info/db/item/clothingfeet_lumberjackt5
+
 <!-- Images -->
 [1hhatchett1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/logging/1hhatchett1.png
 [2haxet2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/logging/2haxet2.png
