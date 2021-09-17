@@ -26,6 +26,10 @@
   <li>Refining
     <ul>
       <li><a href="../wiki/%F0%9F%92%8E-Stonecutting">💎 Stonecutting</a></li>
+      <li>Smelting</li>
+      <li>Weaving</li>
+      <li>Woodworking</li>
+      <li>Leatherworking</li>
     </ul>
   </li>
 
