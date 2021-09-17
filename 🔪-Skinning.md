@@ -1,4 +1,4 @@
-## 🦌 Skinning Knife
+## 🔪 Skinning Knife
 | Image| Item | Engineering | Level | Gather Speed |
 |---|:---:|:---:|:---:|:---:|
 | ![1hskinningknifet1] | **[Flint Skinning Knife (T1)]** | `Engineering 0` | `0` | 100% |
