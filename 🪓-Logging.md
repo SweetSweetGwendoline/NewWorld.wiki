@@ -1,11 +1,11 @@
 ## 🪓 Logging Axe
 | Image| Item | Engineering | Level | Gather Speed |
 |---|:---:|:---:|:---:|:---:|
-| ![1hhatchett1] | **[Flint Logging Axe (T1)]** | `Engineering 0` | `0` | 100% |
-| ![2haxet2] | **[Iron Logging Axe (T2)]** | `Engineering 0` | `5`-`19` | 225% |
-| ![2haxet3] | **[Steel Logging Axe (T3)]** | `Engineering 50` | `20`-`39` | 350% |
-| ![2haxet4] | **[Starmetal Logging Axe (T4)]** | `Engineering 100` | `40`-`59` | 550% |
-| ![2haxet5] | **[Orichalcum Logging Axe (T5)]** | `Engineering 150` | `60` | 850% |
+| ![1hhatchett1] | **[Flint Logging Axe (T1)]** | `Engineering 0`<br/>`Workshop T1` | `0` | 100% |
+| ![2haxet2] | **[Iron Logging Axe (T2)]** | `Engineering 0`<br/>`Workshop T2` | `5`-`19` | 225% |
+| ![2haxet3] | **[Steel Logging Axe (T3)]** | `Engineering 50`<br/>`Workshop T3` | `20`-`39` | 350% |
+| ![2haxet4] | **[Starmetal Logging Axe (T4)]** | `Engineering 100`<br/>`Workshop T4` | `40`-`59` | 550% |
+| ![2haxet5] | **[Orichalcum Logging Axe (T5)]** | `Engineering 150`<br/>`Workshop T5` | `60` | 850% |
 
 ## 🏆 Logging Gathering Trophy
 | Image| Item | Engineering |
