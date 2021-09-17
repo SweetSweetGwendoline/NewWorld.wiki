@@ -1,29 +1,29 @@
-| Image | Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
+| Image | Strength Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ![foodstrt2] | **[Pork Chops and Apple Sauce]** | **10** | | | | |
 | ![foodstrdext2] | **[Cheesy Broccoli Soup]** | 6 | 4 | | | |
 | ![foodstrcont2] | **[Garlic Stea]** | 6 | | 4 | | |
 | ![foodstrintt2] | **[Roasted Carrots with Dill]** | 6 | | | 4 | |
 | ![foodstrfoct2] | **[Fruit Salad]** | 6 | | | | 4 |
-| **Image** | **Food** | **[CON]** | **[STR]** | **[DEX]** | **[INT]** | **[FOC]** |
+| **Image** | **Constitution Food** | **[CON]** | **[STR]** | **[DEX]** | **[INT]** | **[FOC]** |
 | ![fooddext2] | **[Tarragon Poultry Sliders]** | **10** | | | | |
 | ![foodconstrt2] | **[Seared Venison Steak]** | 6 | 4 | | | |
 | ![foodcondext2] | **[Spiced Melon Pie]** | 6 | | 4 | | |
 | ![foodconintt2] | **[Butter Poached Game]** | 6 | | | 4 | |
 | ![foodconfoct2] | **[Game Stuffed Apples..]** | 6 | | | | 4 |
-| **Image** | **Food** | **[DEX]** | **[STR]** | **[CON]** | **[INT]** | **[FOC]** |
+| **Image** | **Dexterity Food** | **[DEX]** | **[STR]** | **[CON]** | **[INT]** | **[FOC]** |
 | ![fooddext2] | **[Meat Pie]** | **10** | | | | |
 | ![fooddexstrt2] | **[Shooter Sandwich]** | 6 | 4 | | | |
 | ![fooddexcont2] | **[Poached Fish..]** | 6 | | 4 | | |
 | ![fooddexintt2] | **[Roast Pork Shank]** | 6 | | | 4 | |
 | ![fooddexfoct2] | **[Apple Pie]** | 6 | | | | 4 |
-| **Image** | **Food** | **[INT]** | **[STR]** | **[CON]** | **[DEX]**| **[FOC]** |
+| **Image** | **Intelligence Food** | **[INT]** | **[STR]** | **[CON]** | **[DEX]**| **[FOC]** |
 | ![foodintt2] | **[Blackened Fish Filet]** | **10** | | | | |
 | ![foodintstrt2] | **[Campfire Stew]** | 6 | 4 | | | |
 | ![foodintcont2] | **[Fish with Tomato and Basil]** | 6 | | 4 | | |
 | ![foodintdext2] | **[Garlic Rosemary Poultry]** | 6 | | | 4 | |
 | ![foodintfoct2] | **[Sausage with Creamed Corn]** | 6 | | | | 4 |
-| **Image** | **Food** | **[FOC]** | **[STR]** | **[CON]** | **[DEX]** | **[INT]** |
+| **Image** | **Focus Food** | **[FOC]** | **[STR]** | **[CON]** | **[DEX]** | **[INT]** |
 | ![foodfoct2] | **[Venison Pot Roast]** | **10** | | | | |
 | ![foodfocstrt2] | **[Venison Jerky]** | 6 | 4 | | | |
 | ![foodfoccont2] | **[Game Meat Skewers]** | 6 | | 4 | | |
