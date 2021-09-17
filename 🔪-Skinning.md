@@ -14,34 +14,32 @@
 | ![house_housingitem_buff_skinning_bonus_t2] | **[Basic Skinning Gathering Trophy (T3)]** | `Furnishing 150` |
 | ![house_housingitem_buff_skinning_bonus_t3] | **[Major Skinning Gathering Trophy (T4)]** | `Furnishing 200` |
 
-<!--
-## 🟩 Miner T3
+## 🟩 Skinner T3
 | Image | Item | Attribute | Perk |
 |---|---|---|---|
-| ![m_miner_head] | **[Miner Hat (T3)]** | **[15 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 3.8% chance at finding rare items. |
-| ![m_miner_chest] | **[Miner Shirt (T3)]** | **[15 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 3.8% chance at finding rare items. |
-| ![m_miner_hands] | **[Miner Gloves (T3)]** | **[15 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 3.8% chance at finding rare items. |
-| ![m_miner_legs] | **[Miner Pants (T3)]** | **[15 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 3.8% chance at finding rare items. |
-| ![m_miner_feet] | **[Miner Shoes (T3)]** | **[15 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 3.8% chance at finding rare items. |
+| ![m_skinner_head] | **[Skinner Hat (T3)]** | **[15 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 3.8% chance at finding rare items. |
+| ![m_skinner_chest] | **[Skinner Shirt (T3)]** | **[15 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 3.8% chance at finding rare items. |
+| ![m_skinner_hands] | **[Skinner Gloves (T3)]** | **[15 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 3.8% chance at finding rare items. |
+| ![m_skinner_legs] | **[Skinner Pants (T3)]** | **[15 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 3.8% chance at finding rare items. |
+| ![m_skinner_feet] | **[Skinner Shoes (T3)]** | **[15 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 3.8% chance at finding rare items. |
 
-## 🟦 Miner T4
+## 🟦 Skinner T4
 | Image | Item | Attribute | Perk |
 |---|---|---|---|
-| ![m_cavedivervar2_head] | **[Miner Hat (T4)]** | **[20 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 4.4% chance at finding rare items. |
-| ![m_cavedivervar2_chest] | **[Miner Shirt (T4)]** | **[20 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 4.4% chance at finding rare items. |
-| ![m_cavedivervar2_hands] | **[Miner Gloves (T4)]** | **[20 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 4.4% chance at finding rare items. |
-| ![m_cavedivervar2_legs] | **[Miner Pants (T4)]** | **[20 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 4.4% chance at finding rare items. |
-| ![m_cavedivervar2_feet] | **[Miner Shoes (T4)]** | **[20 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 4.4% chance at finding rare items. |
+| ![head_skinnert2] | **[Skinner Hat (T4)]** | **[20 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 4.4% chance at finding rare items. |
+| ![chest_skinnert2] | **[Skinner Shirt (T4)]** | **[20 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 4.4% chance at finding rare items. |
+| ![hands_skinnert2] | **[Skinner Gloves (T4)]** | **[20 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 4.4% chance at finding rare items. |
+| ![legs_skinnert2] | **[Skinner Pants (T4)]** | **[20 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 4.4% chance at finding rare items. |
+| ![feet_skinnert2] | **[Skinner Shoes (T4)]** | **[20 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 4.4% chance at finding rare items. |
 
-## 🟪 Miner T5
+## 🟪 Skinner T5
 | Image | Item | Attribute | Perk |
 |---|---|---|---|
-| ![m_cavedivervar1_head] | **[Miner Hat (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
-| ![m_cavedivervar1_chest] | **[Miner Shirt (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
-| ![m_cavedivervar1_hands] | **[Miner Gloves (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
-| ![m_cavedivervar1_legs] | **[Miner Pants (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
-| ![m_cavedivervar1_feet] | **[Miner Shoes (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
--->
+| ![m_skinnervar1_head] | **[Skinner Hat (T5)]** | **[25 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 5% chance at finding rare items. |
+| ![m_skinnervar1_chest] | **[Skinner Shirt (T5)]** | **[25 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 5% chance at finding rare items. |
+| ![m_skinnervar1_hands] | **[Skinner Gloves (T5)]** | **[25 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 5% chance at finding rare items. |
+| ![m_skinnervar1_legs] | **[Skinner Pants (T5)]** | **[25 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 5% chance at finding rare items. |
+| ![m_skinnervar1_feet] | **[Skinner Shoes (T5)]** | **[25 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 5% chance at finding rare items. |
 
 <!-- Items -->
 [Flint Skinning Knife (T1)]: https://nwdb.info/db/item/1hskinningknifet1
@@ -54,28 +52,28 @@
 [Basic Skinning Gathering Trophy (T3)]: https://nwdb.info/db/item/house_housingitem_buff_skinning_bonus_t2
 [Major Skinning Gathering Trophy (T4)]: https://nwdb.info/db/item/house_housingitem_buff_skinning_bonus_t3
 
-[Reinforced Mining Luck]: https://nwdb.info/db/perk/perkid_armor_miningluck
+[Reinforced Skinning Luck]: https://nwdb.info/db/perk/perkid_armor_skinningluck
 
-[15 Strength]: https://nwdb.info/db/perk/perkid_stat_armorsoldier
-[Miner Hat (T3)]: https://nwdb.info/db/item/clothinghead_minert3
-[Miner Shirt (T3)]: https://nwdb.info/db/item/clothingchest_minert3
-[Miner Gloves (T3)]: https://nwdb.info/db/item/clothinghands_minert3
-[Miner Pants (T3)]: https://nwdb.info/db/item/clothinglegs_minert3
-[Miner Shoes (T3)]: https://nwdb.info/db/item/clothingfeet_minert3
+[15 Dexterity]: https://nwdb.info/db/perk/perkid_stat_armorranger
+[Skinner Hat (T3)]: https://nwdb.info/db/item/clothinghead_skinnert3
+[Skinner Shirt (T3)]: https://nwdb.info/db/item/clothingchest_skinnert3
+[Skinner Gloves (T3)]: https://nwdb.info/db/item/clothinghands_skinnert3
+[Skinner Pants (T3)]: https://nwdb.info/db/item/clothinglegs_skinnert3
+[Skinner Shoes (T3)]: https://nwdb.info/db/item/clothingfeet_skinnert3
 
-[20 Strength]: https://nwdb.info/db/perk/perkid_stat_armorsoldier
-[Miner Hat (T4)]: https://nwdb.info/db/item/clothinghead_minert4
-[Miner Shirt (T4)]: https://nwdb.info/db/item/clothingchest_minert4
-[Miner Gloves (T4)]: https://nwdb.info/db/item/clothinghands_minert4
-[Miner Pants (T4)]: https://nwdb.info/db/item/clothinglegs_minert4
-[Miner Shoes (T4)]: https://nwdb.info/db/item/clothingfeet_minert4
+[20 Dexterity]: https://nwdb.info/db/perk/perkid_stat_armorranger
+[Skinner Hat (T4)]: https://nwdb.info/db/item/clothinghead_skinnert4
+[Skinner Shirt (T4)]: https://nwdb.info/db/item/clothingchest_skinnert4
+[Skinner Gloves (T4)]: https://nwdb.info/db/item/clothinghands_skinnert4
+[Skinner Pants (T4)]: https://nwdb.info/db/item/clothinglegs_skinnert4
+[Skinner Shoes (T4)]: https://nwdb.info/db/item/clothingfeet_skinnert4
 
-[25 Strength]: https://nwdb.info/db/perk/perkid_stat_armorsoldier
-[Miner Hat (T5)]: https://nwdb.info/db/item/clothinghead_minert5
-[Miner Shirt (T5)]: https://nwdb.info/db/item/clothingchest_minert5
-[Miner Gloves (T5)]: https://nwdb.info/db/item/clothinghands_minert5
-[Miner Pants (T5)]: https://nwdb.info/db/item/clothinglegs_minert5
-[Miner Shoes (T5)]: https://nwdb.info/db/item/clothingfeet_minert5
+[25 Dexterity]: https://nwdb.info/db/perk/perkid_stat_armorranger
+[Skinner Hat (T5)]: https://nwdb.info/db/item/clothinghead_skinnert5
+[Skinner Shirt (T5)]: https://nwdb.info/db/item/clothingchest_skinnert5
+[Skinner Gloves (T5)]: https://nwdb.info/db/item/clothinghands_skinnert5
+[Skinner Pants (T5)]: https://nwdb.info/db/item/clothinglegs_skinnert5
+[Skinner Shoes (T5)]: https://nwdb.info/db/item/clothingfeet_skinnert5
 
 <!-- Images -->
 [1hskinningknifet1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/1hskinningknifet1.png
@@ -88,20 +86,20 @@
 [house_housingitem_buff_skinning_bonus_t2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_skinning_bonus_t2.png
 [house_housingitem_buff_skinning_bonus_t3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_skinning_bonus_t3.png
 
-[m_miner_head]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_miner_head.png
-[m_miner_chest]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_miner_chest.png
-[m_miner_hands]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_miner_hands.png
-[m_miner_legs]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_miner_legs.png
-[m_miner_feet]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_miner_feet.png
+[m_skinner_head]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/m_skinner_head.png
+[m_skinner_chest]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/m_skinner_chest.png
+[m_skinner_hands]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/m_skinner_hands.png
+[m_skinner_legs]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/m_skinner_legs.png
+[m_skinner_feet]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/m_skinner_feet.png
 
-[m_cavedivervar2_head]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar2_head.png
-[m_cavedivervar2_chest]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar2_chest.png
-[m_cavedivervar2_hands]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar2_hands.png
-[m_cavedivervar2_legs]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar2_legs.png
-[m_cavedivervar2_feet]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar2_feet.png
+[head_skinnert2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/head_skinnert2.png
+[chest_skinnert2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/chest_skinnert2.png
+[hands_skinnert2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/hands_skinnert2.png
+[legs_skinnert2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/legs_skinnert2.png
+[feet_skinnert2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/feet_skinnert2.png
 
-[m_cavedivervar1_head]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar1_head.png
-[m_cavedivervar1_chest]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar1_chest.png
-[m_cavedivervar1_hands]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar1_hands.png
-[m_cavedivervar1_legs]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar1_legs.png
-[m_cavedivervar1_feet]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/m_cavedivervar1_feet.png
+[m_skinnervar1_head]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/m_skinnervar1_head.png
+[m_skinnervar1_chest]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/m_skinnervar1_chest.png
+[m_skinnervar1_hands]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/m_skinnervar1_hands.png
+[m_skinnervar1_legs]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/m_skinnervar1_legs.png
+[m_skinnervar1_feet]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/m_skinnervar1_feet.png
