@@ -1,20 +1,20 @@
 ## ❤️ Health Recovery
-| Image | Food |
-|:---:|:---:|
-| ![foodhealthrecoveryt1] | **[Light Ration]** |
-| ![foodhealthrecoveryt2] | **[Travel Ration]** |
-| ![foodhealthrecoveryt3] | **[Light Meal]** |
-| ![foodhealthrecoveryt4] | **[Satisfying Meal]** |
-| ![foodhealthrecoveryt5] | **[Hearty Meal]** |
+| Image | Food | Cooking | Level |
+|:---:|:---:|:---:|:---:|
+| ![foodhealthrecoveryt1] | **[Light Ration]** | `Cooking 0`<br/>`Kitchen T2` | `0` |
+| ![foodhealthrecoveryt2] | **[Travel Ration]** | `Cooking 2`<br/>`Kitchen T2` | `5` |
+| ![foodhealthrecoveryt3] | **[Light Meal]** | `Cooking 50`<br/>`Kitchen T3` | `20` |
+| ![foodhealthrecoveryt4] | **[Satisfying Meal]** | `Cooking 100`<br/>`Kitchen T4` | `40` |
+| ![foodhealthrecoveryt5] | **[Hearty Meal]** | `Cooking 150`<br/>`Kitchen T5` | `60` |
 
 ## 💙 Mana Recovery
-| Image | Food |
-|:---:|:---:|
-| ![foodmanat1] | **[Energizing Light Ration]** |
-| ![foodmanat2] | **[Energizing Travel Ration]** |
-| ![foodmanat3] | **[Energizing Light Meal]** |
-| ![foodmanat4] | **[Energizing Satisfying Meal]** |
-| ![foodmanat5] | **[Energizing Hearty Meal]** |
+| Image | Food | Cooking | Level |
+|:---:|:---:|:---:|:---:|
+| ![foodmanat1] | **[Energizing Light Ration]** | `Cooking 0`<br/>`Kitchen T2` | `0` |
+| ![foodmanat2] | **[Energizing Travel Ration]** | `Cooking 2`<br/>`Kitchen T2` | `5` |
+| ![foodmanat3] | **[Energizing Light Meal]** | `Cooking 50`<br/>`Kitchen T3` | `20` |
+| ![foodmanat4] | **[Energizing Satisfying Meal]** | `Cooking 100`<br/>`Kitchen T4` | `40` |
+| ![foodmanat5] | **[Energizing Hearty Meal]** | `Cooking 150`<br/>`Kitchen T5` | `60` |
 
 <!-- Foods -->
 [Light Ration]: https://nwdb.info/db/item/foodhealthrecoveryt1
