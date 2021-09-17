@@ -32,13 +32,13 @@
 | ![foodintdext5] | **[Filet in Mushroom Sauce]** | 24 | | | 16 | |
 | ![foodintfoct5] | **[Stuffed Venison Tenderloin]** | 24 | | | | 16 |
 
-| Image | Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
+| Image | Food | [FOC] | [STR] | [CON] | [DEX] | [INT] |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ![foodfoct5] | **[Blackened Mandje Mandje..]** | | | | | **40** |
-| ![foodfocstrt5] | **[Butter Poached Oysters..]** | 16 | | | | 24 |
-| ![foodfoccont5] | **[Slow Roasted Bear Flank..]** | | 16 | | | 24 |
-| ![foodfocdext5] | **[Roasted Turkey Thigh]** | | | 16 | | 24 |
-| ![foodfocintt5] | **[Venison Tenderloin..]** | | | | 16 | 24 |
+| ![foodfoct5] | **[Blackened Mandje Mandje..]** | **40** | | | | |
+| ![foodfocstrt5] | **[Butter Poached Oysters..]** | 24 | 16 | | | |
+| ![foodfoccont5] | **[Slow Roasted Bear Flank..]** | 24 | | 16 | | |
+| ![foodfocdext5] | **[Roasted Turkey Thigh]** | 24 | | | 16 | |
+| ![foodfocintt5] | **[Venison Tenderloin..]** | 24 | | | | 16 |
 
 [STR]: https://nwdb.info/db/perk/perkid_stat_armorsoldier
 [CON]: https://nwdb.info/db/perk/perkid_stat_armorsentry
