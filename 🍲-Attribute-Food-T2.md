@@ -25,7 +25,7 @@
 | ![foodintfoct2] | **[Sausage with Creamed Corn]** | 6 | | | | 4 |
 | **Image** | **Food** | **[FOC]** | **[STR]** | **[CON]** | **[DEX]** | **[INT]** |
 | ![foodfoct2] | **[Venison Pot Roast]** | **10** | | | | |
-| ![foodfocstrt2] | **[Venison Jerky]]** | 6 | 4 | | | |
+| ![foodfocstrt2] | **[Venison Jerky]** | 6 | 4 | | | |
 | ![foodfoccont2] | **[Game Meat Skewers]** | 6 | | 4 | | |
 | ![foodfocdext2] | **[Fish with Tarragon..]** | 6 | | | 4 | |
 | ![foodfocintt2] | **[Melon Crème Tart]** | 6 | | | | 4 |
