@@ -2,31 +2,31 @@
 
 | Image | Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ![foodstrt5] | [Roasted Gnufish] | **40** | | | | |
-| ![foodstrdext5] | [Carrot Cake] | 24 | 16 | | | |
-| ![foodstrcont5] | [Bacon-Wrapped Scallops] | 24 | | 16 | | |
-| ![foodstrintt5] | [Spaghetti Bolognese] | 24 | | | 16 | |
-| ![foodstrfoct5] | [Honey Roasted Ham] | 24 | | | | 16 |
-| ![fooddext5] | [Roasted Rabbit..] | | **40** | | | |
-| ![foodconstrt5] | [Turkey Thigh..] | 16 | 24 | | | |
-| |  | | 24 | 16 | | |
-| |  | | 24 | | 16 | |
-| |  | | 24 | | | 16 |
-| ![fooddext5] | [Fried Albenaja] | | | **40** | | |
-| |  | 16 | | 24 | | |
-| |  | | 16 | 24 | | |
-| |  | | | 24 | 16 | |
-| |  | | | 24 | | 16 |
-| ![foodintt5] | [Steamed Abaia Serpe] | | | | **40** | |
-| |  | 16 | | | 24 | |
-| |  | | 16 | | 24 | |
-| |  | | | 16 | 24 | |
-| |  | | | | 24 | 16 |
-| ![foodfoct5] | [Blackened Mandje Mandje..] | | | | | **40** |
-| |  | 16 | | | | 24 |
-| |  | | 16 | | | 24 |
-| |  | | | 16 | | 24 |
-| |  | | | | 16 | 24 |
+| ![foodstrt5] | **[Roasted Gnufish]** | **40** | | | | |
+| ![foodstrdext5] | **[Carrot Cake]** | 24 | 16 | | | |
+| ![foodstrcont5] | **[Bacon-Wrapped Scallops]** | 24 | | 16 | | |
+| ![foodstrintt5] | **[Spaghetti Bolognese]** | 24 | | | 16 | |
+| ![foodstrfoct5] | **[Honey Roasted Ham]** | 24 | | | | 16 |
+| ![fooddext5] | **[Roasted Rabbit..]** | | **40** | | | |
+| ![foodconstrt5] | **[Turkey Thigh..]** | 16 | 24 | | | |
+| ![foodcondext5] | **[Blackened Ray-Finned Barb..]** | | 24 | 16 | | |
+| ![foodconintt5] | **[Pork Belly Fried Rice]** | | 24 | | 16 | |
+| ![foodconfoct5] | **[Smoked Rib Cap..]** | | 24 | | | 16 |
+| ![fooddext5] | **[Fried Albenaja]** | | | **40** | | |
+| ![fooddexstrt5] | **** | 16 | | 24 | | |
+| ![fooddexcont5] | **** | | 16 | 24 | | |
+| ![fooddexintt5] | **** | | | 24 | 16 | |
+| ![fooddexfoct5] | **** | | | 24 | | 16 |
+| ![foodintt5] | **[Steamed Abaia Serpe]** | | | | **40** | |
+| ![foodintstrt5] | **** | 16 | | | 24 | |
+| ![foodintcont5] | **** | | 16 | | 24 | |
+| ![foodintdext5] | **** | | | 16 | 24 | |
+| ![foodintfoct5] | **** | | | | 24 | 16 |
+| ![foodfoct5] | **[Blackened Mandje Mandje..]** | | | | | **40** |
+| ![foodfocstrt5] | **** | 16 | | | | 24 |
+| ![foodfoccont5] | **** | | 16 | | | 24 |
+| ![foodfocdext5] | **** | | | 16 | | 24 |
+| ![foodfocintt5] | **** | | | | 16 | 24 |
 
 [STR]: https://nwdb.info/db/perk/perkid_stat_armorsoldier
 [CON]: https://nwdb.info/db/perk/perkid_stat_armorsentry
@@ -51,6 +51,13 @@
 [foodcont5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodcont5.png
 [Turkey Thigh..]: https://nwdb.info/db/item/foodconstrt5
 [foodconstrt5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodconstrt5.png
+
+[Blackened Ray-Finned Barb..]: https://nwdb.info/db/item/foodcondext5
+[foodcondext5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodcondext5.png
+[Pork Belly Fried Rice]: https://nwdb.info/db/item/foodconintt5
+[foodconintt5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodconintt5.png
+[Smoked Rib Cap..]: https://nwdb.info/db/item/foodconfoct5
+[foodconfoct5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodconfoct5.png
 
 <!-- DEX T5 -->
 [Fried Albenaja]: https://nwdb.info/db/item/fooddext5
