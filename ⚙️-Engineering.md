@@ -1,10 +1,10 @@
 ## ⚒️ Tools
-| Images | Engineering | Item | Level | Gather Speed |
-|:---:|:---:|:---:|:---:|:---:|
-| ![1hsicklet2] ![2hpickt2] ![2haxet2] ![1hskinningknifet2] ![2hfishingpolet2] | `Engineering 0`<br/>`Workshop T2` | **[Tools (T2)]** | `5`-`10` | 125% |
-| ![1hsicklet3] ![2hpickt3] ![2haxet3] ![1hskinningknifet3] ![2hfishingpolet3] | `Engineering 50`<br/>`Workshop T3` | **[Tools (T3)]** | `15`-`20` | 250% |
-| ![1hsicklet4] ![2hpickt4] ![2haxet4] ![1hskinningknifet4] ![2hfishingpolet4] | `Engineering 100`<br/>`Workshop T4` | **[Tools (T4)]** | `35`-`40` | 400% |
-| ![1hsicklet5] ![2hpickt5] ![2haxet5] ![1hskinningknifet5] ![2hfishingpolet5] | `Engineering 150`<br/>`Workshop T5` | **[Tools (T5)]** | `55`-`60` | 625% |
+| 🌿 | ⛏️ | 🪓 | 🔪 | 🎣 | Item | Engineering | Level | Gather Speed |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| ![1hsicklet2] | ![2hpickt2] | ![2haxet2] | ![1hskinningknifet2] | ![2hfishingpolet2] | **[Tools (T2)]** | `Engineering 0`<br/>`Workshop T2` | `5`-`19` | 225% |
+| ![1hsicklet3] | ![2hpickt3] | ![2haxet3] | ![1hskinningknifet3] | ![2hfishingpolet3] | **[Tools (T3)]** | `Engineering 50`<br/>`Workshop T3` | `20`-`39` | 350% |
+| ![1hsicklet4] | ![2hpickt4] | ![2haxet4] | ![1hskinningknifet4] | ![2hfishingpolet4] | **[Tools (T4)]** | `Engineering 100`<br/>`Workshop T4` | `40`-`59` | 550% |
+| ![1hsicklet5] | ![2hpickt5] | ![2haxet5] | ![1hskinningknifet5] | ![2hfishingpolet5] | **[Tools (T5)]** | `Engineering 150`<br/>`Workshop T5` | `55`-`60` | 850% |
 
 ## 🔹 Tool Perks
 | Perk | Effect |
