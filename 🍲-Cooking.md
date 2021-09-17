@@ -2,7 +2,7 @@
 | Image | Food | Cooking | Level |
 |:---:|:---:|:---:|:---:|
 | ![foodhealthrecoveryt1] | **[Light Ration]** | `Cooking 0`<br/>`Kitchen T2` | `0` |
-| ![foodhealthrecoveryt2] | **[Travel Ration]** | `Cooking 2`<br/>`Kitchen T2` | `5` |
+| ![foodhealthrecoveryt2] | **[Travel Ration]** | `Cooking 1`<br/>`Kitchen T2` | `5` |
 | ![foodhealthrecoveryt3] | **[Light Meal]** | `Cooking 50`<br/>`Kitchen T3` | `20` |
 | ![foodhealthrecoveryt4] | **[Satisfying Meal]** | `Cooking 100`<br/>`Kitchen T4` | `40` |
 | ![foodhealthrecoveryt5] | **[Hearty Meal]** | `Cooking 150`<br/>`Kitchen T5` | `60` |
@@ -10,7 +10,7 @@
 ## 💙 Mana Recovery
 | Image | Food | Cooking | Level |
 |:---:|:---:|:---:|:---:|
-| ![foodmanat1] | **[Energizing Light Ration]** | `Cooking 0`<br/>`Kitchen T2` | `0` |
+| ![foodmanat1] | **[Energizing Light Ration]** | `Cooking 1`<br/>`Kitchen T2` | `0` |
 | ![foodmanat2] | **[Energizing Travel Ration]** | `Cooking 2`<br/>`Kitchen T2` | `5` |
 | ![foodmanat3] | **[Energizing Light Meal]** | `Cooking 50`<br/>`Kitchen T3` | `20` |
 | ![foodmanat4] | **[Energizing Satisfying Meal]** | `Cooking 100`<br/>`Kitchen T4` | `40` |
