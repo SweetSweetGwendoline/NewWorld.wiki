@@ -1,11 +1,11 @@
 | Image | Key | Stonecutting |
 |:---:|:---:|:---:|
-| ![keyamrine] | **[Amrine Tuning Orb]** | `Stonecutting 25` |
-| ![keyshattered] | **[Starstone Tuning Orb]** | `Stonecutting 50` |
-| ![keydepts] | **[Depths Tuning Orb]** | `Stonecutting 55` |
-| ![keydynasty] | **[Dynasty Tuning Orb]** | `Stonecutting 75` |
-| ![keygenesis] | **[Genesis Tuning Orb]** | `Stonecutting 100` |
-| ![keylazarus] | **[Lazarus Tuning Orb]** | `Stonecutting 150` |
+| ![keyamrine] | **[Amrine Tuning Orb]** | `Stonecutting 25`<br/>`Stonecutting Table T3` |
+| ![keyshattered] | **[Starstone Tuning Orb]** | `Stonecutting 50`<br/>`Stonecutting Table T3` |
+| ![keydepts] | **[Depths Tuning Orb]** | `Stonecutting 55`<br/>`Stonecutting Table T4` |
+| ![keydynasty] | **[Dynasty Tuning Orb]** | `Stonecutting 75`<br/>`Stonecutting Table T4` |
+| ![keygenesis] | **[Genesis Tuning Orb]** | `Stonecutting 100`<br/>`Stonecutting Table T5` |
+| ![keylazarus] | **[Lazarus Tuning Orb]** | `Stonecutting 150`<br/>`Stonecutting Table T5` |
 
 <!-- Recipes -->
 [Amrine Tuning Orb]: https://nwdb.info/db/recipe/Recipe_KeyAmrine
