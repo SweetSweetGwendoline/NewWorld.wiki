@@ -1,4 +1,4 @@
-| Image | Herbs |   |   |   |
+| Image | Herbs | Region 1  | Region 2 | Region 3 |
 |:---:|:---:|:---:|:---:|:---:|
 | ![garlict1] | **[Garlic](https://nwdb.info/db/item/GarlicT1)** | Everfall | Great Cleave | Brimstone Sands |
 | ![basilt1] | **[Basil](https://nwdb.info/db/item/BasilT1)** | Everfall | Brightwood | Brimstone Sands |
