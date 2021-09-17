@@ -10,9 +10,9 @@
 ## 🏆 Harvesting Gathering Trophy
 | Image| Item | Engineering |
 |---|:---:|:---:|
-| ![house_housingitem_buff_harvesting_bonus_t1] | **[Minor Harvesting Gathering Trophy (T2)]** | `Furnishing 75` |
-| ![house_housingitem_buff_harvesting_bonus_t2] | **[Basic Harvesting Gathering Trophy (T3)]** | `Furnishing 150` |
-| ![house_housingitem_buff_harvesting_bonus_t3] | **[Major Harvesting Gathering Trophy (T4)]** | `Furnishing 200` |
+| ![house_housingitem_buff_harvesting_bonus_t1] | **[Minor Harvesting Gathering Trophy (T2)]** | `Furnishing 75`<br/>`Workshop T3` |
+| ![house_housingitem_buff_harvesting_bonus_t2] | **[Basic Harvesting Gathering Trophy (T3)]** | `Furnishing 150`<br/>`Workshop T4` |
+| ![house_housingitem_buff_harvesting_bonus_t3] | **[Major Harvesting Gathering Trophy (T4)]** | `Furnishing 200`<br/>`Workshop T5` |
 
 ## 🟩 Harvester T3
 | Image | Item | Attribute | Perk |
