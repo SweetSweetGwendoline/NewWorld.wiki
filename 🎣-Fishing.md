@@ -14,12 +14,12 @@
 | ![2hfishingpolet5] | **[Ironwood Fishing Pole (T5)]** | `Engineering 150`<br/>`Workshop T5` | `60` | 125% |
 
 ## 🎣 Legendary Fishing Pole
-| Image| Item |
-|---|:---:|
-| ![2hfishingpole_ancient] | **[Ancient Fishing Pole (T5)]** |
-| ![2hfishingpole_angryearth] | **[Angry Earth Fishing Pole (T5)]** |
-| ![2hfishingpole_corrupted] | **[Corrupted Fishing Pole (T5)]** |
-| ![2hfishingpole_lost] | **[Lost Fishing Pole (T5)]** |
+| Image| Item | Rarity Chance |
+|---|:---:|:---:|
+| ![2hfishingpole_ancient] | **[Ancient Fishing Pole (T5)]** | 125% |
+| ![2hfishingpole_angryearth] | **[Angry Earth Fishing Pole (T5)]** | 125% |
+| ![2hfishingpole_corrupted] | **[Corrupted Fishing Pole (T5)]** | 125% |
+| ![2hfishingpole_lost] | **[Lost Fishing Pole (T5)]** | 125% |
 > You will randomly get one of these legendary poles as a reward from the last part of the [Fishing Quest Chain](https://newworldfishingguide.com/fishing-quests.html).
 
 ## 🏆 Fishing Gathering Trophy
