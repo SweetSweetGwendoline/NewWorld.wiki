@@ -13,6 +13,15 @@
 | ![2hfishingpolet4] | **[Wyrdwood Fishing Pole (T4)]** | `Engineering 100`<br/>`Workshop T4` | `40`-`59` | 100% |
 | ![2hfishingpolet5] | **[Ironwood Fishing Pole (T5)]** | `Engineering 150`<br/>`Workshop T5` | `60` | 125% |
 
+## 🎣 Legendary Fishing Pole
+| Image| Item |
+|---|:---:|
+| ![2hfishingpole_ancient] | **[Ancient Fishing Pole (T5)]** |
+| ![2hfishingpole_angryearth] | **[Angry Earth Fishing Pole (T5)]** |
+| ![2hfishingpole_corrupted] | **[Corrupted Fishing Pole (T5)]** |
+| ![2hfishingpole_lost] | **[Lost Fishing Pole (T5)]** |
+> You will randomly get one of these legendary poles as a reward from the last part of the [Fishing Quest Chain](https://newworldfishingguide.com/fishing-quests.html).
+
 ## 🏆 Fishing Gathering Trophy
 | Image| Item | Engineering |
 |---|:---:|:---:|
@@ -27,6 +36,11 @@
 [Wyrdwood Fishing Pole (T4)]: https://nwdb.info/db/item/2hfishingpolet4
 [Ironwood Fishing Pole (T5)]: https://nwdb.info/db/item/2hfishingpolet5
 
+[Ancient Fishing Pole (T5)]: https://nwdb.info/db/item/2hfishingpole_ancient
+[Angry Earth Fishing Pole (T5)]: https://nwdb.info/db/item/2hfishingpole_angryearth
+[Corrupted Fishing Pole (T5)]: https://nwdb.info/db/item/2hfishingpole_corrupted
+[Lost Fishing Pole (T5)]: https://nwdb.info/db/item/2hfishingpole_lost
+
 [Minor Fishing Gathering Trophy (T2)]: https://nwdb.info/db/item/house_housingitem_buff_fishing_bonus_t1
 [Basic Fishing Gathering Trophy (T3)]: https://nwdb.info/db/item/house_housingitem_buff_fishing_bonus_t2
 [Major Fishing Gathering Trophy (T4)]: https://nwdb.info/db/item/house_housingitem_buff_fishing_bonus_t3
@@ -37,6 +51,11 @@
 [2hfishingpolet3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpolet3.png
 [2hfishingpolet4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpolet4.png
 [2hfishingpolet5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpolet5.png
+
+[2hfishingpole_ancient]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpole_ancient.png
+[2hfishingpole_angryearth]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpole_angryearth.png
+[2hfishingpole_corrupted]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpole_corrupted.png
+[2hfishingpole_lost]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpole_lost.png
 
 [house_housingitem_buff_fishing_bonus_t1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_fishing_bonus_t1.png
 [house_housingitem_buff_fishing_bonus_t2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/trophies/house_housingitem_buff_fishing_bonus_t2.png
