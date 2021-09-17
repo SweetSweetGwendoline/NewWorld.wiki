@@ -55,6 +55,7 @@
 
 
 <!-- Tools -->
+[Tools (T1)]: https://nwdb.info/db/items/tools/page/1?tier=1&sort=gs_desc
 [Tools (T2)]: https://nwdb.info/db/items/tools/page/1?tier=2&sort=gs_desc
 [Tools (T3)]: https://nwdb.info/db/items/tools/page/1?tier=3&sort=gs_desc
 [Tools (T4)]: https://nwdb.info/db/items/tools/page/1?tier=4&sort=gs_desc
