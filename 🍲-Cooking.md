@@ -61,24 +61,36 @@
 <!-- DEX T5 -->
 [Fried Albenaja]: https://nwdb.info/db/item/fooddext5
 [fooddext5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/fooddext5.png
+[Fall Harvest Turkey]: https://nwdb.info/db/item/fooddexstrt5
 [fooddexstrt5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/fooddexstrt5.png
+[Rabbit Stew]: https://nwdb.info/db/item/fooddexcont5
 [fooddexcont5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/fooddexcont5.png
+[Poacher's Pie]: https://nwdb.info/db/item/fooddexintt5
 [fooddexintt5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/fooddexintt5.png
+[Carbonara]: https://nwdb.info/db/item/fooddexfoct5
 [fooddexfoct5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/fooddexfoct5.png
 
 <!-- INT T5 -->
 [Steamed Abaia Serpe]: https://nwdb.info/db/item/foodintt5
 [foodintt5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodintt5.png
+[Squid Ink Pasta..]: https://nwdb.info/db/item/foodintstrt5
 [foodintstrt5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodintstrt5.png
+[Glazed Bear..]: https://nwdb.info/db/item/foodintcont5
 [foodintcont5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodintcont5.png
+[Filet in Mushroom Sauce]: https://nwdb.info/db/item/foodintdext5
 [foodintdext5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodintdext5.png
+[Stuffed Venison Tenderloin]: https://nwdb.info/db/item/foodintfoct5
 [foodintfoct5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodintfoct5.png
 
 
 <!-- FOC T5 -->
 [Blackened Mandje Mandje..]: https://nwdb.info/db/item/foodfoct5
 [foodfoct5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodfoct5.png
+[Butter Poached Oysters..]: https://nwdb.info/db/item/foodfocstrt5
 [foodfocstrt5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodfocstrt5.png
+[Slow Roasted Bear Flank..]: https://nwdb.info/db/item/foodfoccont5
 [foodfoccont5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodfoccont5.png
+[Roasted Turkey Thigh]: https://nwdb.info/db/item/foodfocdext5
 [foodfocdext5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodfocdext5.png
+[Venison Tenderloin..]: https://nwdb.info/db/item/foodfocintt5
 [foodfocintt5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodfocintt5.png
