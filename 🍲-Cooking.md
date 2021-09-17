@@ -16,13 +16,13 @@
 | ![foodconintt5] | **[Pork Belly Fried Rice]** | 24 | | | 16 | |
 | ![foodconfoct5] | **[Smoked Rib Cap..]** | 24 | | | | 16 |
 
-| Image | Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
+| Image | Food | [DEX] | [STR] | [CON] | [INT] | [FOC] |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ![fooddext5] | **[Fried Albenaja]** | | | **40** | | |
-| ![fooddexstrt5] | **[Fall Harvest Turkey]** | 16 | | 24 | | |
-| ![fooddexcont5] | **[Rabbit Stew]** | | 16 | 24 | | |
-| ![fooddexintt5] | **[Poacher's Pie]** | | | 24 | 16 | |
-| ![fooddexfoct5] | **[Carbonara]** | | | 24 | | 16 |
+| ![fooddext5] | **[Fried Albenaja]** | **40** | | | | |
+| ![fooddexstrt5] | **[Fall Harvest Turkey]** | 24 | 16 | | | |
+| ![fooddexcont5] | **[Rabbit Stew]** | 24 | | 16 | | |
+| ![fooddexintt5] | **[Poacher's Pie]** | 24 | | | 16 | |
+| ![fooddexfoct5] | **[Carbonara]** | 24 | | | | 16 |
 
 | Image | Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
