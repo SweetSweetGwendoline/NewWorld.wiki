@@ -13,20 +13,20 @@
 | ![foodconintt5] | **[Pork Belly Fried Rice]** | | 24 | | 16 | |
 | ![foodconfoct5] | **[Smoked Rib Cap..]** | | 24 | | | 16 |
 | ![fooddext5] | **[Fried Albenaja]** | | | **40** | | |
-| ![fooddexstrt5] | **** | 16 | | 24 | | |
-| ![fooddexcont5] | **** | | 16 | 24 | | |
-| ![fooddexintt5] | **** | | | 24 | 16 | |
-| ![fooddexfoct5] | **** | | | 24 | | 16 |
+| ![fooddexstrt5] | **[Fall Harvest Turkey]** | 16 | | 24 | | |
+| ![fooddexcont5] | **[Rabbit Stew]** | | 16 | 24 | | |
+| ![fooddexintt5] | **[Poacher's Pie]** | | | 24 | 16 | |
+| ![fooddexfoct5] | **[Carbonara]** | | | 24 | | 16 |
 | ![foodintt5] | **[Steamed Abaia Serpe]** | | | | **40** | |
-| ![foodintstrt5] | **** | 16 | | | 24 | |
-| ![foodintcont5] | **** | | 16 | | 24 | |
-| ![foodintdext5] | **** | | | 16 | 24 | |
-| ![foodintfoct5] | **** | | | | 24 | 16 |
+| ![foodintstrt5] | **[Squid Ink Pasta..]** | 16 | | | 24 | |
+| ![foodintcont5] | **[Glazed Bear..]** | | 16 | | 24 | |
+| ![foodintdext5] | **[Filet in Mushroom Sauce]** | | | 16 | 24 | |
+| ![foodintfoct5] | **[Stuffed Venison Tenderloin]** | | | | 24 | 16 |
 | ![foodfoct5] | **[Blackened Mandje Mandje..]** | | | | | **40** |
-| ![foodfocstrt5] | **** | 16 | | | | 24 |
-| ![foodfoccont5] | **** | | 16 | | | 24 |
-| ![foodfocdext5] | **** | | | 16 | | 24 |
-| ![foodfocintt5] | **** | | | | 16 | 24 |
+| ![foodfocstrt5] | **[Butter Poached Oysters..]** | 16 | | | | 24 |
+| ![foodfoccont5] | **[Slow Roasted Bear Flank..]** | | 16 | | | 24 |
+| ![foodfocdext5] | **[Roasted Turkey Thigh]** | | | 16 | | 24 |
+| ![foodfocintt5] | **[Venison Tenderloin..]** | | | | 16 | 24 |
 
 [STR]: https://nwdb.info/db/perk/perkid_stat_armorsoldier
 [CON]: https://nwdb.info/db/perk/perkid_stat_armorsentry
