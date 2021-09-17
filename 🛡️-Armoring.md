@@ -1,10 +1,10 @@
 ## 👜 Bags
-| Armoring | Item | Level | Encumbrance | Holding Rune |
-|:---|:---|:---:|:---:|:---:|
-| `Armoring 0` | **[Coarse Leather Adventurer's Satchel]** | `5`-`10` | +100 | **[Minor Rune of Holding]**<br/>*(1000 Token and 250 Gold)* |
-| `Armoring 50` | **[Rugged Leather Adventurer's Satchel]** | `15`-`20` | +150 | **[Major Rune of Holding]**<br/>*(3000 Token and 500 Gold)* |
-| `Armoring 100` | **[Layered Leather Adventurer's Satchel]** | `35`-`40` | +225 | **[Greater Rune of Holding]**<br/>*(5000 Token and 1000 Gold)* |
-| `Armoring 150` | **[Infused Leather Adventurer's Satchel]** | `55`-`60` | +300 | **[Grand Rune of Holding]**<br/>*(7500 Token and 1500 Gold)* |
+| Image | Item | Armoring | Level | Encumbrance | Holding Rune |
+|:---:|:---|:---|:---:|:---:|:---:|
+| ![bagat2] | **[Coarse Leather Adventurer's Satchel]** | `Armoring 0`<br/>'Outfitter T2'  | `5`-`10` | +100 | **[Minor Rune of Holding]**<br/>*(1000 Token and 250 Gold)* |
+| ![bagat3] | **[Rugged Leather Adventurer's Satchel]** | `Armoring 50`<br/>'Outfitter T3' | `15`-`20` | +150 | **[Major Rune of Holding]**<br/>*(3000 Token and 500 Gold)* |
+| ![bagat4] | **[Layered Leather Adventurer's Satchel]** | `Armoring 100`<br/>'Outfitter T4' | `35`-`40` | +225 | **[Greater Rune of Holding]**<br/>*(5000 Token and 1000 Gold)* |
+| ![bagat5] | **[Infused Leather Adventurer's Satchel]** | `Armoring 150`<br/>'Outfitter T5' | `55`-`60` | +300 | **[Grand Rune of Holding]**<br/>*(7500 Token and 1500 Gold)* |
 
 ## 🎓 Leveling
 > `0 to 50`
@@ -78,3 +78,9 @@
 [Armorer Mastery]: https://nwdb.info/db/perk/perkid_earring_armorer
 [Armorer Expertise]: https://nwdb.info/db/perk/perkid_armor_armorer
 [Major Armoring Crafting Trophy]: https://nwdb.info/db/item/house_housingitem_buff_outfitting_bonus_t3
+
+<!-- Images -->
+[bagat2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/bags/bagat2.png
+[bagat3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/bags/bagat3.png
+[bagat4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/bags/bagat4.png
+[bagat5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/bags/bagat5.png
