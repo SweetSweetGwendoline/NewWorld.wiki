@@ -7,7 +7,7 @@
 | ![1hskinningknifet4] | **[Starmetal Skinning Knife (T4)]** | `Engineering 100` | `40`-`59` | 550% |
 | ![1hskinningknifet5] | **[Orichalcum Skinning Knife (T5)]** | `Engineering 150` | `60` | 850% |
 
-## 🏆 Mining Gathering Trophy
+## 🏆 Skinning Gathering Trophy
 | Image| Item | Engineering |
 |---|:---:|:---:|
 | ![house_housingitem_buff_skinning_bonus_t1] | **[Minor Skinning Gathering Trophy (T2)]** | `Furnishing 75` |
