@@ -10,9 +10,9 @@
 ## 🏆 Logging Gathering Trophy
 | Image| Item | Engineering |
 |---|:---:|:---:|
-| ![house_housingitem_buff_logging_bonus_t1] | **[Minor Logging Gathering Trophy (T2)]** | `Furnishing 75`<br/>Workshop T3 |
-| ![house_housingitem_buff_logging_bonus_t2] | **[Basic Logging Gathering Trophy (T3)]** | `Furnishing 150`<br/>Workshop T4 |
-| ![house_housingitem_buff_logging_bonus_t3] | **[Major Logging Gathering Trophy (T4)]** | `Furnishing 200`<br/>Workshop T5 |
+| ![house_housingitem_buff_logging_bonus_t1] | **[Minor Logging Gathering Trophy (T2)]** | `Furnishing 75`<br/>`Workshop T3` |
+| ![house_housingitem_buff_logging_bonus_t2] | **[Basic Logging Gathering Trophy (T3)]** | `Furnishing 150`<br/>`Workshop T4` |
+| ![house_housingitem_buff_logging_bonus_t3] | **[Major Logging Gathering Trophy (T4)]** | `Furnishing 200`<br/>`Workshop T5` |
 
 <!-- Items -->
 [Flint Logging Axe (T1)]: https://nwdb.info/db/item/1hhatchett1
