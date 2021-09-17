@@ -10,9 +10,9 @@
 ## 🏆 Mining Gathering Trophy
 | Image| Item | Engineering |
 |---|:---:|:---:|
-| ![house_housingitem_buff_mining_bonus_t1] | **[Minor Mining Gathering Trophy (T2)]** | `Furnishing 75` |
-| ![house_housingitem_buff_mining_bonus_t2] | **[Basic Mining Gathering Trophy (T3)]** | `Furnishing 150` |
-| ![house_housingitem_buff_mining_bonus_t3] | **[Major Mining Gathering Trophy (T4)]** | `Furnishing 200` |
+| ![house_housingitem_buff_mining_bonus_t1] | **[Minor Mining Gathering Trophy (T2)]** | `Furnishing 75`<br/>`Workshop T3` |
+| ![house_housingitem_buff_mining_bonus_t2] | **[Basic Mining Gathering Trophy (T3)]** | `Furnishing 150`<br/>`Workshop T4` |
+| ![house_housingitem_buff_mining_bonus_t3] | **[Major Mining Gathering Trophy (T4)]** | `Furnishing 200`<br/>`Workshop T5` |
 
 ## 🟩 Miner T3
 | Image | Item | Attribute | Perk |
