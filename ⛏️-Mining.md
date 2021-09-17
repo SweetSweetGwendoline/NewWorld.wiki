@@ -1,4 +1,4 @@
-## Mining Pickaxe
+## ⛏️ Mining Pickaxe
 | Image| Item | Engineering | Level | Gather Speed |
 |---|:---:|:---:|:---:|:---:|
 | ![1hpickt1] | **[Flint Mining Pick (T1)]** | `Engineering 0` | `0` | 100% |
@@ -7,14 +7,14 @@
 | ![2hpickt4] | **[Starmetal Mining Pickaxe (T4)]** | `Engineering 100` | `40`-`59` | 550% |
 | ![2hpickt5] | **[Orichalcum Mining Pickaxe (T5)]** | `Engineering 150` | `60` | 850% |
 
-## Mining Gathering Trophy
+## 🏆 Mining Gathering Trophy
 | Image| Item | Engineering |
 |---|:---:|:---:|
 | ![house_housingitem_buff_mining_bonus_t1] | **[Minor Mining Gathering Trophy (T2)]** | `Furnishing 75` |
 | ![house_housingitem_buff_mining_bonus_t2] | **[Basic Mining Gathering Trophy (T3)]** | `Furnishing 150` |
 | ![house_housingitem_buff_mining_bonus_t3] | **[Major Mining Gathering Trophy (T4)]** | `Furnishing 200` |
 
-## Miner T3
+## 🟩 Miner T3
 | Image | Item | Attribute | Perk |
 |---|---|---|---|
 | ![m_miner_head] | **[Miner Hat (T3)]** | **[15 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 3.8% chance at finding rare items. |
@@ -23,7 +23,7 @@
 | ![m_miner_legs] | **[Miner Pants (T3)]** | **[15 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 3.8% chance at finding rare items. |
 | ![m_miner_feet] | **[Miner Shoes (T3)]** | **[15 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 3.8% chance at finding rare items. |
 
-## Miner T4
+## 🟦 Miner T4
 | Image | Item | Attribute | Perk |
 |---|---|---|---|
 | ![m_cavedivervar2_head] | **[Miner Hat (T4)]** | **[20 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 4.4% chance at finding rare items. |
@@ -32,7 +32,7 @@
 | ![m_cavedivervar2_legs] | **[Miner Pants (T4)]** | **[20 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 4.4% chance at finding rare items. |
 | ![m_cavedivervar2_feet] | **[Miner Shoes (T4)]** | **[20 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 4.4% chance at finding rare items. |
 
-## Miner T5
+## 🟪 Miner T5
 | Image | Item | Attribute | Perk |
 |---|---|---|---|
 | ![m_cavedivervar1_head] | **[Miner Hat (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
