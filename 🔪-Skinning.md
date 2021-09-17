@@ -10,9 +10,9 @@
 ## 🏆 Skinning Gathering Trophy
 | Image| Item | Engineering |
 |---|:---:|:---:|
-| ![house_housingitem_buff_skinning_bonus_t1] | **[Minor Skinning Gathering Trophy (T2)]** | `Furnishing 75` |
-| ![house_housingitem_buff_skinning_bonus_t2] | **[Basic Skinning Gathering Trophy (T3)]** | `Furnishing 150` |
-| ![house_housingitem_buff_skinning_bonus_t3] | **[Major Skinning Gathering Trophy (T4)]** | `Furnishing 200` |
+| ![house_housingitem_buff_skinning_bonus_t1] | **[Minor Skinning Gathering Trophy (T2)]** | `Furnishing 75`<br/>`Workshop T3` |
+| ![house_housingitem_buff_skinning_bonus_t2] | **[Basic Skinning Gathering Trophy (T3)]** | `Furnishing 150`<br/>`Workshop T4` |
+| ![house_housingitem_buff_skinning_bonus_t3] | **[Major Skinning Gathering Trophy (T4)]** | `Furnishing 200`<br/>`Workshop T5` |
 
 ## 🟩 Skinner T3
 | Image | Item | Attribute | Perk |
