@@ -24,13 +24,13 @@
 | ![fooddexintt5] | **[Poacher's Pie]** | 24 | | | 16 | |
 | ![fooddexfoct5] | **[Carbonara]** | 24 | | | | 16 |
 
-| Image | Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
+| Image | Food | [INT] | [STR] | [CON] | [DEX] | [FOC] |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ![foodintt5] | **[Steamed Abaia Serpe]** | | | | **40** | |
-| ![foodintstrt5] | **[Squid Ink Pasta..]** | 16 | | | 24 | |
-| ![foodintcont5] | **[Glazed Bear..]** | | 16 | | 24 | |
-| ![foodintdext5] | **[Filet in Mushroom Sauce]** | | | 16 | 24 | |
-| ![foodintfoct5] | **[Stuffed Venison Tenderloin]** | | | | 24 | 16 |
+| ![foodintt5] | **[Steamed Abaia Serpe]** | **40** | | | | |
+| ![foodintstrt5] | **[Squid Ink Pasta..]** | 24 | 16 | | | |
+| ![foodintcont5] | **[Glazed Bear..]** | 24 | | 16 | | |
+| ![foodintdext5] | **[Filet in Mushroom Sauce]** | 24 | | | 16 | |
+| ![foodintfoct5] | **[Stuffed Venison Tenderloin]** | 24 | | | | 16 |
 
 | Image | Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
