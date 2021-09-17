@@ -8,13 +8,13 @@
 | ![foodstrintt5] | **[Spaghetti Bolognese]** | 24 | | | 16 | |
 | ![foodstrfoct5] | **[Honey Roasted Ham]** | 24 | | | | 16 |
 
-| Image | Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
+| Image | Food |  [CON] | [STR]  | [DEX] | [INT] | [FOC] |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ![fooddext5] | **[Roasted Rabbit..]** | | **40** | | | |
-| ![foodconstrt5] | **[Turkey Thigh..]** | 16 | 24 | | | |
-| ![foodcondext5] | **[Blackened Ray-Finned Barb..]** | | 24 | 16 | | |
-| ![foodconintt5] | **[Pork Belly Fried Rice]** | | 24 | | 16 | |
-| ![foodconfoct5] | **[Smoked Rib Cap..]** | | 24 | | | 16 |
+| ![fooddext5] | **[Roasted Rabbit..]** | **40** | | | | |
+| ![foodconstrt5] | **[Turkey Thigh..]** | 24 | 16 | | | |
+| ![foodcondext5] | **[Blackened Ray-Finned Barb..]** | 24 | | 16 | | |
+| ![foodconintt5] | **[Pork Belly Fried Rice]** | 24 | | | 16 | |
+| ![foodconfoct5] | **[Smoked Rib Cap..]** | 24 | | | | 16 |
 
 | Image | Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
