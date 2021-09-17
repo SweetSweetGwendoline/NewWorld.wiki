@@ -7,11 +7,11 @@
 ## 🎣 Fishing Pole
 | Image| Item | Engineering | Level | Rarity Chance |
 |---|:---:|:---:|:---:|:---:|
-| ![2hfishingpolet1] | **[Wooden Fishing Pole (T1)]** | `Engineering 0` | `0` | 0% |
-| ![2hfishingpolet2] | **[Treated Wood Fishing Pole (T2)]** | `Engineering 0` | `5`-`19` | 25% |
-| ![2hfishingpolet3] | **[Aged Wood Fishing Pole (T3)]** | `Engineering 50` | `20`-`39` | 75% |
-| ![2hfishingpolet4] | **[Wyrdwood Fishing Pole (T4)]** | `Engineering 100` | `40`-`59` | 100% |
-| ![2hfishingpolet5] | **[Ironwood Fishing Pole (T5)]** | `Engineering 150` | `60` | 125% |
+| ![2hfishingpolet1] | **[Wooden Fishing Pole (T1)]** | `Engineering 0`<br/>`Workshop T1` | `0` | 0% |
+| ![2hfishingpolet2] | **[Treated Wood Fishing Pole (T2)]** | `Engineering 0`<br/>`Workshop T2` | `5`-`19` | 25% |
+| ![2hfishingpolet3] | **[Aged Wood Fishing Pole (T3)]** | `Engineering 50`<br/>`Workshop T3` | `20`-`39` | 75% |
+| ![2hfishingpolet4] | **[Wyrdwood Fishing Pole (T4)]** | `Engineering 100`<br/>`Workshop T4` | `40`-`59` | 100% |
+| ![2hfishingpolet5] | **[Ironwood Fishing Pole (T5)]** | `Engineering 150`<br/>`Workshop T5` | `60` | 125% |
 
 ## 🏆 Fishing Gathering Trophy
 | Image| Item | Engineering |
