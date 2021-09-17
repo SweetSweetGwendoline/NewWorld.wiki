@@ -21,7 +21,7 @@
       <li><a href="../wiki/%E2%9C%A8-Arcana">✨ Arcana</a></li>
       <li><a href="../wiki/%F0%9F%92%8D-Jewelcrafting">💍 Jewelcrafting</a></li>
       <li><a href="../wiki/%F0%9F%8D%B2-Cooking">🍲 Cooking</a></li>
-      <li><a href="../wiki/%F0%9F%92%8D-Jewelcrafting">🪑 Furnishing</a></li>
+      <li><a href="../wiki/%F0%9F%AA%91-Furnishing">🪑 Furnishing</a></li>
     </ul>
   </li>
 
