@@ -25,9 +25,9 @@
 ## 🏆 Fishing Gathering Trophy
 | Image| Item | Engineering |
 |---|:---:|:---:|
-| ![house_housingitem_buff_fishing_bonus_t1] | **[Minor Fishing Gathering Trophy (T2)]** | `Furnishing 75` |
-| ![house_housingitem_buff_fishing_bonus_t2] | **[Basic Fishing Gathering Trophy (T3)]** | `Furnishing 150` |
-| ![house_housingitem_buff_fishing_bonus_t3] | **[Major Fishing Gathering Trophy (T4)]** | `Furnishing 200` |
+| ![house_housingitem_buff_fishing_bonus_t1] | **[Minor Fishing Gathering Trophy (T2)]** | `Furnishing 75`<br/>`Workshop T3` |
+| ![house_housingitem_buff_fishing_bonus_t2] | **[Basic Fishing Gathering Trophy (T3)]** | `Furnishing 150`<br/>`Workshop T4` |
+| ![house_housingitem_buff_fishing_bonus_t3] | **[Major Fishing Gathering Trophy (T4)]** | `Furnishing 200`<br/>`Workshop T5` |
 
 <!-- Items -->
 [Wooden Fishing Pole (T1)]: https://nwdb.info/db/item/2hfishingpolet1
