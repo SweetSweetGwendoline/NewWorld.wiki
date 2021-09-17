@@ -1,4 +1,4 @@
-## 🍲 Health Recovery
+## ❤️ Health Recovery
 | Image | Food |
 |:---:|:---:|
 | ![foodhealthrecoveryt1] | **[Light Ration]** |
@@ -7,7 +7,7 @@
 | ![foodhealthrecoveryt4] | **[Satisfying Meal]** |
 | ![foodhealthrecoveryt5] | **[Hearty Meal]** |
 
-## 🍲 Mana Recovery
+## 💙 Mana Recovery
 | Image | Food |
 |:---:|:---:|
 | ![foodmanat1] | **[Energizing Light Ration]** |
