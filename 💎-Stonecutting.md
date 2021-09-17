@@ -1,5 +1,5 @@
-| Stonecutting | Item |
-|:---|:---|
+| Stonecutting | Key |
+|:---|:---:|
 | `Stonecutting 25` | [Amrine Tuning Orb](https://nwdb.info/db/recipe/Recipe_KeyAmrine) |
 | `Stonecutting 50` | [Starstone Tuning Orb](https://nwdb.info/db/recipe/Recipe_KeyShattered) |
 | `Stonecutting 55` | [Depths Tuning Orb](https://nwdb.info/db/recipe/Recipe_KeyDepts) |
