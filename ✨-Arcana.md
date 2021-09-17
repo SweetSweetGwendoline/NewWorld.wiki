@@ -2,8 +2,8 @@
 | Source | Min | Max |
 |:---|:---:|:---:|
 | 200 Arcana | 500 | 525 |
-| Material | 15 | 15 |
-| Material | 15 | 15 |
+| [Asmodeum] | 15 | 15 |
+| [Runic Leather] | 15 | 15 |
 | [Sweet Wild Berry Infusion] | 15 | 15 |
 | [Arcanist Mastery] Earring | 5 | 5 |
 | [Arcanist Expertise] Helmet | 2 | 2 |
@@ -16,6 +16,9 @@
 | [Major Arcana Crafting Trophy] | 5 | 0 |
 | Town Project | 5 | 0 |
 |  | 580 | 585 |
+
+[Asmodeum]: https://nwdb.info/db/item/ingott51
+[Runic Leather]: https://nwdb.info/db/item/leathert51
 
 [Sweet Wild Berry Infusion]: https://nwdb.info/db/item/foodarcanistt5
 [Arcanist Mastery]: https://nwdb.info/db/perk/perkid_earring_arcanist
