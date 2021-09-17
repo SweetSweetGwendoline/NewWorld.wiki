@@ -1,10 +1,10 @@
 ## ⚒️ Tools
-| Engineering | Item | Level | Gather Speed |
-|:---|:---:|:---:|:---:|
-| `Engineering 0` | **[Tools (T2)]** | `5`-`10` | 125% |
-| `Engineering 50` | **[Tools (T3)]** | `15`-`20` | 250% |
-| `Engineering 100` | **[Tools (T4)]** | `35`-`40` | 400% |
-| `Engineering 150` | **[Tools (T5)]** | `55`-`60` | 625% |
+| Images | Engineering | Item | Level | Gather Speed |
+|:---:|:---:|:---:|:---:|:---:|
+| ![1hsicklet2] ![2hpickt2] ![2haxet2] ![1hskinningknifet2] ![2hfishingpolet2] | `Engineering 0`<br/>`Workshop T2` | **[Tools (T2)]** | `5`-`10` | 125% |
+| ![1hsicklet3] ![2hpickt3] ![2haxet3] ![1hskinningknifet3] ![2hfishingpolet3] | `Engineering 50`<br/>`Workshop T3` | **[Tools (T3)]** | `15`-`20` | 250% |
+| ![1hsicklet4] ![2hpickt4] ![2haxet4] ![1hskinningknifet4] ![2hfishingpolet4] | `Engineering 100`<br/>`Workshop T4` | **[Tools (T4)]** | `35`-`40` | 400% |
+| ![1hsicklet5] ![2hpickt5] ![2haxet5] ![1hskinningknifet5] ![2hfishingpolet5] | `Engineering 150`<br/>`Workshop T5` | **[Tools (T5)]** | `55`-`60` | 625% |
 
 ## 🔹 Tool Perks
 | Perk | Effect |
@@ -93,3 +93,30 @@
 [Engineer Mastery]: https://nwdb.info/db/perk/perkid_earring_engineer
 [Engineer Expertise]: https://nwdb.info/db/perk/perkid_armor_engineer
 [Major Engineering Crafting Trophy]: https://nwdb.info/db/item/house_housingitem_buff_engineering_bonus_t3
+
+<!-- Images -->
+[1hsicklet1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/1hsicklet1.png
+[1hsicklet2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/1hsicklet2.png
+[1hsicklet3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/1hsicklet3.png
+[1hsicklet4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/1hsicklet4.png
+[1hsicklet5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/harvesting/1hsicklet5.png
+[1hpickt1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/1hpickt1.png
+[2hpickt2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/2hpickt2.png
+[2hpickt3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/2hpickt3.png
+[2hpickt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/2hpickt4.png
+[2hpickt5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/mining/2hpickt5.png
+[1hskinningknifet1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/1hskinningknifet1.png
+[1hskinningknifet2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/1hskinningknifet2.png
+[1hskinningknifet3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/1hskinningknifet3.png
+[1hskinningknifet4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/1hskinningknifet4.png
+[1hskinningknifet5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/skinning/1hskinningknifet5.png
+[1hhatchett1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/logging/1hhatchett1.png
+[2haxet2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/logging/2haxet2.png
+[2haxet3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/logging/2haxet3.png
+[2haxet4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/logging/2haxet4.png
+[2haxet5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/logging/2haxet5.png
+[2hfishingpolet1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpolet1.png
+[2hfishingpolet2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpolet2.png
+[2hfishingpolet3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpolet3.png
+[2hfishingpolet4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpolet4.png
+[2hfishingpolet5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpolet5.png
