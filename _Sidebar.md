@@ -23,10 +23,10 @@
       <li><a href="../wiki/%F0%9F%AA%91-Furnishing">🪑 Furnishing</a></li>
       <li><a href="../wiki/%F0%9F%8D%B2-Cooking">🍲 Cooking</a>
         <ul>
-          <li><a href="../wiki/%F0%9F%8D%B2-T2-Food">🍲 Attribute Food T2</a>
-          <li><a href="../wiki/%F0%9F%8D%B2-T3-Food">🍲 Attribute Food T3</a>
-          <li><a href="../wiki/%F0%9F%8D%B2-T4-Food">🍲 Attribute Food T4</a>
-          <li><a href="../wiki/%F0%9F%8D%B2-T5-Food">🍲 Attribute Food T5</a>
+          <li><a href="../wiki/%F0%9F%8D%B2-Attribute-Food-T2">🍲 Attribute Food T2</a>
+          <li><a href="../wiki/%F0%9F%8D%B2-Attribute-Food-T3">🍲 Attribute Food T3</a>
+          <li><a href="../wiki/%F0%9F%8D%B2-Attribute-Food-T4">🍲 Attribute Food T4</a>
+          <li><a href="../wiki/%F0%9F%8D%B2-Attribute-Food-T5">🍲 Attribute Food T5</a>
         </ul>
       </li>
     </ul>
