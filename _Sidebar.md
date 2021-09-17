@@ -76,7 +76,7 @@
     </ul>
   </li>
 
-  <li><a href="../wiki/Patch-Notes">Patch Notes</a></li>
+  <li><a href="../wiki/%F0%9F%93%9D-Patch-Notes">📝 Patch Notes</a></li>
   <li><a href="../wiki/%F0%9F%91%8F-Credits">👏 Credits</a></li>
 
 </ul>
