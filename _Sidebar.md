@@ -20,8 +20,15 @@
       <li><a href="../wiki/%E2%9A%94%EF%B8%8F-Weaponsmithing">⚔️ Weaponsmithing</a></li>
       <li><a href="../wiki/%E2%9C%A8-Arcana">✨ Arcana</a></li>
       <li><a href="../wiki/%F0%9F%92%8D-Jewelcrafting">💍 Jewelcrafting</a></li>
-      <li><a href="../wiki/%F0%9F%8D%B2-Cooking">🍲 Cooking</a></li>
       <li><a href="../wiki/%F0%9F%AA%91-Furnishing">🪑 Furnishing</a></li>
+      <li><a href="../wiki/%F0%9F%8D%B2-Cooking">🍲 Cooking</a>
+        <ul>
+          <li><a href="../wiki/%F0%9F%8D%B2-T2-Food">🍲 Attribute Food T2</a>
+          <li><a href="../wiki/%F0%9F%8D%B2-T3-Food">🍲 Attribute Food T3</a>
+          <li><a href="../wiki/%F0%9F%8D%B2-T4-Food">🍲 Attribute Food T4</a>
+          <li><a href="../wiki/%F0%9F%8D%B2-T5-Food">🍲 Attribute Food T5</a>
+        </ul>
+      </li>
     </ul>
   </li>
 
