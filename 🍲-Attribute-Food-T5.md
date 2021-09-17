@@ -1,29 +1,29 @@
-| Image | Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
+| Image | Strength Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ![foodstrt5] | **[Roasted Gnufish]** | **40** | | | | |
 | ![foodstrdext5] | **[Carrot Cake]** | 24 | 16 | | | |
 | ![foodstrcont5] | **[Bacon-Wrapped Scallops]** | 24 | | 16 | | |
 | ![foodstrintt5] | **[Spaghetti Bolognese]** | 24 | | | 16 | |
 | ![foodstrfoct5] | **[Honey Roasted Ham]** | 24 | | | | 16 |
-| **Image** | **Food** | **[CON]** | **[STR]** | **[DEX]** | **[INT]** | **[FOC]** |
+| **Image** | **Constitution Food** | **[CON]** | **[STR]** | **[DEX]** | **[INT]** | **[FOC]** |
 | ![fooddext5] | **[Roasted Rabbit..]** | **40** | | | | |
 | ![foodconstrt5] | **[Turkey Thigh..]** | 24 | 16 | | | |
 | ![foodcondext5] | **[Blackened Ray-Finned Barb..]** | 24 | | 16 | | |
 | ![foodconintt5] | **[Pork Belly Fried Rice]** | 24 | | | 16 | |
 | ![foodconfoct5] | **[Smoked Rib Cap..]** | 24 | | | | 16 |
-| **Image** | **Food** | **[DEX]** | **[STR]** | **[CON]** | **[INT]** | **[FOC]** |
+| **Image** | **Dexterity Food** | **[DEX]** | **[STR]** | **[CON]** | **[INT]** | **[FOC]** |
 | ![fooddext5] | **[Fried Albenaja]** | **40** | | | | |
 | ![fooddexstrt5] | **[Fall Harvest Turkey]** | 24 | 16 | | | |
 | ![fooddexcont5] | **[Rabbit Stew]** | 24 | | 16 | | |
 | ![fooddexintt5] | **[Poacher's Pie]** | 24 | | | 16 | |
 | ![fooddexfoct5] | **[Carbonara]** | 24 | | | | 16 |
-| **Image** | **Food** | **[INT]** | **[STR]** | **[CON]** | **[DEX]**| **[FOC]** |
+| **Image** | **Intelligence Food** | **[INT]** | **[STR]** | **[CON]** | **[DEX]**| **[FOC]** |
 | ![foodintt5] | **[Steamed Abaia Serpe]** | **40** | | | | |
 | ![foodintstrt5] | **[Squid Ink Pasta..]** | 24 | 16 | | | |
 | ![foodintcont5] | **[Glazed Bear..]** | 24 | | 16 | | |
 | ![foodintdext5] | **[Filet in Mushroom Sauce]** | 24 | | | 16 | |
 | ![foodintfoct5] | **[Stuffed Venison Tenderloin]** | 24 | | | | 16 |
-| **Image** | **Food** | **[FOC]** | **[STR]** | **[CON]** | **[DEX]** | **[INT]** |
+| **Image** | **Focus Food** | **[FOC]** | **[STR]** | **[CON]** | **[DEX]** | **[INT]** |
 | ![foodfoct5] | **[Blackened Mandje Mandje..]** | **40** | | | | |
 | ![foodfocstrt5] | **[Butter Poached Oysters..]** | 24 | 16 | | | |
 | ![foodfoccont5] | **[Slow Roasted Bear Flank..]** | 24 | | 16 | | |
