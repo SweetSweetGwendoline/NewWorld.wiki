@@ -7,21 +7,33 @@
 | ![foodstrcont5] | **[Bacon-Wrapped Scallops]** | 24 | | 16 | | |
 | ![foodstrintt5] | **[Spaghetti Bolognese]** | 24 | | | 16 | |
 | ![foodstrfoct5] | **[Honey Roasted Ham]** | 24 | | | | 16 |
+
+| Image | Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ![fooddext5] | **[Roasted Rabbit..]** | | **40** | | | |
 | ![foodconstrt5] | **[Turkey Thigh..]** | 16 | 24 | | | |
 | ![foodcondext5] | **[Blackened Ray-Finned Barb..]** | | 24 | 16 | | |
 | ![foodconintt5] | **[Pork Belly Fried Rice]** | | 24 | | 16 | |
 | ![foodconfoct5] | **[Smoked Rib Cap..]** | | 24 | | | 16 |
+
+| Image | Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ![fooddext5] | **[Fried Albenaja]** | | | **40** | | |
 | ![fooddexstrt5] | **[Fall Harvest Turkey]** | 16 | | 24 | | |
 | ![fooddexcont5] | **[Rabbit Stew]** | | 16 | 24 | | |
 | ![fooddexintt5] | **[Poacher's Pie]** | | | 24 | 16 | |
 | ![fooddexfoct5] | **[Carbonara]** | | | 24 | | 16 |
+
+| Image | Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ![foodintt5] | **[Steamed Abaia Serpe]** | | | | **40** | |
 | ![foodintstrt5] | **[Squid Ink Pasta..]** | 16 | | | 24 | |
 | ![foodintcont5] | **[Glazed Bear..]** | | 16 | | 24 | |
 | ![foodintdext5] | **[Filet in Mushroom Sauce]** | | | 16 | 24 | |
 | ![foodintfoct5] | **[Stuffed Venison Tenderloin]** | | | | 24 | 16 |
+
+| Image | Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ![foodfoct5] | **[Blackened Mandje Mandje..]** | | | | | **40** |
 | ![foodfocstrt5] | **[Butter Poached Oysters..]** | 16 | | | | 24 |
 | ![foodfoccont5] | **[Slow Roasted Bear Flank..]** | | 16 | | | 24 |
