@@ -1,0 +1,1 @@
+All the item and recipe data is by courtesy of [nwdb.info](https://nwdb.info/)
