@@ -39,7 +39,7 @@
     <ul>
       <li><a href="../wiki/%F0%9F%8C%BF-Harvesting">🌿 Harvesting</a></li>
       <li><a href="../wiki/%E2%9B%8F%EF%B8%8F-Mining">⛏️ Mining</a></li>
-      <li><a href="../wiki/%F0%9F%A6%8C-Skinning">🦌 Skinning</a></li>
+      <li><a href="../wiki/%F0%9F%94%AA-Skinning">🔪 Skinning</a></li>
       <li><a href="../wiki/%F0%9F%AA%93-Logging">🪓 Logging</a></li>
       <li><a href="../wiki/%F0%9F%90%9F-Fishing">🐟 Fishing</a></li>
     </ul>
