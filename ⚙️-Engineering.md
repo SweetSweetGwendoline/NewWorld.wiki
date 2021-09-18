@@ -18,9 +18,9 @@
 | Source | Min | Max |
 |:---|:---:|:---:|
 | 200 [Engineering] | 500 | 525 |
-| Material | 15 | 15 |
-| Material | 15 | 15 |
-| Material | 15 | 15 |
+| [Asmodeum] | 15 | 15 |
+| [Glittering Ebony] | 15 | 15 |
+| [Runic Leather] | 15 | 15 |
 | [Herb-Crusted Vegetables] | 15 | 15 |
 | [Engineer Mastery] Earring | 5 | 5 |
 | [Engineer Expertise] Helmet | 2 | 2 |
@@ -34,7 +34,7 @@
 | Town Project | 5 | 0 |
 |  | 595 | 600 |
 
-[Engineering]: https://nwdb.info/experience-table/crafting/engineering 
+
 
 <!-- Food -->
 [Steamed Squash]: https://nwdb.info/db/item/foodengineert1
@@ -44,6 +44,10 @@
 [Herb-Crusted Vegetables]: https://nwdb.info/db/item/foodengineert5
 
 <!-- GS -->
+[Engineering]: https://nwdb.info/experience-table/crafting/engineering
+[Asmodeum]: https://nwdb.info/db/item/ingott51
+[Glittering Ebony]: https://nwdb.info/db/item/timbert51
+[Runic Leather]: https://nwdb.info/db/item/leathert51
 [Herb-Crusted Vegetables]: https://nwdb.info/db/item/foodengineert5
 [Engineer Mastery]: https://nwdb.info/db/perk/perkid_earring_engineer
 [Engineer Expertise]: https://nwdb.info/db/perk/perkid_armor_engineer
