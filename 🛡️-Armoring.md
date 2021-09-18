@@ -31,7 +31,7 @@
 | [Major Armoring Crafting Trophy] | 5 | 0 |
 | [Major Armoring Crafting Trophy] | 5 | 0 |
 | [Major Armoring Crafting Trophy] | 5 | 0 |
-| Town Project | 5 | 0 |
+| Armorer's Inspiration (Town Project) | 5 | 0 |
 |  | 595 | 600 |
 
 <!-- Food -->
