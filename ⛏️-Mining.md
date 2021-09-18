@@ -13,6 +13,7 @@
 | ![2hpickt4] | **[Starmetal Mining Pickaxe (T4)]** | `Engineering 100`<br/>`Workshop T4` | `40`-`59` | 550% |
 | ![2hpickt5] | **[Orichalcum Mining Pickaxe (T5)]** | `Engineering 150`<br/>`Workshop T5` | `60` | 850% |
 
+<!--
 ## 🏆 Mining Gathering Trophy
 | Image| Item | Engineering |
 |---|:---:|:---:|
@@ -46,6 +47,7 @@
 | ![m_cavedivervar1_hands] | **[Miner Gloves (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
 | ![m_cavedivervar1_legs] | **[Miner Pants (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
 | ![m_cavedivervar1_feet] | **[Miner Shoes (T5)]** | **[25 Strength]** | **[Reinforced Mining Luck]**<br/>While Mining gain 5% chance at finding rare items. |
+-->
 
 <!-- Items -->
 [Flint Mining Pick (T1)]: https://nwdb.info/db/item/1hpickt1
