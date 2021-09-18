@@ -1,6 +1,10 @@
-## [🛡️ Engineer Armor Set](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_engineer&sort=gs_desc)
+[🛡️ Armor Sets](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_engineer&sort=gs_desc)
 
-## [🍲 Engineer Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=engineering&sort=gs_desc)
+[🍲 Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=engineering&sort=gs_desc)
+
+[🏆 Trophies](https://nwdb.info/db/items/housing/trophy/page/1?status_effect=engineering&sort=rarity_desc)
+
+<!--
 | Image | Engineer Food | Min GS | Max GS |
 |:---:|:---:|:---:|:---:|
 | ![foodengineert1] | **[Steamed Squash]** | 5 | 5 |
@@ -8,11 +12,12 @@
 | ![foodengineert3] | **[Herb-Roasted Squash]** | 10 | 10 |
 | ![foodengineert4] | **[Creamed Corn]** | 12 | 12 |
 | ![foodengineert5] | **[Herb-Crusted Vegetables]** | 15 | 15 |
+-->
 
 ## 🔰 200 Engineering
 | Source | Min | Max |
 |:---|:---:|:---:|
-| 200 Engineering | 500 | 525 |
+| 200 [Engineering] | 500 | 525 |
 | Material | 15 | 15 |
 | Material | 15 | 15 |
 | Material | 15 | 15 |
@@ -28,6 +33,8 @@
 | [Major Engineering Crafting Trophy] | 5 | 0 |
 | Town Project | 5 | 0 |
 |  | 595 | 600 |
+
+[Engineering]: https://nwdb.info/experience-table/crafting/engineering 
 
 <!-- Food -->
 [Steamed Squash]: https://nwdb.info/db/item/foodengineert1
