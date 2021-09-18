@@ -22,6 +22,7 @@
       <li><a href="../wiki/%F0%9F%92%8D-Jewelcrafting">💍 Jewelcrafting</a></li>
       <li><a href="../wiki/%F0%9F%AA%91-Furnishing">🪑 Furnishing</a></li>
       <li><a href="../wiki/%F0%9F%8D%B2-Cooking">🍲 Cooking</a>
+      <li><a href="../wiki/%F0%9F%8E%93-Leveling-Crafting">🎓 Leveling Crafting</a>
         <ul>
           <li><a href="../wiki/%F0%9F%8D%B2-Attribute-Food-T2">🍲 Attribute Food T2</a>
           <li><a href="../wiki/%F0%9F%8D%B2-Attribute-Food-T3">🍲 Attribute Food T3</a>
