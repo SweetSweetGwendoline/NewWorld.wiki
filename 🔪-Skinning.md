@@ -14,7 +14,7 @@
 | ![house_housingitem_buff_skinning_bonus_t2] | **[Basic Skinning Gathering Trophy (T3)]** | `Furnishing 150`<br/>`Workshop T4` |
 | ![house_housingitem_buff_skinning_bonus_t3] | **[Major Skinning Gathering Trophy (T4)]** | `Furnishing 200`<br/>`Workshop T5` |
 
-## 🟩 Skinner T3
+## Skinner T3
 | Image | Item | Attribute | Perk |
 |---|---|---|---|
 | ![m_skinner_head] | **[Skinner Hat (T3)]** | **[15 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 3.8% chance at finding rare items. |
@@ -23,7 +23,7 @@
 | ![m_skinner_legs] | **[Skinner Pants (T3)]** | **[15 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 3.8% chance at finding rare items. |
 | ![m_skinner_feet] | **[Skinner Shoes (T3)]** | **[15 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 3.8% chance at finding rare items. |
 
-## 🟦 Skinner T4
+## Skinner T4
 | Image | Item | Attribute | Perk |
 |---|---|---|---|
 | ![head_skinnert2] | **[Skinner Hat (T4)]** | **[20 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 4.4% chance at finding rare items. |
@@ -32,7 +32,7 @@
 | ![legs_skinnert2] | **[Skinner Pants (T4)]** | **[20 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 4.4% chance at finding rare items. |
 | ![feet_skinnert2] | **[Skinner Shoes (T4)]** | **[20 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 4.4% chance at finding rare items. |
 
-## 🟪 Skinner T5
+## Skinner T5
 | Image | Item | Attribute | Perk |
 |---|---|---|---|
 | ![m_skinnervar1_head] | **[Skinner Hat (T5)]** | **[25 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 5% chance at finding rare items. |
