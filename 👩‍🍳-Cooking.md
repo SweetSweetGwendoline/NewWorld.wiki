@@ -7,6 +7,8 @@
 | ![foodhealthrecoveryt4] | **[Satisfying Meal]** | `Cooking 100`<br/>`Kitchen T4`<br/>`Camp T4` | ![foodmanat4] | **[Energizing Satisfying Meal]** | `Cooking 100`<br/>`Kitchen T4`<br/>`Camp T4` | `40` |
 | ![foodhealthrecoveryt5] | **[Hearty Meal]** | `Cooking 150`<br/>`Kitchen T5`<br/>`Camp T5` | ![foodmanat5] | **[Energizing Hearty Meal]** | `Cooking 150`<br/>`Kitchen T5`<br/>`Camp T5` | `60` |
 
+## [🛡️ Cooking Armor Set](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_cook&sort=gs_desc)
+
 <!-- Foods -->
 [Light Ration]: https://nwdb.info/db/item/foodhealthrecoveryt1
 [Travel Ration]: https://nwdb.info/db/item/foodhealthrecoveryt2
