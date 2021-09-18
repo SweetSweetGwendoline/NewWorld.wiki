@@ -1,11 +1,13 @@
-## [🛡️ Arcanist Armor Set](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_arcanist&sort=gs_desc)
+[🛡️ Armor Sets](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_arcanist&sort=gs_desc)
 
-## [🍲 Arcanist Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=arcana&sort=gs_desc)
+[🍲 Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=arcana&sort=gs_desc)
+
+[🏆 Trophies](https://nwdb.info/db/items/housing/trophy/page/1?status_effect=arcana&sort=rarity_desc)
 
 ## 🔰 200 Arcana
 | Source | Min | Max |
 |:---|:---:|:---:|
-| 200 Arcana | 500 | 525 |
+| 200 [Arcana] | 500 | 525 |
 | [Asmodeum] | 15 | 15 |
 | [Runic Leather] | 15 | 15 |
 | [Sweet Wild Berry Infusion] | 15 | 15 |
@@ -21,6 +23,7 @@
 | Town Project | 5 | 0 |
 |  | 580 | 585 |
 
+[Arcana]: https://nwdb.info/experience-table/crafting/srcana
 [Asmodeum]: https://nwdb.info/db/item/ingott51
 [Runic Leather]: https://nwdb.info/db/item/leathert51
 
