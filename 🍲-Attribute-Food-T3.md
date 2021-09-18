@@ -1,34 +1,34 @@
 | Image | Strength Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ![foodstrt3] | **[Supreme Omelet]** | **10** | | | | |
-| ![foodstrdext3] | **[Steak with Mushroom Gravy]** | 6 | 4 | | | |
-| ![foodstrcont3] | **[Fried Calamari]** | 6 | | 4 | | |
-| ![foodstrintt3] | **[Stuffed Squash]** | 6 | | | 4 | |
-| ![foodstrfoct3] | **[Blueberry Pie]** | 6 | | | | 4 |
+| ![foodstrt3] | **[Supreme Omelet]** | **20** | | | | |
+| ![foodstrdext3] | **[Steak with Mushroom Gravy]** | 12 | 8 | | | |
+| ![foodstrcont3] | **[Fried Calamari]** | 12 | | 8 | | |
+| ![foodstrintt3] | **[Stuffed Squash]** | 12 | | | 8 | |
+| ![foodstrfoct3] | **[Blueberry Pie]** | 12 | | | | 8 |
 | **Image** | **Constitution Food** | **[CON]** | **[STR]** | **[DEX]** | **[INT]** | **[FOC]** |
-| ![fooddext3] | **[Game Meat with Citrus Glaze]** | **10** | | | | |
-| ![foodconstrt3] | **[Coconut Crusted Fish Filet]** | 6 | 4 | | | |
-| ![foodcondext3] | **[Ravioli with Brown Butter and Sage]** | 6 | | 4 | | |
-| ![foodconintt3] | **[Pork Chops with Pan Gravy]** | 6 | | | 4 | |
-| ![foodconfoct3] | **[Grilled Poultry with Saffron Rice]** | 6 | | | | 4 |
+| ![fooddext3] | **[Game Meat with Citrus Glaze]** | **20** | | | | |
+| ![foodconstrt3] | **[Coconut Crusted Fish Filet]** | 12 | 8 | | | |
+| ![foodcondext3] | **[Ravioli with Brown Butter and Sage]** | 12 | | 8 | | |
+| ![foodconintt3] | **[Pork Chops with Pan Gravy]** | 12 | | | 8 | |
+| ![foodconfoct3] | **[Grilled Poultry with Saffron Rice]** | 12 | | | | 8 |
 | **Image** | **Dexterity Food** | **[DEX]** | **[STR]** | **[CON]** | **[INT]** | **[FOC]** |
-| ![fooddext3] | **[Honeyed Melon]** | **10** | | | | |
-| ![fooddexstrt3] | **[Citrus Tart]** | 6 | 4 | | | |
-| ![fooddexcont3] | **[Roasted Game Bird with Berry Glaze]** | 6 | | 4 | | |
-| ![fooddexintt3] | **[Coconut Custard]** | 6 | | | 4 | |
-| ![fooddexfoct3] | **[Cheesecake]** | 6 | | | | 4 |
+| ![fooddext3] | **[Honeyed Melon]** | **20** | | | | |
+| ![fooddexstrt3] | **[Citrus Tart]** | 12 | 8 | | | |
+| ![fooddexcont3] | **[Roasted Game Bird with Berry Glaze]** | 12 | | 8 | | |
+| ![fooddexintt3] | **[Coconut Custard]** | 12 | | | 8 | |
+| ![fooddexfoct3] | **[Cheesecake]** | 12 | | | | 8 |
 | **Image** | **Intelligence Food** | **[INT]** | **[STR]** | **[CON]** | **[DEX]**| **[FOC]** |
-| ![foodintt3] | **[Stuffed Pork Chop]** | **10** | | | | |
-| ![foodintstrt3] | **[Corned Beef and Cabbage]** | 6 | 4 | | | |
-| ![foodintcont3] | **[Meatloaf]** | 6 | | 4 | | |
-| ![foodintdext3] | **[Venison Stroganoff]** | 6 | | | 4 | |
-| ![foodintfoct3] | **[Fish Cakes]** | 6 | | | | 4 |
+| ![foodintt3] | **[Stuffed Pork Chop]** | **20** | | | | |
+| ![foodintstrt3] | **[Corned Beef and Cabbage]** | 12 | 8 | | | |
+| ![foodintcont3] | **[Meatloaf]** | 12 | | 8 | | |
+| ![foodintdext3] | **[Venison Stroganoff]** | 12 | | | 8 | |
+| ![foodintfoct3] | **[Fish Cakes]** | 12 | | | | 8 |
 | **Image** | **Focus Food** | **[FOC]** | **[STR]** | **[CON]** | **[DEX]** | **[INT]** |
-| ![foodfoct3] | **[Baked Fish Filet]** | **10** | | | | |
-| ![foodfocstrt3] | **[Grilled Pork with Spiced Squash]** | 6 | 4 | | | |
-| ![foodfoccont3] | **[Onion Smothered Pork]** | 6 | | 4 | | |
-| ![foodfocdext3] | **[Deep Fried Poultry]** | 6 | | | 4 | |
-| ![foodfocintt3] | **[Fruit Salad with Toasted Coconut]** | 6 | | | | 4 |
+| ![foodfoct3] | **[Baked Fish Filet]** | **20** | | | | |
+| ![foodfocstrt3] | **[Grilled Pork with Spiced Squash]** | 12 | 8 | | | |
+| ![foodfoccont3] | **[Onion Smothered Pork]** | 12 | | 8 | | |
+| ![foodfocdext3] | **[Deep Fried Poultry]** | 12 | | | 8 | |
+| ![foodfocintt3] | **[Fruit Salad with Toasted Coconut]** | 12 | | | | 8 |
 
 [STR]: https://nwdb.info/db/perk/perkid_stat_armorsoldier
 [CON]: https://nwdb.info/db/perk/perkid_stat_armorsentry
