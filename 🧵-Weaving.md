@@ -1,0 +1,1 @@
+[🛡️ Armor Sets](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_weaveryield&sort=gs_desc)
