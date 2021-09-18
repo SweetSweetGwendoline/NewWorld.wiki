@@ -25,13 +25,13 @@
 | **[Azoth Extraction]** | 48% chance when finish gathering a node to gain 1 Azoth. |
 
 ## 🍲 Food
-| Image | Food |
-|:---:|:---:|
-| ![foodengineert1] | **[Steamed Squash]** |
-| ![foodengineert2] | **[Roasted Squash]** |
-| ![foodengineert3] | **[Herb-Roasted Squash]** |
-| ![foodengineert4] | **[Creamed Corn]** |
-| ![foodengineert5] | **[Herb-Crusted Vegetables]** |
+| Image | Food | Min GS | Max GS |
+|:---:|:---:|:---:|:---:|
+| ![foodengineert1] | **[Steamed Squash]** | 5 | 5 |
+| ![foodengineert2] | **[Roasted Squash]** | 8 | 8 |
+| ![foodengineert3] | **[Herb-Roasted Squash]** | 10 | 10 |
+| ![foodengineert4] | **[Creamed Corn]** | 12 | 12 |
+| ![foodengineert5] | **[Herb-Crusted Vegetables]** | 15 | 15 |
 
 ## 🎓 Leveling
 > `0 to 50`
