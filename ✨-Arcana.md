@@ -1,5 +1,5 @@
 ## ❤️💙 Potions
-| Image | ❤️ Health Potions | Arcana | | Image | 💙 Mana Potions | Arcana | |
+| Image | ❤️ Health Potions | Arcana | Lvl | Image | 💙 Mana Potions | Arcana | Lvl |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ![potionhealtht1] | **[Weak Health Potion]** | `Arcana 0`<br/>`Kitchen T2`<br/>`Camp T1` | `0` | ![potionmanat1] | **[Weak Mana Potion]** | `Arcana 0`<br/>`Kitchen T2`<br/>`Camp T1` | `0` |
 | ![potionhealtht2] | **[Common Health Potion]** | `Arcana 1`<br/>`Kitchen T2`<br/>`Camp T2` | `5` | ![potionmanat2] | **[Common Mana Potion]** | `Arcana 2`<br/>`Kitchen T2`<br/>`Camp T2` | `5` |
