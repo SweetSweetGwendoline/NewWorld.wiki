@@ -2,7 +2,7 @@
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ![foodstrt2] | **[Pork Chops and Apple Sauce]** | **10** | | | | |
 | ![foodstrdext2] | **[Cheesy Broccoli Soup]** | 6 | 4 | | | |
-| ![foodstrcont2] | **[Garlic Stea]** | 6 | | 4 | | |
+| ![foodstrcont2] | **[Garlic Steak]** | 6 | | 4 | | |
 | ![foodstrintt2] | **[Roasted Carrots with Dill]** | 6 | | | 4 | |
 | ![foodstrfoct2] | **[Fruit Salad]** | 6 | | | | 4 |
 | **Image** | **Constitution Food** | **[CON]** | **[STR]** | **[DEX]** | **[INT]** | **[FOC]** |
@@ -41,7 +41,7 @@
 [foodstrt2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodstrt2.png
 [Cheesy Broccoli Soup]: https://nwdb.info/db/item/foodstrcont2
 [foodstrcont2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodstrcont2.png
-[Garlic Stea]: https://nwdb.info/db/item/foodstrdext2
+[Garlic Steak]: https://nwdb.info/db/item/foodstrdext2
 [foodstrdext2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodstrdext2.png
 [Roasted Carrots with Dill]: https://nwdb.info/db/item/foodstrintt2
 [foodstrintt2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodstrintt2.png
