@@ -13,6 +13,7 @@
 | ![2haxet4] | **[Starmetal Logging Axe (T4)]** | `Engineering 100`<br/>`Workshop T4` | `40`-`59` | 550% |
 | ![2haxet5] | **[Orichalcum Logging Axe (T5)]** | `Engineering 150`<br/>`Workshop T5` | `60` | 850% |
 
+<!--
 ## 🏆 Logging Gathering Trophy
 | Image| Item | Engineering |
 |---|:---:|:---:|
@@ -46,6 +47,7 @@
 | ![hands_lumberjackt2] | **[Lumberjack Gloves (T5)]** | **[25 Constitution]** | **[Reinforced Logging Luck]**<br/>While Logging gain 5% chance at finding rare items. |
 | ![legs_lumberjackt2] | **[Lumberjack Pants (T5)]** | **[25 Constitution]** | **[Reinforced Logging Luck]**<br/>While Logging gain 5% chance at finding rare items. |
 | ![feet_lumberjackt2] | **[Lumberjack Shoes (T5)]** | **[25 Constitution]** | **[Reinforced Logging Luck]**<br/>While Logging gain 5% chance at finding rare items. |
+-->
 
 <!-- Items -->
 [Flint Logging Axe (T1)]: https://nwdb.info/db/item/1hhatchett1
