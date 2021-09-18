@@ -1,11 +1,11 @@
 ## ❤️💙 Potions
-| Image | ❤️ Health Potions | Arcana | Level | | Image | 💙 Mana Potions | Arcana | Level |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ![potionhealtht1] | **[Weak Health Potion]** | `Arcana 0`<br/>`Kitchen T2`<br/>`Camp T1` | `0` | | ![potionmanat1] | **[Weak Mana Potion]** | `Arcana 0`<br/>`Kitchen T2`<br/>`Camp T1` | `0` |
-| ![potionhealtht2] | **[Common Health Potion]** | `Arcana 1`<br/>`Kitchen T2`<br/>`Camp T2` | `5` | | ![potionmanat2] | **[Common Mana Potion]** | `Arcana 2`<br/>`Kitchen T2`<br/>`Camp T2` | `5` |
-| ![potionhealtht3] | **[Strong Health Potion]** | `Arcana 50`<br/>`Kitchen T3`<br/>`Camp T3` | `20` | | ![potionmanat3] | **[Strong Mana Potion]** | `Arcana 52`<br/>`Kitchen T3`<br/>`Camp T3` | `20` |
-| ![potionhealtht4] | **[Powerful Health Potion]** | `Arcana 100`<br/>`Kitchen T4`<br/>`Camp T4` | `40` | | ![potionmanat4] | **[Powerful Mana Potion]** | `Arcana 102`<br/>`Kitchen T4`<br/>`Camp T4` | `40` |
-| ![potionhealtht5] | **[Infused Health Potion]** | `Arcana 150`<br/>`Kitchen T5`<br/>`Camp T5` | `60` | | ![potionmanat5] | **[Infused Mana Potion]** | `Arcana 152`<br/>`Kitchen T5`<br/>`Camp T5` | `60` |
+| Image | ❤️ Health Potions | Arcana | Level | Image | 💙 Mana Potions | Arcana | Level |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| ![potionhealtht1] | **[Weak Health Potion]** | `Arcana 0`<br/>`Kitchen T2`<br/>`Camp T1` | `0` | ![potionmanat1] | **[Weak Mana Potion]** | `Arcana 0`<br/>`Kitchen T2`<br/>`Camp T1` | `0` |
+| ![potionhealtht2] | **[Common Health Potion]** | `Arcana 1`<br/>`Kitchen T2`<br/>`Camp T2` | `5` | ![potionmanat2] | **[Common Mana Potion]** | `Arcana 2`<br/>`Kitchen T2`<br/>`Camp T2` | `5` |
+| ![potionhealtht3] | **[Strong Health Potion]** | `Arcana 50`<br/>`Kitchen T3`<br/>`Camp T3` | `20` | ![potionmanat3] | **[Strong Mana Potion]** | `Arcana 52`<br/>`Kitchen T3`<br/>`Camp T3` | `20` |
+| ![potionhealtht4] | **[Powerful Health Potion]** | `Arcana 100`<br/>`Kitchen T4`<br/>`Camp T4` | `40` | ![potionmanat4] | **[Powerful Mana Potion]** | `Arcana 102`<br/>`Kitchen T4`<br/>`Camp T4` | `40` |
+| ![potionhealtht5] | **[Infused Health Potion]** | `Arcana 150`<br/>`Kitchen T5`<br/>`Camp T5` | `60` | ![potionmanat5] | **[Infused Mana Potion]** | `Arcana 152`<br/>`Kitchen T5`<br/>`Camp T5` | `60` |
 
 <!-- Potions -->
 [Weak Health Potion]: https://nwdb.info/db/item/potionhealtht1
