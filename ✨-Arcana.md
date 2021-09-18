@@ -23,7 +23,7 @@
 | Town Project | 5 | 0 |
 |  | 580 | 585 |
 
-[Arcana]: https://nwdb.info/experience-table/crafting/srcana
+[Arcana]: https://nwdb.info/experience-table/crafting/arcana
 [Asmodeum]: https://nwdb.info/db/item/ingott51
 [Runic Leather]: https://nwdb.info/db/item/leathert51
 
