@@ -13,6 +13,7 @@
 | ![1hsicklet4] | **[Starmetal Harvesting Sickle (T4)]** | `Engineering 100`<br/>`Workshop T4` | `40`-`59` | 550% |
 | ![1hsicklet5] | **[Orichalcum Harvesting Sickle (T5)]** | `Engineering 150`<br/>`Workshop T5` | `60` | 850% |
 
+<!--
 ## 🏆 Harvesting Gathering Trophy
 | Image| Item | Engineering |
 |---|:---:|:---:|
@@ -46,6 +47,7 @@
 | ![m_harvestervar1_hands] | **[Harvester Gloves (T5)]** | **[25 Intelligence]** | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
 | ![m_harvestervar1_legs] | **[Harvester Pants (T5)]** | **[25 Intelligence]** | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
 | ![feet_horticulturistt2] | **[Harvester Shoes (T5)]** | **[25 Intelligence]** | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
+-->
 
 <!-- Items -->
 [Flint Harvesting Sickle (T1)]: https://nwdb.info/db/item/1hsicklet1
