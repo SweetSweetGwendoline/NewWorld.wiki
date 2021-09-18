@@ -7,12 +7,6 @@
     </ul>
   </li>
 
-  <li>Quests
-    <ul>
-      <li><a href="../wiki/%F0%9F%8C%9F-Main-Story">🌟 Main Story</a></li>
-    </ul>
-  </li>
-
   <li><a href="../wiki/Crafting">Crafting</a>
     <ul>
       <li><a href="../wiki/%E2%9A%99%EF%B8%8F-Engineering">⚙️ Engineering</a></li>
@@ -45,6 +39,12 @@
     </ul>
   </li>
 
+  <li><a href="../wiki/%E2%9A%92%EF%B8%8F-Tools">⚒️ Tools</a></li>
+
+  <li><a href="../wiki/%F0%9F%91%9C-Bags">👜 Bags</a></li>
+
+  <li><a href="../wiki/%E2%9A%97%EF%B8%8F-Potions">⚗️ Potions</a></li>
+
   <li>Resources
     <ul>
       <li><a href="../wiki/%F0%9F%8C%BF-Herb-Plants">🌿 Herb Plants</a></li>
@@ -63,17 +63,17 @@
     </ul>
   </li>
 
-  <li><a href="../wiki/%E2%9A%92%EF%B8%8F-Tools">⚒️ Tools</a></li>
-
-  <li><a href="../wiki/%F0%9F%91%9C-Bags">👜 Bags</a></li>
-
-  <li><a href="../wiki/%E2%9A%97%EF%B8%8F-Potions">⚗️ Potions</a></li>
-
   <li><a href="../wiki/Expeditions">Expeditions</a>
     <ul>
       <li><a href="../wiki/%F0%9F%8F%B0-Instanced-Expeditions">🏰 Instanced Expeditions</a></li>
       <li><a href="../wiki/%F0%9F%9A%A9-Open-World-Elite-Areas">🚩 Open World Elite Areas</a></li>
       <li><a href="../wiki/%F0%9F%8F%9F%EF%B8%8F-Arenas">🏟️ Arenas</a></li>
+    </ul>
+  </li>
+
+  <li>Quests
+    <ul>
+      <li><a href="../wiki/%F0%9F%8C%9F-Main-Story">🌟 Main Story</a></li>
     </ul>
   </li>
 
