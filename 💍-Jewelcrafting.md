@@ -1,6 +1,6 @@
-## [🛡️ Jewelcrafter Armor Set](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_jewelcrafter&sort=gs_desc)
+## [🛡️ Jeweler Armor Set](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_jeweler&sort=gs_desc)
 
-## [🍲 Jewelcrafter Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=jewelcrafting&sort=gs_desc)
+## [🍲 Jeweler Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=jewelcrafting&sort=gs_desc)
 
 ## 🔰 200 Jewelcrafting
 | Source | Min | Max |
