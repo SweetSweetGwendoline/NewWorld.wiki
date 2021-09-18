@@ -31,7 +31,7 @@
 | [Major Engineering Crafting Trophy] | 5 | 0 |
 | [Major Engineering Crafting Trophy] | 5 | 0 |
 | [Major Engineering Crafting Trophy] | 5 | 0 |
-| Town Project | 5 | 0 |
+| Engineer's Patience (Town Project) | 5 | 0 |
 |  | 595 | 600 |
 
 <!-- Food -->
