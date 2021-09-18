@@ -1,1 +1,1 @@
-[🛡️ Armor Sets](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_leatherworkeryield&sort=gs_desc)
+[🛡️ Armor Sets](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_leatherworkeryield&sort=gs_asc)
