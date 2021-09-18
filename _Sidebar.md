@@ -15,7 +15,11 @@
 
   <li><a href="../wiki/Crafting">Crafting</a>
     <ul>
-      <li><a href="../wiki/%E2%9A%99%EF%B8%8F-Engineering">⚙️ Engineering</a></li>
+      <li><a href="../wiki/%E2%9A%99%EF%B8%8F-Engineering">⚙️ Engineering</a>
+        <ul>
+          <li><a href="../wiki/%E2%9A%92%EF%B8%8F-Tools">⚒️ Tools</a>
+        </ul>
+      </li>
       <li><a href="../wiki/%F0%9F%9B%A1%EF%B8%8F-Armoring">🛡️ Armoring</a></li>
       <li><a href="../wiki/%E2%9A%94%EF%B8%8F-Weaponsmithing">⚔️ Weaponsmithing</a></li>
       <li><a href="../wiki/%E2%9C%A8-Arcana">✨ Arcana</a></li>
