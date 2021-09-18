@@ -33,15 +33,6 @@
 | ![foodengineert4] | **[Creamed Corn]** | 12 | 12 |
 | ![foodengineert5] | **[Herb-Crusted Vegetables]** | 15 | 15 |
 
-## 🎓 Leveling
-> `0 to 50`
-> 
-> | 93 | [Iron Hatchet (T2)] | 55 | [Treated Wood Spear (T2)] | 103 | [Iron Arrow (T2)] |
-> |:---|:---|:---|:---|:---|:---|
-> | 2640 | [Iron Ore] | 1100 | [Iron Ore] | 1648 | [Iron Ore] |
-> | 774 | [Green Wood]| 2200 | [Green Wood] | 824 | [Green Wood] |
-> | 372 | [Raw Hide] | 440 | [Raw Hide] | 309 | [Feathers] |
-
 ## 🔰 200 Engineering
 | Source | Min | Max |
 |:---|:---:|:---:|
@@ -61,7 +52,6 @@
 | [Major Engineering Crafting Trophy] | 5 | 0 |
 | Town Project | 5 | 0 |
 |  | 595 | 600 |
-
 
 <!-- Tools -->
 [Tools (T1)]: https://nwdb.info/db/items/tools/page/1?tier=1&sort=gs_desc
@@ -91,17 +81,6 @@
 [Herb-Roasted Squash]: https://nwdb.info/db/item/foodengineert3
 [Creamed Corn]: https://nwdb.info/db/item/foodengineert4
 [Herb-Crusted Vegetables]: https://nwdb.info/db/item/foodengineert5
-
-<!-- Items -->
-[Iron Hatchet (T2)]: https://nwdb.info/db/item/1hhatchett2
-[Treated Wood Spear (T2)]: https://nwdb.info/db/item/2hspeart2
-[Iron Arrow (T2)]: https://nwdb.info/db/item/arrowt2
-
-<!-- Materials -->
-[Iron Ore]: https://nwdb.info/db/item/oret1
-[Green Wood]: https://nwdb.info/db/item/woodt1
-[Raw Hide]: https://nwdb.info/db/item/rawhidet1
-[Feathers]: https://nwdb.info/db/item/feathert1
 
 <!-- GS -->
 [Herb-Crusted Vegetables]: https://nwdb.info/db/item/foodengineert5
