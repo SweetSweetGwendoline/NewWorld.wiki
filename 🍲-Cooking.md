@@ -1,4 +1,4 @@
-## ❤️ Health Recovery
+## ❤️💙 Recovery Food
 | Image | Health Food | Cooking | Lvl | Image | Mana Food | Cooking | Lvl |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ![foodhealthrecoveryt1] | **[Light Ration]** | `Cooking 0`<br/>`Kitchen T2`<br/>`Camp T1` | `0` | ![foodmanat1] | **[Energizing Light Ration]** | `Cooking 1`<br/>`Kitchen T2`<br/>`Camp T1` | `0` |
