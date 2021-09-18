@@ -18,9 +18,9 @@
 | Source | Min | Max |
 |:---|:---:|:---:|
 | 200 [Armoring] | 500 | 525 |
-| Material | 15 | 15 |
-| Material | 15 | 15 |
-| Material | 15 | 15 |
+| [Asmodeum] | 15 | 15 |
+| [Runic Leather] | 15 | 15 |
+| [Phoenixweave]<br/>[Glittering Ebony] | 15 | 15 |
 | [Spicy Cabbage Soup] | 15 | 15 |
 | [Armorer Mastery] Earring | 5 | 5 |
 | [Armorer Expertise] Helmet | 2 | 2 |
@@ -34,8 +34,6 @@
 | Town Project | 5 | 0 |
 |  | 595 | 600 |
 
-[Armoring]: https://nwdb.info/experience-table/crafting/armoring
-
 <!-- Food -->
 [Barley Soup]: https://nwdb.info/db/item/foodarmorert1
 [Nutty Brew]: https://nwdb.info/db/item/foodarmorert2
@@ -44,6 +42,11 @@
 [Spicy Cabbage Soup]: https://nwdb.info/db/item/foodarmorert5
 
 <!-- GS Source -->
+[Armoring]: https://nwdb.info/experience-table/crafting/armoring
+[Asmodeum]: https://nwdb.info/db/item/ingott51
+[Glittering Ebony]: https://nwdb.info/db/item/timbert51
+[Runic Leather]: https://nwdb.info/db/item/leathert51
+[Phoenixweave]: https://nwdb.info/db/item/clotht51
 [Armorer Mastery]: https://nwdb.info/db/perk/perkid_earring_armorer
 [Armorer Expertise]: https://nwdb.info/db/perk/perkid_armor_armorer
 [Major Armoring Crafting Trophy]: https://nwdb.info/db/item/house_housingitem_buff_outfitting_bonus_t3
