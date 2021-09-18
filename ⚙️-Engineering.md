@@ -34,8 +34,6 @@
 | Town Project | 5 | 0 |
 |  | 595 | 600 |
 
-
-
 <!-- Food -->
 [Steamed Squash]: https://nwdb.info/db/item/foodengineert1
 [Roasted Squash]: https://nwdb.info/db/item/foodengineert2
