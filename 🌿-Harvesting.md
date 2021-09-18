@@ -14,7 +14,7 @@
 | ![house_housingitem_buff_harvesting_bonus_t2] | **[Basic Harvesting Gathering Trophy (T3)]** | `Furnishing 150`<br/>`Workshop T4` |
 | ![house_housingitem_buff_harvesting_bonus_t3] | **[Major Harvesting Gathering Trophy (T4)]** | `Furnishing 200`<br/>`Workshop T5` |
 
-## 🟩 Harvester T3
+## Harvester T3
 | Image | Item | Attribute | Perk |
 |---|---|---|---|
 | ![m_harvester_head] | **[Harvester Hat (T3)]** | **[15 Intelligence]** | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 3.8% chance at finding rare items. |
@@ -23,7 +23,7 @@
 | ![m_harvester_legs] | **[Harvester Pants (T3)]** | **[15 Intelligence]** | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 3.8% chance at finding rare items. |
 | ![m_harvester_feet] | **[Harvester Shoes (T3)]** | **[15 Intelligence]** | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 3.8% chance at finding rare items. |
 
-## 🟦 Harvester T4
+## Harvester T4
 | Image | Item | Attribute | Perk |
 |---|---|---|---|
 | ![m_harvestervar2_head] | **[Harvester Hat (T4)]** | **[20 Intelligence]** | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 4.4% chance at finding rare items. |
@@ -32,7 +32,7 @@
 | ![m_harvestervar2_legs] | **[Harvester Pants (T4)]** | **[20 Intelligence]** | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 4.4% chance at finding rare items. |
 | ![m_harvestervar2_feet] | **[Harvester Shoes (T4)]** | **[20 Intelligence]** | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 4.4% chance at finding rare items. |
 
-## 🟪 Harvester T5
+## Harvester T5
 | Image | Item | Attribute | Perk |
 |---|---|---|---|
 | ![head_horticulturistt2] | **[Harvester Hat (T5)]** | **[25 Intelligence]** | **[Reinforced Harvesting Luck]**<br/>While Harvesting gain 5% chance at finding rare items. |
