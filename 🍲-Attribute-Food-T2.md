@@ -10,11 +10,11 @@
 | ![foodconstrt2] | **[Seared Venison Steak]** | 6 | 4 | | | |
 | ![foodcondext2] | **[Spiced Melon Pie]** | 6 | | 4 | | |
 | ![foodconintt2] | **[Butter Poached Game]** | 6 | | | 4 | |
-| ![foodconfoct2] | **[Game Stuffed Apples..]** | 6 | | | | 4 |
+| ![foodconfoct2] | **[Game Stuffed Apples with Mushrooms]** | 6 | | | | 4 |
 | **Image** | **Dexterity Food** | **[DEX]** | **[STR]** | **[CON]** | **[INT]** | **[FOC]** |
 | ![fooddext2] | **[Meat Pie]** | **10** | | | | |
 | ![fooddexstrt2] | **[Shooter Sandwich]** | 6 | 4 | | | |
-| ![fooddexcont2] | **[Poached Fish..]** | 6 | | 4 | | |
+| ![fooddexcont2] | **[Poached Fish with Lemon and Dill]** | 6 | | 4 | | |
 | ![fooddexintt2] | **[Roast Pork Shank]** | 6 | | | 4 | |
 | ![fooddexfoct2] | **[Apple Pie]** | 6 | | | | 4 |
 | **Image** | **Intelligence Food** | **[INT]** | **[STR]** | **[CON]** | **[DEX]**| **[FOC]** |
@@ -27,7 +27,7 @@
 | ![foodfoct2] | **[Venison Pot Roast]** | **10** | | | | |
 | ![foodfocstrt2] | **[Venison Jerky]** | 6 | 4 | | | |
 | ![foodfoccont2] | **[Game Meat Skewers]** | 6 | | 4 | | |
-| ![foodfocdext2] | **[Fish with Tarragon..]** | 6 | | | 4 | |
+| ![foodfocdext2] | **[Fish with Tarragon and Oregano]** | 6 | | | 4 | |
 | ![foodfocintt2] | **[Melon Crème Tart]** | 6 | | | | 4 |
 
 [STR]: https://nwdb.info/db/perk/perkid_stat_armorsoldier
@@ -57,7 +57,7 @@
 [foodcondext2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodcondext2.png
 [Butter Poached Game]: https://nwdb.info/db/item/foodconintt2
 [foodconintt2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodconintt2.png
-[Game Stuffed Apples..]: https://nwdb.info/db/item/foodconfoct2
+[Game Stuffed Apples with Mushrooms]: https://nwdb.info/db/item/foodconfoct2
 [foodconfoct2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodconfoct2.png
 
 <!-- DEX T2 -->
@@ -65,7 +65,7 @@
 [fooddext2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/fooddext2.png
 [Shooter Sandwich]: https://nwdb.info/db/item/fooddexstrt2
 [fooddexstrt2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/fooddexstrt2.png
-[Poached Fish..]: https://nwdb.info/db/item/fooddexcont2
+[Poached Fish with Lemon and Dill]: https://nwdb.info/db/item/fooddexcont2
 [fooddexcont2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/fooddexcont2.png
 [Roast Pork Shank]: https://nwdb.info/db/item/fooddexintt2
 [fooddexintt2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/fooddexintt2.png
@@ -91,7 +91,7 @@
 [foodfocstrt2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodfocstrt2.png
 [Game Meat Skewers]: https://nwdb.info/db/item/foodfoccont2
 [foodfoccont2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodfoccont2.png
-[Fish with Tarragon..]: https://nwdb.info/db/item/foodfocdext2
+[Fish with Tarragon and Oregano]: https://nwdb.info/db/item/foodfocdext2
 [foodfocdext2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodfocdext2.png
 [Melon Crème Tart]: https://nwdb.info/db/item/foodfocintt2
 [foodfocintt2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodfocintt2.png
