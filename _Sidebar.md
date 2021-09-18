@@ -22,7 +22,6 @@
       <li><a href="../wiki/%F0%9F%92%8D-Jewelcrafting">💍 Jewelcrafting</a></li>
       <!--<li><a href="../wiki/%F0%9F%AA%91-Furnishing">🪑 Furnishing</a></li>-->
       <li><a href="../wiki/%F0%9F%91%A9%E2%80%8D%F0%9F%8D%B3-Cooking">👩‍🍳 Cooking</a></li>
-      <li><a href="../wiki/%F0%9F%8E%93-Leveling-Crafting">🎓 Leveling Crafting</a></li>
     </ul>
   </li>
 
