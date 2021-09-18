@@ -17,7 +17,7 @@
 ## 🔰 200 Armoring
 | Source | Min | Max |
 |:---|:---:|:---:|
-| 200 Armoring | 500 | 525 |
+| 200 [Armoring] | 500 | 525 |
 | Material | 15 | 15 |
 | Material | 15 | 15 |
 | Material | 15 | 15 |
@@ -33,6 +33,8 @@
 | [Major Armoring Crafting Trophy] | 5 | 0 |
 | Town Project | 5 | 0 |
 |  | 595 | 600 |
+
+[Armoring]: https://nwdb.info/experience-table/crafting/armoring
 
 <!-- Food -->
 [Barley Soup]: https://nwdb.info/db/item/foodarmorert1
