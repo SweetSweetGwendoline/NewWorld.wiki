@@ -14,7 +14,7 @@
 | ![house_housingitem_buff_logging_bonus_t2] | **[Basic Logging Gathering Trophy (T3)]** | `Furnishing 150`<br/>`Workshop T4` |
 | ![house_housingitem_buff_logging_bonus_t3] | **[Major Logging Gathering Trophy (T4)]** | `Furnishing 200`<br/>`Workshop T5` |
 
-## 🟩 Lumberjack T3
+## Lumberjack T3
 | Image | Item | Attribute | Perk |
 |---|---|---|---|
 | ![m_lumberjack_head] | **[Lumberjack Hat (T3)]** | **[15 Constitution]** | **[Reinforced Logging Luck]**<br/>While Logging gain 3.8% chance at finding rare items. |
@@ -23,7 +23,7 @@
 | ![m_lumberjack_legs] | **[Lumberjack Pants (T3)]** | **[15 Constitution]** | **[Reinforced Logging Luck]**<br/>While Logging gain 3.8% chance at finding rare items. |
 | ![m_lumberjack_feet] | **[Lumberjack Shoes (T3)]** | **[15 Constitution]** | **[Reinforced Logging Luck]**<br/>While Logging gain 3.8% chance at finding rare items. |
 
-## 🟦 Lumberjack T4
+## Lumberjack T4
 | Image | Item | Attribute | Perk |
 |---|---|---|---|
 | ![head_lumberjackt2] | **[Lumberjack Hat (T4)]** | **[20 Constitution]** | **[Reinforced Logging Luck]**<br/>While Logging gain 4.4% chance at finding rare items. |
@@ -32,7 +32,7 @@
 | ![legs_lumberjackt2] | **[Lumberjack Pants (T4)]** | **[20 Constitution]** | **[Reinforced Logging Luck]**<br/>While Logging gain 4.4% chance at finding rare items. |
 | ![feet_lumberjackt2] | **[Lumberjack  Shoes (T4)]** | **[20 Constitution]** | **[Reinforced Logging Luck]**<br/>While Logging gain 4.4% chance at finding rare items. |
 
-## 🟪 Lumberjack T5
+## Lumberjack T5
 | Image | Item | Attribute | Perk |
 |---|---|---|---|
 | ![head_lumberjackt2] | **[Lumberjack  Hat (T5)]** | **[25 Constitution]** | **[Reinforced Logging Luck]**<br/>While Logging gain 5% chance at finding rare items. |
