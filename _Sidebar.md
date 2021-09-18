@@ -15,33 +15,14 @@
 
   <li><a href="../wiki/Crafting">Crafting</a>
     <ul>
-      <li><a href="../wiki/%E2%9A%99%EF%B8%8F-Engineering">⚙️ Engineering</a>
-        <ul>
-          <li><a href="../wiki/%E2%9A%92%EF%B8%8F-Tools">⚒️ Tools</a>
-        </ul>
-      </li>
-      <li><a href="../wiki/%F0%9F%9B%A1%EF%B8%8F-Armoring">🛡️ Armoring</a>
-        <ul>
-          <li><a href="../wiki/%F0%9F%91%9C-Bags">👜 Bags</a>
-        </ul>
-      </li>
+      <li><a href="../wiki/%E2%9A%99%EF%B8%8F-Engineering">⚙️ Engineering</a></li>
+      <li><a href="../wiki/%F0%9F%9B%A1%EF%B8%8F-Armoring">🛡️ Armoring</a></li>
       <li><a href="../wiki/%E2%9A%94%EF%B8%8F-Weaponsmithing">⚔️ Weaponsmithing</a></li>
-      <li><a href="../wiki/%E2%9C%A8-Arcana">✨ Arcana</a>
-        <ul>
-          <li><a href="../wiki/%E2%9A%97%EF%B8%8F-Potions">⚗️ Potions</a>
-        </ul>
-      </li>
+      <li><a href="../wiki/%E2%9C%A8-Arcana">✨ Arcana</a></li>
       <li><a href="../wiki/%F0%9F%92%8D-Jewelcrafting">💍 Jewelcrafting</a></li>
       <!--<li><a href="../wiki/%F0%9F%AA%91-Furnishing">🪑 Furnishing</a></li>-->
-      <li><a href="../wiki/%F0%9F%91%A9%E2%80%8D%F0%9F%8D%B3-Cooking">👩‍🍳 Cooking</a>
-        <ul>
-          <li><a href="../wiki/%F0%9F%8D%B2-Attribute-Food-T2">🍲 Attribute Food T2</a>
-          <li><a href="../wiki/%F0%9F%8D%B2-Attribute-Food-T3">🍲 Attribute Food T3</a>
-          <li><a href="../wiki/%F0%9F%8D%B2-Attribute-Food-T4">🍲 Attribute Food T4</a>
-          <li><a href="../wiki/%F0%9F%8D%B2-Attribute-Food-T5">🍲 Attribute Food T5</a>
-        </ul>
-      </li>
-      <li><a href="../wiki/%F0%9F%8E%93-Leveling-Crafting">🎓 Leveling Crafting</a>
+      <li><a href="../wiki/%F0%9F%91%A9%E2%80%8D%F0%9F%8D%B3-Cooking">👩‍🍳 Cooking</a></li>
+      <li><a href="../wiki/%F0%9F%8E%93-Leveling-Crafting">🎓 Leveling Crafting</a></li>
     </ul>
   </li>
 
@@ -73,6 +54,21 @@
       <li><a href="../wiki/%F0%9F%92%8E-Gems">💎 Gems</a></li>
     </ul>
   </li>
+
+  <li>Food
+    <ul>
+      <li><a href="../wiki/%F0%9F%8D%B2-Attribute-Food-T2">🍲 Attribute Food T2</a>
+      <li><a href="../wiki/%F0%9F%8D%B2-Attribute-Food-T3">🍲 Attribute Food T3</a>
+      <li><a href="../wiki/%F0%9F%8D%B2-Attribute-Food-T4">🍲 Attribute Food T4</a>
+      <li><a href="../wiki/%F0%9F%8D%B2-Attribute-Food-T5">🍲 Attribute Food T5</a>
+    </ul>
+  </li>
+
+  <li><a href="../wiki/%E2%9A%92%EF%B8%8F-Tools">⚒️ Tools</a></li>
+
+  <li><a href="../wiki/%F0%9F%91%9C-Bags">👜 Bags</a></li>
+
+  <li><a href="../wiki/%E2%9A%97%EF%B8%8F-Potions">⚗️ Potions</a></li>
 
   <li><a href="../wiki/Expeditions">Expeditions</a>
     <ul>
