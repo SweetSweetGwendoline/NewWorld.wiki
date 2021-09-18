@@ -13,6 +13,7 @@
 | ![1hskinningknifet4] | **[Starmetal Skinning Knife (T4)]** | `Engineering 100`<br/>`Workshop T4` | `40`-`59` | 550% |
 | ![1hskinningknifet5] | **[Orichalcum Skinning Knife (T5)]** | `Engineering 150`<br/>`Workshop T5` | `60` | 850% |
 
+<!--
 ## 🏆 Skinning Gathering Trophy
 | Image| Item | Engineering |
 |---|:---:|:---:|
@@ -46,6 +47,7 @@
 | ![m_skinnervar1_hands] | **[Skinner Gloves (T5)]** | **[25 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 5% chance at finding rare items. |
 | ![m_skinnervar1_legs] | **[Skinner Pants (T5)]** | **[25 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 5% chance at finding rare items. |
 | ![m_skinnervar1_feet] | **[Skinner Shoes (T5)]** | **[25 Dexterity]** | **[Reinforced Skinning Luck]**<br/>While Skinning gain 5% chance at finding rare items. |
+-->
 
 <!-- Items -->
 [Flint Skinning Knife (T1)]: https://nwdb.info/db/item/1hskinningknifet1
