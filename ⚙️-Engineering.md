@@ -24,6 +24,15 @@
 | **[Tanner's Discipline]** | Gain 9.4% more Skinning experience. |
 | **[Azoth Extraction]** | 48% chance when finish gathering a node to gain 1 Azoth. |
 
+## 🍲 Food
+| Image | Food |
+|:---:|:---:|
+| ![foodengineert1] | **[Steamed Squash]** |
+| ![foodengineert2] | **[Roasted Squash]** |
+| ![foodengineert3] | **[Herb-Roasted Squash]** |
+| ![foodengineert4] | **[Creamed Corn]** |
+| ![foodengineert5] | **[Herb-Crusted Vegetables]** |
+
 ## 🎓 Leveling
 > `0 to 50`
 > 
@@ -66,18 +75,22 @@
 [Logging Luck]: https://nwdb.info/db/perk/perkid_tools_loggingluck
 [Mining Luck]: https://nwdb.info/db/perk/perkid_tools_miningluck
 [Skinning Luck]: https://nwdb.info/db/perk/perkid_tools_skinningluck
-
 [Harvesting Yield]: https://nwdb.info/db/perk/perkid_tools_harvestingyield
 [Logging Yield]: https://nwdb.info/db/perk/perkid_tools_loggingyield
 [Mining Yield]: https://nwdb.info/db/perk/perkid_tools_miningyield
 [Skinning Yield]: https://nwdb.info/db/perk/perkid_tools_skinningyield
-
 [Horticulture Discipline]: https://nwdb.info/db/perk/perkid_tools_harvestingxp
 [Lumberjack's Discipline]: https://nwdb.info/db/perk/perkid_tools_loggingxp
 [Prospector's Discipline]: https://nwdb.info/db/perk/perkid_tools_miningxp
 [Tanner's Discipline]: https://nwdb.info/db/perk/perkid_tools_skinningxp
-
 [Azoth Extraction]: https://nwdb.info/db/perk/perkid_tools_azothgain
+
+<!-- Food -->
+[Steamed Squash]: https://nwdb.info/db/item/foodengineert1
+[Roasted Squash]: https://nwdb.info/db/item/foodengineert2
+[Herb-Roasted Squash]: https://nwdb.info/db/item/foodengineert3
+[Creamed Corn]: https://nwdb.info/db/item/foodengineert4
+[Herb-Crusted Vegetables]: https://nwdb.info/db/item/foodengineert5
 
 <!-- Items -->
 [Iron Hatchet (T2)]: https://nwdb.info/db/item/1hhatchett2
@@ -122,3 +135,9 @@
 [2hfishingpolet3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpolet3.png
 [2hfishingpolet4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpolet4.png
 [2hfishingpolet5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpolet5.png
+
+[foodengineert1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodengineert1.png
+[foodengineert2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodengineert2.png
+[foodengineert3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodengineert3.png
+[foodengineert4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodengineert4.png
+[foodengineert5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodengineert5.png
