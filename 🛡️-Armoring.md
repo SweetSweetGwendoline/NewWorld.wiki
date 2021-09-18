@@ -1,6 +1,7 @@
-## [🛡️ Armorer Armor Set](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_armorer&sort=gs_desc)
+> [🛡️ Armorer Armor Set](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_armorer&sort=gs_desc)<br/>
+> [🍲 Armorer Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=armoring&sort=gs_desc)
 
-## [🍲 Armorer Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=armoring&sort=gs_desc)
+<!--
 | Image | Armorer Food | Min GS | Max GS |
 |:---:|:---:|:---:|:---:|
 | ![foodarmorert1] | **[Barley Soup]** | 5 | 5 |
@@ -8,6 +9,7 @@
 | ![foodarmorert3] | **[Honey Brew]** | 10 | 10 |
 | ![foodarmorert4] | **[Strong Honey Brew]** | 12 | 12 |
 | ![foodarmorert5] | **[Spicy Cabbage Soup]** | 15 | 15 |
+-->
 
 ## 🔰 200 Armoring
 | Source | Min | Max |
