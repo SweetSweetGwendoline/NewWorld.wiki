@@ -20,7 +20,7 @@
 | 200 [Armoring] | 500 | 525 |
 | [Asmodeum] | 15 | 15 |
 | [Runic Leather] | 15 | 15 |
-| [Phoenixweave]<br/>[Glittering Ebony] | 15 | 15 |
+| [Phoenixweave] | 15 | 15 |
 | [Spicy Cabbage Soup] | 15 | 15 |
 | [Armorer Mastery] Earring | 5 | 5 |
 | [Armorer Expertise] Helmet | 2 | 2 |
@@ -44,7 +44,6 @@
 <!-- GS Source -->
 [Armoring]: https://nwdb.info/experience-table/crafting/armoring
 [Asmodeum]: https://nwdb.info/db/item/ingott51
-[Glittering Ebony]: https://nwdb.info/db/item/timbert51
 [Runic Leather]: https://nwdb.info/db/item/leathert51
 [Phoenixweave]: https://nwdb.info/db/item/clotht51
 [Armorer Mastery]: https://nwdb.info/db/perk/perkid_earring_armorer
