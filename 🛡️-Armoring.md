@@ -6,31 +6,7 @@
 | ![bagat4] | **[Layered Leather Adventurer's Satchel]** | `Armoring 100`<br/>`Outfitter T4` | `35`-`59` | +265 | **[Greater Rune of Holding]**<br/>*(5000 Token and 1000 Gold)* |
 | ![bagat5] | **[Infused Leather Adventurer's Satchel]** | `Armoring 150`<br/>`Outfitter T5` | `55`-`60` | +360 | **[Grand Rune of Holding]**<br/>*(7500 Token and 1500 Gold)* |
 
-## 🎓 Leveling
-> `0 to 50`
-> 
-> | 26 | [Linen Shirt (T2)] |
-> |:---:|:---|
-> | 2288 | [Fibers] |
-> | 1248 | [Raw Hide] |
-> | 104 | [Iron Ore] |
-
-<!--
-> `Armoring 100`
-> 
-> | 50 [Rugged Fur Gloves] (Tier III) |
-> |:---|
-> | 2552 [Raw Hide]<br/>1276 [Iron Ore]<br/>960 [Fur] |
-> 
-> `Armoring 150`
-> 
-> | 154 [Layered Fur Coat] (Tier IV) |
-> |:---|
-> | 39424 [Raw Hide]<br/>616 [Iron Ore]<br/>4004 [Fur] |
--->
-
 ## 🔰 200 Armoring
-
 | Source | Min | Max |
 |:---|:---:|:---:|
 | 200 Armoring | 500 | 525 |
@@ -61,17 +37,6 @@
 [Major Rune of Holding]: https://nwdb.info/db/item/holdingrunet3
 [Greater Rune of Holding]: https://nwdb.info/db/item/holdingrunet4
 [Grand Rune of Holding]: https://nwdb.info/db/item/holdingrunet5
-
-<!-- Materials -->
-[Fibers]: https://nwdb.info/db/item/fibert1
-[Raw Hide]: https://nwdb.info/db/item/rawhidet1
-[Iron Ore]: https://nwdb.info/db/item/oret1
-[Fur]: https://nwdb.info/db/item/furt3
-
-<!-- Items -->
-[Linen Shirt (T2)]: https://nwdb.info/db/item/lightchest_clotht2
-[Rugged Fur Gloves (T3)]: https://nwdb.info/db/recipe/Procedural_FurHandsT3
-[Layered Fur Coat (T4)]: https://nwdb.info/db/recipe/Procedural_FurChestT4
 
 <!-- GS Source -->
 [Spicy Cabbage Soup]: https://nwdb.info/db/item/foodarmorert5
