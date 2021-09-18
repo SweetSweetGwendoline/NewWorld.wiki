@@ -20,7 +20,7 @@
 | [Major Arcana Crafting Trophy] | 5 | 0 |
 | [Major Arcana Crafting Trophy] | 5 | 0 |
 | [Major Arcana Crafting Trophy] | 5 | 0 |
-| Town Project | 5 | 0 |
+| Arcanist's Wisdom (Town Project) | 5 | 0 |
 |  | 580 | 585 |
 
 [Arcana]: https://nwdb.info/experience-table/crafting/arcana
