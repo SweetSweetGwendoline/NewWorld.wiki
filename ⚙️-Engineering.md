@@ -1,4 +1,4 @@
-## 🍲 Food
+## 🍲 Engineering Food
 | Image | Food | Min GS | Max GS |
 |:---:|:---:|:---:|:---:|
 | ![foodengineert1] | **[Steamed Squash]** | 5 | 5 |
