@@ -7,6 +7,12 @@
 | ![keygenesis] | **[Genesis Tuning Orb]** | `Stonecutting 100`<br/>`Stonecutting Table T5` |
 | ![keylazarus] | **[Lazarus Tuning Orb]** | `Stonecutting 150`<br/>`Stonecutting Table T5` |
 
+| Image | Key | Stonecutting |
+|:---:|:---:|:---:|
+| ![bountymagict10] | **[Monoecious Tuning Orb]** | `Stonecutting 50`<br/>`Stonecutting Table T4` |
+| ![bountymagict7] | **[Protector's Tuning Orb]** | `Stonecutting 50`<br/>`Stonecutting Table T4` |
+| ![spriggankey1] | **[Siren Tuning Orb]** | `Stonecutting 50`<br/>`Stonecutting Table T4` |
+
 <!-- Recipes -->
 [Amrine Tuning Orb]: https://nwdb.info/db/recipe/Recipe_KeyAmrine
 [Starstone Tuning Orb]: https://nwdb.info/db/recipe/Recipe_KeyShattered
@@ -15,6 +21,10 @@
 [Genesis Tuning Orb]: https://nwdb.info/db/recipe/Recipe_KeyGenesis
 [Lazarus Tuning Orb]: https://nwdb.info/db/recipe/Recipe_KeyLazarus
 
+[Monoecious Tuning Orb]: https://nwdb.info/db/recipe/recipe_keyspriggan
+[Protector's Tuning Orb]: https://nwdb.info/db/recipe/recipe_keyswampboss
+[Siren Tuning Orb]: https://nwdb.info/db/recipe/recipe_keysiren
+
 <!-- Images -->
 [keyamrine]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/keys/keyamrine.png
 [keyshattered]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/keys/keyshattered.png
@@ -22,3 +32,7 @@
 [keydynasty]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/keys/keydynasty.png
 [keygenesis]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/keys/keygenesis.png
 [keylazarus]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/keys/keylazarus.png
+
+[bountymagict10]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/keys/bountymagict10.png
+[bountymagict7]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/keys/bountymagict7.png
+[spriggankey1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/keys/spriggankey1.png
