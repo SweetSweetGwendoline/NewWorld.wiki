@@ -1,5 +1,5 @@
-## 🍲 Armoring Food
-| Image | Food | Min GS | Max GS |
+## 🍲 Armorer Food
+| Image | Armorer Food | Min GS | Max GS |
 |:---:|:---:|:---:|:---:|
 | ![foodarmorert1] | **[Barley Soup]** | 5 | 5 |
 | ![foodarmorert2] | **[Nutty Brew]** | 8 | 8 |
