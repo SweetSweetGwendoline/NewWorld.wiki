@@ -7,8 +7,8 @@
 | ![foodstrfoct5] | **[Honey Roasted Ham]** | 24 | | | | 16 |
 | **Image** | **Constitution Food** | **[CON]** | **[STR]** | **[DEX]** | **[INT]** | **[FOC]** |
 | ![fooddext5] | **[Roasted Rabbit with Seasoned Vegetables]** | **40** | | | | |
-| ![foodconstrt5] | **[Turkey Thigh with Pan Gravy and Spiced Wild Berries]** | 24 | 16 | | | |
-| ![foodcondext5] | **[Blackened Ray-Finned Barb with Fondant Potatoes and Barley]** | 24 | | 16 | | |
+| ![foodconstrt5] | **[Turkey Thigh with Pan Gravy and..]** | 24 | 16 | | | |
+| ![foodcondext5] | **[Blackened Ray-Finned Barb with..]** | 24 | | 16 | | |
 | ![foodconintt5] | **[Pork Belly Fried Rice]** | 24 | | | 16 | |
 | ![foodconfoct5] | **[Smoked Rib Cap with Cabbage and Barley Soup]** | 24 | | | | 16 |
 | **Image** | **Dexterity Food** | **[DEX]** | **[STR]** | **[CON]** | **[INT]** | **[FOC]** |
@@ -51,9 +51,9 @@
 <!-- CON T5 -->
 [Roasted Rabbit with Seasoned Vegetables]: https://nwdb.info/db/item/foodcont5
 [foodcont5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodcont5.png
-[Turkey Thigh with Pan Gravy and Spiced Wild Berries]: https://nwdb.info/db/item/foodconstrt5
+[Turkey Thigh with Pan Gravy and..]: https://nwdb.info/db/item/foodconstrt5
 [foodconstrt5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodconstrt5.png
-[Blackened Ray-Finned Barb with Fondant Potatoes and Barley]: https://nwdb.info/db/item/foodcondext5
+[Blackened Ray-Finned Barb with..]: https://nwdb.info/db/item/foodcondext5
 [foodcondext5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodcondext5.png
 [Pork Belly Fried Rice]: https://nwdb.info/db/item/foodconintt5
 [foodconintt5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodconintt5.png
