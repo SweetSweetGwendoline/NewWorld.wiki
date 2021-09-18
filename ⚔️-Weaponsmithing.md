@@ -1,5 +1,8 @@
-## 🔰 200 Weaponsmithing
+## [🛡️ Weaponsmith Armor Set](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_weaponsmith&sort=gs_desc)
 
+## [🍲 Weaponsmith Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=weaponsmithing&sort=gs_desc)
+
+## 🔰 200 Weaponsmithing
 | Source | Min | Max |
 |:---|:---:|:---:|
 | 200 Weaponsmithing | 500 | 525 |
