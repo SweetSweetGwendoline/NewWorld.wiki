@@ -1,4 +1,6 @@
-## 🍲 Engineer Food
+## [🛡️ Engineer Armor Set](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_engineer&sort=gs_desc)
+
+## [🍲 Engineer Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=engineering&sort=gs_desc)
 | Image | Engineer Food | Min GS | Max GS |
 |:---:|:---:|:---:|:---:|
 | ![foodengineert1] | **[Steamed Squash]** | 5 | 5 |
