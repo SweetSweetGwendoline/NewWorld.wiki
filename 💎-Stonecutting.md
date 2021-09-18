@@ -1,3 +1,5 @@
+[🛡️ Armor Sets](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_stonecutteryield&sort=gs_desc)
+
 | Image | Key | Stonecutting |
 |:---:|:---:|:---:|
 | ![keyamrine] | **[Amrine Tuning Orb]** | `Stonecutting 25`<br/>`Stonecutting Table T3` |
