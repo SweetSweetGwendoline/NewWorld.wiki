@@ -1,8 +1,8 @@
-[🛡️ Armor Sets](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_armorer&sort=gs_desc)
+[🛡️ Armor Sets](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_armorer&sort=gs_asc)
 
-[🍲 Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=armoring&sort=gs_desc)
+[🍲 Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=armoring&sort=gs_asc)
 
-[🏆 Trophies](https://nwdb.info/db/items/housing/trophy/page/1?status_effect=armoring&sort=rarity_desc)
+[🏆 Trophies](https://nwdb.info/db/items/housing/trophy/page/1?status_effect=armoring&sort=rarity_asc)
 
 <!--
 | Image | Armorer Food | Min GS | Max GS |
