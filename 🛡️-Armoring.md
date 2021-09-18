@@ -1,4 +1,6 @@
-## 🍲 Armorer Food
+## [🛡️ Armorer Armor Set](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_armorer&sort=gs_desc)
+
+## [🍲 Armorer Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=armoring&sort=gs_desc)
 | Image | Armorer Food | Min GS | Max GS |
 |:---:|:---:|:---:|:---:|
 | ![foodarmorert1] | **[Barley Soup]** | 5 | 5 |
