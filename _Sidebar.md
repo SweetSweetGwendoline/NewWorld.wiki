@@ -49,7 +49,7 @@
     <ul>
       <li><a href="../wiki/%F0%9F%92%8E-Stonecutting">💎 Stonecutting</a></li>
       <li><a href="../wiki/%F0%9F%94%A5-Smelting">🔥 Smelting</a></li>
-      <li><a href="../wiki/Weaving">Weaving</a></li>
+      <li><a href="../wiki/%F0%9F%A7%B5-Weaving">🧵 Weaving</a></li>
       <li><a href="../wiki/Woodworking">Woodworking</a></li>
       <li><a href="../wiki/Leatherworking">Leatherworking</a></li>
     </ul>
