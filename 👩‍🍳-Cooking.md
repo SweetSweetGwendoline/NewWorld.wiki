@@ -1,3 +1,7 @@
+[🛡️ Armor Sets](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_cook&sort=gs_desc)
+
+[🏆 Trophies](https://nwdb.info/db/items/housing/trophy/page/1?status_effect=cooking&sort=rarity_desc)
+
 ## 🍲 Recovery Food
 | Image | Health Food | Cooking | Image | Mana Food | Cooking | Level |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -6,8 +10,6 @@
 | ![foodhealthrecoveryt3] | **[Light Meal]** | `Cooking 50`<br/>`Kitchen T3`<br/>`Camp T3` | ![foodmanat3] | **[Energizing Light Meal]** | `Cooking 50`<br/>`Kitchen T3`<br/>`Camp T3` | `20` |
 | ![foodhealthrecoveryt4] | **[Satisfying Meal]** | `Cooking 100`<br/>`Kitchen T4`<br/>`Camp T4` | ![foodmanat4] | **[Energizing Satisfying Meal]** | `Cooking 100`<br/>`Kitchen T4`<br/>`Camp T4` | `40` |
 | ![foodhealthrecoveryt5] | **[Hearty Meal]** | `Cooking 150`<br/>`Kitchen T5`<br/>`Camp T5` | ![foodmanat5] | **[Energizing Hearty Meal]** | `Cooking 150`<br/>`Kitchen T5`<br/>`Camp T5` | `60` |
-
-## [🛡️ Cooking Armor Set](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_cook&sort=gs_desc)
 
 <!-- Foods -->
 [Light Ration]: https://nwdb.info/db/item/foodhealthrecoveryt1
