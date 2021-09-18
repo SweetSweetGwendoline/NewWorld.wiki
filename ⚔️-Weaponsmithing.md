@@ -1,11 +1,13 @@
-## [🛡️ Weaponsmith Armor Set](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_weaponsmith&sort=gs_desc)
+[🛡️ Armor Sets](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_weaponsmith&sort=gs_desc)
 
-## [🍲 Weaponsmith Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=weaponsmithing&sort=gs_desc)
+[🍲 Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=weaponsmithing&sort=gs_desc)
+
+[🏆 Trophies](https://nwdb.info/db/items/housing/trophy/page/1?status_effect=weaponsmithing&sort=rarity_desc)
 
 ## 🔰 200 Weaponsmithing
 | Source | Min | Max |
 |:---|:---:|:---:|
-| 200 Weaponsmithing | 500 | 525 |
+| 200 [Weaponsmithing] | 500 | 525 |
 | Material | 15 | 15 |
 | Material | 15 | 15 |
 | Material | 15 | 15 |
@@ -21,6 +23,8 @@
 | [Major Weaponsmithing Crafting Trophy] | 5 | 0 |
 | Town Project | 5 | 0 |
 |  | 595 | 600 |
+
+[Weaponsmithing]: https://nwdb.info/experience-table/crafting/weaponsmithing
 
 [Savory Vegetable Medley]: https://nwdb.info/db/item/foodweaponsmitht5
 [Weaponsmith Mastery]: https://nwdb.info/db/perk/perkid_earring_weaponsmith
