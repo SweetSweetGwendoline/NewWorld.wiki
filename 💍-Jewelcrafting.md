@@ -1,11 +1,13 @@
-## [🛡️ Jeweler Armor Set](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_jeweler&sort=gs_desc)
+[🛡️ Armor Sets](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_jeweler&sort=gs_desc)
 
-## [🍲 Jeweler Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=jewelcrafting&sort=gs_desc)
+[🍲 Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=jewelcrafting&sort=gs_desc)
+
+[🏆 Trophies](https://nwdb.info/db/items/housing/trophy/page/1?status_effect=jewelcrafting&sort=rarity_desc)
 
 ## 🔰 200 Jewelcrafting
 | Source | Min | Max |
 |:---|:---:|:---:|
-| 200 Jewelcrafting | 500 | 525 |
+| 200 [Jewelcrafting] | 500 | 525 |
 | [Asmodeum Chain]<br/>[Asmodeum Band]<br/>[Asmodeum Hook]| 15 | 15 |
 | [Asmodeum Setting] | 15 | 15 |
 | [Asmodeum] | 15 | 15 |
@@ -21,6 +23,8 @@
 | [Major Armoring Crafting Trophy] | 5 | 0 |
 | Town Project | 5 | 0 |
 |  | 595 | 600 |
+
+[Jewelcrafting]: https://nwdb.info/experience-table/crafting/jewelcrafting
 
 [Asmodeum Chain]: https://nwdb.info/db/item/trinket_chaint51
 [Asmodeum Band]: https://nwdb.info/db/item/trinket_bandt51
