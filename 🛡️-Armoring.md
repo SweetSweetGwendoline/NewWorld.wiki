@@ -1,3 +1,12 @@
+## 🍲 Armoring Food
+| Image | Food | Min GS | Max GS |
+|:---:|:---:|:---:|:---:|
+| ![foodengineert1] | **[Barley Soup]** | 5 | 5 |
+| ![foodengineert2] | **[Nutty Brew]** | 8 | 8 |
+| ![foodengineert3] | **[Honey Brew]** | 10 | 10 |
+| ![foodengineert4] | **[Strong Honey Brew]** | 12 | 12 |
+| ![foodengineert5] | **[Spicy Cabbage Soup]** | 15 | 15 |
+
 ## 🔰 200 Armoring
 | Source | Min | Max |
 |:---|:---:|:---:|
@@ -18,8 +27,21 @@
 | Town Project | 5 | 0 |
 |  | 595 | 600 |
 
-<!-- GS Source -->
+<!-- Food -->
+[Barley Soup]: https://nwdb.info/db/item/foodarmorert1
+[Nutty Brew]: https://nwdb.info/db/item/foodarmorert2
+[Honey Brew]: https://nwdb.info/db/item/foodarmorert3
+[Strong Honey Brew]: https://nwdb.info/db/item/foodarmorert14
 [Spicy Cabbage Soup]: https://nwdb.info/db/item/foodarmorert5
+
+<!-- GS Source -->
 [Armorer Mastery]: https://nwdb.info/db/perk/perkid_earring_armorer
 [Armorer Expertise]: https://nwdb.info/db/perk/perkid_armor_armorer
 [Major Armoring Crafting Trophy]: https://nwdb.info/db/item/house_housingitem_buff_outfitting_bonus_t3
+
+<!-- Images -->
+[foodarmorert1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodarmorert1.png
+[foodarmorert2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodarmorert2.png
+[foodarmorert3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodarmorert3.png
+[foodarmorert4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodarmorert4.png
+[foodarmorert5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodarmorert5.png
