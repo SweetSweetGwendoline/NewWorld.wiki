@@ -40,6 +40,7 @@
 [Engineer Expertise]: https://nwdb.info/db/perk/perkid_armor_engineer
 [Major Engineering Crafting Trophy]: https://nwdb.info/db/item/house_housingitem_buff_engineering_bonus_t3
 
+<!-- Images -->
 [foodengineert1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodengineert1.png
 [foodengineert2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodengineert2.png
 [foodengineert3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodengineert3.png
