@@ -1,11 +1,11 @@
 ## 🍲 Armoring Food
 | Image | Food | Min GS | Max GS |
 |:---:|:---:|:---:|:---:|
-| ![foodengineert1] | **[Barley Soup]** | 5 | 5 |
-| ![foodengineert2] | **[Nutty Brew]** | 8 | 8 |
-| ![foodengineert3] | **[Honey Brew]** | 10 | 10 |
-| ![foodengineert4] | **[Strong Honey Brew]** | 12 | 12 |
-| ![foodengineert5] | **[Spicy Cabbage Soup]** | 15 | 15 |
+| ![foodarmorert1] | **[Barley Soup]** | 5 | 5 |
+| ![foodarmorert2] | **[Nutty Brew]** | 8 | 8 |
+| ![foodarmorert3] | **[Honey Brew]** | 10 | 10 |
+| ![foodarmorert4] | **[Strong Honey Brew]** | 12 | 12 |
+| ![foodarmorert5] | **[Spicy Cabbage Soup]** | 15 | 15 |
 
 ## 🔰 200 Armoring
 | Source | Min | Max |
