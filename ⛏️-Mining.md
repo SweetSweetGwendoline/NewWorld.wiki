@@ -1,3 +1,9 @@
+[🛡️ Armor Sets](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_miningluck&sort=tier_asc)
+
+[🍲 Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=mining&sort=tier_asc)
+
+[🏆 Trophies](https://nwdb.info/db/items/housing/trophy/page/1?status_effect=mining&sort=tier_asc)
+
 ## ⛏️ Mining Pickaxe
 | Image| Item | Engineering | Level | Gather Speed |
 |---|:---:|:---:|:---:|:---:|
