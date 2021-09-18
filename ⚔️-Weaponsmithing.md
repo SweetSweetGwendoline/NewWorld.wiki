@@ -21,7 +21,7 @@
 | [Major Weaponsmithing Crafting Trophy] | 5 | 0 |
 | [Major Weaponsmithing Crafting Trophy] | 5 | 0 |
 | [Major Weaponsmithing Crafting Trophy] | 5 | 0 |
-| Town Project | 5 | 0 |
+| Weaponsmith's Temperament (Town Project) | 5 | 0 |
 |  | 595 | 600 |
 
 [Weaponsmithing]: https://nwdb.info/experience-table/crafting/weaponsmithing
