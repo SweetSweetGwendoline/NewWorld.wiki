@@ -1,3 +1,7 @@
+## [🛡️ Arcanist Armor Set](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_arcanist&sort=gs_desc)
+
+## [🍲 Arcanist Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=arcana&sort=gs_desc)
+
 ## 🔰 200 Arcana
 | Source | Min | Max |
 |:---|:---:|:---:|
