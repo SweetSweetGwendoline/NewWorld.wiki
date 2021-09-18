@@ -1,8 +1,8 @@
-[🛡️ Armor Sets](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_arcanist&sort=gs_desc)
+[🛡️ Armor Sets](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_arcanist&sort=gs_asc)
 
-[🍲 Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=arcana&sort=gs_desc)
+[🍲 Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=arcana&sort=gs_asc)
 
-[🏆 Trophies](https://nwdb.info/db/items/housing/trophy/page/1?status_effect=arcana&sort=rarity_desc)
+[🏆 Trophies](https://nwdb.info/db/items/housing/trophy/page/1?status_effect=arcana&sort=rarity_asc)
 
 ## 🔰 200 Arcana
 | Source | Min | Max |
