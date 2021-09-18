@@ -1,5 +1,5 @@
-## 🍲 Engineering Food
-| Image | Food | Min GS | Max GS |
+## 🍲 Engineer Food
+| Image | Engineer Food | Min GS | Max GS |
 |:---:|:---:|:---:|:---:|
 | ![foodengineert1] | **[Steamed Squash]** | 5 | 5 |
 | ![foodengineert2] | **[Roasted Squash]** | 8 | 8 |
