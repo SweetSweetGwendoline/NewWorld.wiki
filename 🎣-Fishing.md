@@ -4,9 +4,7 @@
 
 [🐟 Fishing Cheatsheet](https://newworldfishingguide.s3.amazonaws.com/newworld-fishing-cheatsheet.pdf)
 
-[🛡️ Armor Sets](https://nwdb.info/db/items/armors/page/1?filter_perks=perkid_armor_fishingluck&sort=tier_asc)
-
-[🍲 Food](https://nwdb.info/db/items/consumables/food/page/1?status_effect=fishing&sort=tier_asc)
+[🛡️ Armor Sets](https://nwdb.info/db/items/page/1?filter_perks=fisharmorsize3&sort=tier_asc)
 
 [🏆 Trophies](https://nwdb.info/db/items/housing/trophy/page/1?status_effect=fishing&sort=tier_asc)
 
