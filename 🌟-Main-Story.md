@@ -14,10 +14,9 @@
 | [The First Component] | Monarch's Bluffs | Go to [Traitor's Hold](https://mapgenie.io/new-world/maps/aeternum?locationIds=113851) |
 |  |  | Make sure you have the following items in your inventory:<br/>3 [Water](https://nwdb.info/db/item/watert1)<br/>3 [Rivercress Stem](https://nwdb.info/db/item/RivercressT1)<br/>3 [Petalcap](https://nwdb.info/db/item/PetalcapT1)<br/>5 [Silver Ingot](https://nwdb.info/db/item/IngotPreciousT1) |
 | [The Living Seed] | Everfall | Talk to [Adiana Theron](https://nwdb.info/db/npc/9902_msq_adiana) |
-| [Adiana's Fountain] | Everfall | Go to [Canary Mine](https://mapgenie.io/new-world/maps/aeternum?locationIds=116063) |
-| Side Quest<br/>[An Anonymous Gift](https://nwdb.info/db/quest/0405_0404_artificersquarry)<br/>[Something to Prove](https://nwdb.info/db/quest/0405_0415_ebenrock) | Everfall | Complete everfall side quests at [Canary Mine](https://mapgenie.io/new-world/maps/aeternum?locationIds=116063) and [Shadowmine](https://mapgenie.io/new-world/maps/aeternum?locationIds=114509) |
+| [Adiana's Fountain]<br/>Side Quest:<br/>[An Anonymous Gift] | Everfall | Go to [Canary Mine](https://mapgenie.io/new-world/maps/aeternum?locationIds=116063) |
 | [Weakness of the Ego] | Everfall | Craft 3x [Common Corruption Tincture](https://nwdb.info/db/item/tincturecorruptiont2) |
-| [Plans of the Pestilent] | Everfall | Go to [Ebonrock Cavern](https://mapgenie.io/new-world/maps/aeternum?locationIds=116064) |
+| [Plans of the Pestilent]<br/>Side Quest:<br/>[Something to Prove] | Everfall | Go to [Ebonrock Cavern](https://mapgenie.io/new-world/maps/aeternum?locationIds=116064)<br/>Go to [Shadowmine](https://mapgenie.io/new-world/maps/aeternum?locationIds=114509) |
 | [Nature's Gifts] | Windsward | Return to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
 | [Argent and Aether] | Windsward | Acquire 5 [Silver Ingot](https://nwdb.info/db/item/IngotPreciousT1) |
 | [Forge Your Azoth Staff] | Windsward | Go to [Ancient Forge](https://mapgenie.io/new-world/maps/aeternum?locationIds=97212) |
@@ -55,6 +54,9 @@
 [Researcher's Request]: https://nwdb.info/db/quest/0410_0406_topofarcturus
 [Reclaiming What Was Lost]: https://nwdb.info/db/quest/0410_0408_reclaiming
 [Opening Supply Lines]: https://nwdb.info/db/quest/0410_0407_OpeningSupply
+
+[An Anonymous Gift]: https://nwdb.info/db/quest/0405_0404_artificersquarry
+[Something to Prove]: https://nwdb.info/db/quest/0405_0415_ebenrock
 
 
 
