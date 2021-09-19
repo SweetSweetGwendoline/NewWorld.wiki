@@ -12,6 +12,13 @@
 | ![bagat2] | **[Worn Traveler's Satchel]** | Between Innkeeps | +50 |
 | ![bagat4] | **[Gator Leather Satchel]** | [Ebonscale Alligators] | +265 |
 
+## Bag Perks
+| Image | Perk | Effect |
+|:---:|:---:|:---|
+| ![] | **[Luck]** | +2.8% chance at rare items from chests and monsters. |
+| ![] | **[Extra Pockets]** | You can hold 95 more weight. |
+| ![] | **[Azoth Attuned]** | When you gain Azoth gain 4.8% more. |
+
 <!-- Bags -->
 [Coarse Leather Adventurer's Satchel]: https://nwdb.info/db/item/bagat2
 [Rugged Leather Adventurer's Satchel]: https://nwdb.info/db/item/bagat3
@@ -27,6 +34,10 @@
 [Major Rune of Holding]: https://nwdb.info/db/item/holdingrunet3
 [Greater Rune of Holding]: https://nwdb.info/db/item/holdingrunet4
 [Grand Rune of Holding]: https://nwdb.info/db/item/holdingrunet5
+
+[Luck]: https://nwdb.info/db/perk/perkid_common_luck
+[Extra Pockets]: https://nwdb.info/db/perk/perkid_bags_weightadd
+[Azoth Attuned]: https://nwdb.info/db/perk/perkid_bags_azothyield
 
 <!-- Images -->
 [bagat2]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/bags/bagat2.png
