@@ -1,4 +1,4 @@
-[📝 Trade Skill Recipes](https://docs.google.com/spreadsheets/d/139UvmN9GQusBQbomfw_MgqdDLxtpJGlcviC2AOMZcVQ/)
+[📝 Mala_Zedik's Trade Skill Recipes](https://docs.google.com/spreadsheets/d/139UvmN9GQusBQbomfw_MgqdDLxtpJGlcviC2AOMZcVQ/)
 
 [📝 Tradesman's Bible](https://docs.google.com/spreadsheets/d/1l_S7Ykl6QDmv-a7ntqZn8LUXq2Uo0mkLXb_ymAkxBi0/)
 
