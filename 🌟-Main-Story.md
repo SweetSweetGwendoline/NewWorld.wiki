@@ -18,8 +18,8 @@
 | [Weakness of the Ego] | Everfall | Craft 3x [Common Corruption Tincture](https://nwdb.info/db/item/tincturecorruptiont2) |
 | [Plans of the Pestilent]<br/>Side Quest:<br/>[Something to Prove] | Everfall | Go to [Ebonrock Cavern](https://mapgenie.io/new-world/maps/aeternum?locationIds=116064)<br/>Go to [Shadowmine](https://mapgenie.io/new-world/maps/aeternum?locationIds=114509) |
 | [Nature's Gifts] | Windsward | Return to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
-| [Argent and Aether] | Windsward | Acquire 5 [Silver Ingot](https://nwdb.info/db/item/IngotPreciousT1) |
-| [Forge Your Azoth Staff] | Windsward | Go to [Ancient Forge](https://mapgenie.io/new-world/maps/aeternum?locationIds=97212) |
+| [Argent and Aether] | Windsward | Acquire 5 [Silver Ingot](https://nwdb.info/db/item/IngotPreciousT1)<br/>Go to [Ancient Forge](https://mapgenie.io/new-world/maps/aeternum?locationIds=97212) |
+| [Forge Your Azoth Staff] | Windsward | Go to [Altar beneath the Shattered Obelisk](https://mapgenie.io/new-world/maps/aeternum?locationIds=97211)  |
 | [Into the Breaches] | Windsward | Go to [Harplass Homestead](https://mapgenie.io/new-world/maps/aeternum?locationIds=114141) |
 | [Destiny Unearthed]<br/>[Bones For Barkimedes (Expedition)] | Windsward | Level `23`<br/>Go to [The Amrine Excavation](https://mapgenie.io/new-world/maps/aeternum?locationIds=114171) |
 | [The Ritual] | Windsward | Go to [Amrine Temple](https://mapgenie.io/new-world/maps/aeternum?locationIds=97211) |
