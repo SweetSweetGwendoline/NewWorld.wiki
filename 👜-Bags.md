@@ -5,6 +5,8 @@
 | ![bagat4] | **[Layered Leather Adventurer's Satchel]** | `Armoring 100`<br/>`Outfitter T4` | `35`-`59` | +265 | **[Greater Rune of Holding]**<br/>*(5000 Token and 1000 Gold)* |
 | ![bagat5] | **[Infused Leather Adventurer's Satchel]** | `Armoring 150`<br/>`Outfitter T5` | `55`-`60` | +360 | **[Grand Rune of Holding]**<br/>*(7500 Token and 1500 Gold)* |
 
+> You will get following bags as a reward from Quests.
+
 | Image | Item | Quest | Encumbrance |
 |:---:|:---:|:---:|:---:|
 | ![bagat2] | **[Worn Traveler's Satchel]** | Between Innkeeps | +50 |
