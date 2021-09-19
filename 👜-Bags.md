@@ -5,11 +5,20 @@
 | ![bagat4] | **[Layered Leather Adventurer's Satchel]** | `Armoring 100`<br/>`Outfitter T4` | `35`-`59` | +265 | **[Greater Rune of Holding]**<br/>*(5000 Token and 1000 Gold)* |
 | ![bagat5] | **[Infused Leather Adventurer's Satchel]** | `Armoring 150`<br/>`Outfitter T5` | `55`-`60` | +360 | **[Grand Rune of Holding]**<br/>*(7500 Token and 1500 Gold)* |
 
+| Image | Item | Quest | Encumbrance |
+|:---:|:---:|:---:|:---:|
+| ![bagat2] | **[Worn Traveler's Satchel]** | Between Innkeeps | +50 |
+| ![bagat4] | **[Gator Leather Satchel]** | [Ebonscale Alligators] | +265 |
+
 <!-- Bags -->
 [Coarse Leather Adventurer's Satchel]: https://nwdb.info/db/item/bagat2
 [Rugged Leather Adventurer's Satchel]: https://nwdb.info/db/item/bagat3
 [Layered Leather Adventurer's Satchel]: https://nwdb.info/db/item/bagat4
 [Infused Leather Adventurer's Satchel]: https://nwdb.info/db/item/bagat5
+[Worn Traveler's Satchel]: https://nwdb.info/db/item/bagat1
+[Gator Leather Satchel]: https://nwdb.info/db/item/bagagatorleathert4
+
+[Ebonscale Alligators]: https://nwdb.info/db/quest/0803_0805_ebonscalealligators
 
 <!-- Runes -->
 [Minor Rune of Holding]: https://nwdb.info/db/item/holdingrunet2
