@@ -6,7 +6,7 @@
 
 | Quest | Region | Comment |
 |---|---|---|
-| [The Old Man Who Cried Corruption]</br>[The Corruption "Expert"] (Everfall) | Windsward | Level `12`<br/>Talk to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
+| [The Old Man Who Cried Corruption]<br/>[The Corruption "Expert"] (Everfall) | Windsward | Level `12`<br/>Talk to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
 | [Old Stone Remembers] | Monarch's Bluffs | Go to [Ancient ruins at Alioth](https://mapgenie.io/new-world/maps/aeternum?locationIds=114093) |
 | Side Quest<br/>[Opening Supply Lines](https://nwdb.info/db/quest/0410_0407_OpeningSupply) | Everfall  | Complete everfall side quests until you kill [Master Henry](https://mapgenie.io/new-world/maps/aeternum?locationIds=113997) |
 | [A Lost Cause] | Everfall | Go to [Arcturus Tower](https://mapgenie.io/new-world/maps/aeternum?locationIds=116045)<br/>[Opening Supply Lines](https://nwdb.info/db/quest/0410_0407_OpeningSupply) |
