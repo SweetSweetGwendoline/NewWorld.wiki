@@ -27,9 +27,10 @@
 | | Monarch's Bluffs | This is a good time to do [Deadman's Cove](https://mapgenie.io/new-world/maps/aeternum?locationIds=114080) elite area |
 | [Allies for the New Order] | Brightwood | |
 
-[The Old Man Who Cried Corruption]: https://nwdb.info/db/quest/0904_0901_thehermitfl
-[The Corruption "Expert"]: https://nwdb.info/db/quest/0404_0499_thehermitef
-[The Old Man at the River]: https://nwdb.info/db/quest/1204_0799_thehermitmb
+[The Old Man Who Cried Corruption (FL)]: https://nwdb.info/db/quest/0904_0901_thehermitfl
+[The Corruption "Expert" (EF)]: https://nwdb.info/db/quest/0404_0499_thehermitef
+[The Corruption "Expert" (WW)]: https://nwdb.info/db/quest/0604_0799_thehermitww
+[The Old Man at the River (MB)]: https://nwdb.info/db/quest/1204_0799_thehermitmb
 [Old Stone Remembers]: https://nwdb.info/db/quest/9901_0008_oldstoneremembers
 [A Lost Cause]: https://nwdb.info/db/quest/9901_0009_thetower
 [The Last Soulwarden]: https://nwdb.info/db/quest/9901_0010_inthequiet
