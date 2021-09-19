@@ -6,7 +6,7 @@
 
 | Quest | Region | Comment |
 |---|---|---|
-| [The Old Man Who Cried Corruption] (First Light)<br/>[The Corruption "Expert"] (Everfall) | Windsward | Level `12`<br/>Talk to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
+| [The Old Man Who Cried Corruption]<br/>[The Old Man at the River]<br/>[The Corruption "Expert"] | Windsward | Level `12`<br/>Talk to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
 | [Old Stone Remembers] | Monarch's Bluffs | Go to [Ancient ruins at Alioth](https://mapgenie.io/new-world/maps/aeternum?locationIds=114093)<br/>Visit the [Achernar Gate](https://mapgenie.io/new-world/maps/aeternum?locationIds=89540) Spirit Shrine |
 | [A Lost Cause]<br/>Side Quests:<br/>[Researcher's Request]<br/>[Reclaiming What Was Lost]<br/>[Opening Supply Lines] | Everfall | Go to [Arcturus Tower](https://mapgenie.io/new-world/maps/aeternum?locationIds=116045)<br/>Go to [Riverworn Grotto](https://mapgenie.io/new-world/maps/aeternum?locationIds=116057)<br/>Visit [Longshadow Enclave](https://mapgenie.io/new-world/maps/aeternum?locationIds=116056) Spirit Shrine<br/>Go to [Stonetooth Terrace](https://mapgenie.io/new-world/maps/aeternum?locationIds=116058) |
 | [The Last Soulwarden] | Monarch's Bluffs | Go to [Adamant Mine](https://mapgenie.io/new-world/maps/aeternum?locationIds=92849)  |
@@ -29,6 +29,7 @@
 
 [The Old Man Who Cried Corruption]: https://nwdb.info/db/quest/0904_0901_thehermitfl
 [The Corruption "Expert"]: https://nwdb.info/db/quest/0404_0499_thehermitef
+[The Old Man at the River]: https://nwdb.info/db/quest/1204_0799_thehermitmb
 [Old Stone Remembers]: https://nwdb.info/db/quest/9901_0008_oldstoneremembers
 [A Lost Cause]: https://nwdb.info/db/quest/9901_0009_thetower
 [The Last Soulwarden]: https://nwdb.info/db/quest/9901_0010_inthequiet
