@@ -8,8 +8,7 @@
 |---|---|---|
 | [The Old Man Who Cried Corruption]<br/>[The Corruption "Expert"] (Everfall) | Windsward | Level `12`<br/>Talk to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
 | [Old Stone Remembers] | Monarch's Bluffs | Go to [Ancient ruins at Alioth](https://mapgenie.io/new-world/maps/aeternum?locationIds=114093)<br/>Visit the [Achernar Gate](https://mapgenie.io/new-world/maps/aeternum?locationIds=89540) Spirit Shrine |
-| Side Quest<br/>[Opening Supply Lines](https://nwdb.info/db/quest/0410_0407_OpeningSupply) | Everfall  | Complete everfall side quests until you kill [Master Henry](https://mapgenie.io/new-world/maps/aeternum?locationIds=113997) |
-| [A Lost Cause] | Everfall | Go to [Arcturus Tower](https://mapgenie.io/new-world/maps/aeternum?locationIds=116045)<br/>[Opening Supply Lines](https://nwdb.info/db/quest/0410_0407_OpeningSupply) |
+| [A Lost Cause]<br/>Side Quests:<br/>[Researcher's Request]<br/>[Reclaiming What Was Lost]<br/>[Opening Supply Lines] | Everfall | Go to [Arcturus Tower](https://mapgenie.io/new-world/maps/aeternum?locationIds=116045)<br/>Go to [Riverworn Grotto](https://mapgenie.io/new-world/maps/aeternum?locationIds=116057)<br/>Visit [Longshadow Enclave](https://mapgenie.io/new-world/maps/aeternum?locationIds=116056) Spirit Shrine<br/>Go to [Stonetooth Terrace](https://mapgenie.io/new-world/maps/aeternum?locationIds=116058) |
 | [The Last Soulwarden] | Monarch's Bluffs | Go to [Adamant Mine](https://mapgenie.io/new-world/maps/aeternum?locationIds=92849)  |
 | [New Initiate, Old Order] | First Light | Go to [Saircor Bridge](https://mapgenie.io/new-world/maps/aeternum?locationIds=116007) |
 | [The First Component] | Monarch's Bluffs | Go to [Traitor's Hold](https://mapgenie.io/new-world/maps/aeternum?locationIds=113851) |
@@ -52,6 +51,10 @@
 [Chain of Command]: https://nwdb.info/db/quest/9903_0025_chainofcommand
 [Covenant Commitment]: https://nwdb.info/db/quest/9903_0026_heartsandsouls
 [The Syndicate's Support]: https://nwdb.info/db/quest/9901_0027_thesyndicatesupport
+
+[Researcher's Request]: https://nwdb.info/db/quest/0410_0406_topofarcturus
+[Reclaiming What Was Lost]: https://nwdb.info/db/quest/0410_0408_reclaiming
+[Opening Supply Lines]: https://nwdb.info/db/quest/0410_0407_OpeningSupply
 
 
 
