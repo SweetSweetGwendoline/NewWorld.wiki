@@ -7,21 +7,21 @@
 | ![1hsicklet5] ![2hpickt5] ![2haxet5] ![1hskinningknifet5] ![2hfishingpolet5] | **[Tools (T5)]** | `Engineering 150`<br/>`Workshop T5` | `55`-`60` | 850% |
 
 ## Tool Perks
-| Perk | Effect |
-|:---:|:---|
-| **[Harvesting Luck]** | While Harvesting gain 9.3% chance at finding rare items. |
-| **[Logging Luck]** | While Logging gain 9.3% chance at finding rare items. |
-| **[Mining Luck]** | While Mining gain 9.3% chance at finding rare items. |
-| **[Skinning Luck]** | While Skinning gain 9.3% chance at finding rare items. |
-| **[Harvesting Yield]** | Harvesting yields 19% more resources. |
-| **[Logging Yield]** | Logging yields 19% more resources. |
-| **[Mining Yield]** | Mining yields 19% more resources. |
-| **[Skinning Yield]** | Skinning yields 19% more resources. |
-| **[Horticulture Discipline]** | Gain 9.4% more Harvesting experience. |
-| **[Lumberjack's Discipline]** | Gain 9.4% more Logging experience. |
-| **[Prospector's Discipline]** | Gain 9.4% more Mining experience. |
-| **[Tanner's Discipline]** | Gain 9.4% more Skinning experience. |
-| **[Azoth Extraction]** | 48% chance when finish gathering a node to gain 1 Azoth. |
+| Image | Perk | Effect |
+|:---:|:---:|:---|
+| ![botanistmastery1] | **[Harvesting Luck]** | While Harvesting gain 9.3% chance at finding rare items. |
+| ![loggingmastery1] | **[Logging Luck]** | While Logging gain 9.3% chance at finding rare items. |
+| ![miningmastery1] | **[Mining Luck]** | While Mining gain 9.3% chance at finding rare items. |
+| ![skinningmastery1] | **[Skinning Luck]** | While Skinning gain 9.3% chance at finding rare items. |
+| ![botanistmastery1] | **[Harvesting Yield]** | Harvesting yields 19% more resources. |
+| ![lumberjackmastery1] | **[Logging Yield]** | Logging yields 19% more resources. |
+| ![minermastery1] | **[Mining Yield]** | Mining yields 19% more resources. |
+| ![skinnermastery1] | **[Skinning Yield]** | Skinning yields 19% more resources. |
+| ![botanistmastery1]  | **[Horticulture Discipline]** | Gain 9.4% more Harvesting experience. |
+| ![loggingmastery1] | **[Lumberjack's Discipline]** | Gain 9.4% more Logging experience. |
+| ![miningmastery1] | **[Prospector's Discipline]** | Gain 9.4% more Mining experience. |
+| ![skinningmastery1] | **[Tanner's Discipline]** | Gain 9.4% more Skinning experience. |
+| ![mana1] | **[Azoth Extraction]** | 48% chance when finish gathering a node to gain 1 Azoth. |
 
 <!-- Tools -->
 [Tools (T1)]: https://nwdb.info/db/items/tools/page/1?tier=1&sort=gs_desc
@@ -71,3 +71,13 @@
 [2hfishingpolet3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpolet3.png
 [2hfishingpolet4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpolet4.png
 [2hfishingpolet5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/gathering/fishing/2hfishingpolet5.png
+
+[botanistmastery1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/perks/botanistmastery1.png
+[harvestingmastery1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/perks/harvestingmastery1.png
+[loggingmastery1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/perks/loggingmastery1.png
+[lumberjackmastery1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/perks/lumberjackmastery1.png
+[miningmastery1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/perks/miningmastery1.png
+[minermastery1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/perks/minermastery1.png
+[skinningmastery1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/perks/skinningmastery1.png
+[skinnermastery1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/perks/skinnermastery1.png
+[mana1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/perks/mana1.png
