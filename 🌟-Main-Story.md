@@ -19,10 +19,10 @@
 | [Plans of the Pestilent]<br/>Side Quest:<br/>[Something to Prove] | Everfall | Go to [Ebonrock Cavern](https://mapgenie.io/new-world/maps/aeternum?locationIds=116064)<br/>Go to [Shadowmine](https://mapgenie.io/new-world/maps/aeternum?locationIds=114509) |
 | [Nature's Gifts] | Windsward | Return to [Yonas Alazar](https://nwdb.info/db/npc/9901_msq_yonas) |
 | [Argent and Aether] | Windsward | Acquire 5 [Silver Ingot](https://nwdb.info/db/item/IngotPreciousT1)<br/>Go to [Ancient Forge](https://mapgenie.io/new-world/maps/aeternum?locationIds=97212) |
-| [Forge Your Azoth Staff] | Windsward | Go to [Altar beneath the Shattered Obelisk](https://mapgenie.io/new-world/maps/aeternum?locationIds=97211)  |
+| [Forge Your Azoth Staff] | Everfall | Go to [Altar beneath the Shattered Obelisk](https://mapgenie.io/new-world/maps/aeternum?locationIds=97211)  |
 | [Into the Breaches] | Windsward | Go to [Harplass Homestead](https://mapgenie.io/new-world/maps/aeternum?locationIds=114141) |
 | [Destiny Unearthed]<br/>[Bones For Barkimedes (Expedition)] | Windsward | Level `23`<br/>Go to [The Amrine Excavation](https://mapgenie.io/new-world/maps/aeternum?locationIds=114171) |
-| [The Ritual] | Everfall | Go to [The altar within Amrine Temple](https://mapgenie.io/new-world/maps/aeternum?locationIds=97588) |
+| [The Ritual] | Windsward | Go to [The altar within Amrine Temple](https://mapgenie.io/new-world/maps/aeternum?locationIds=97588) |
 | [Trial of the Gladiator] | Cutlass Keys<br/>Monarch's Bluffs | Level `24` + 1000 Reputation<br/>Talk to [Winifred Silas](https://nwdb.info/db/npc/1007_commander)<br/> Kill [Captain Hamidou](https://mapgenie.io/new-world/maps/aeternum?locationIds=113932) |
 | | Monarch's Bluffs | This is a good time to do [Deadman's Cove](https://mapgenie.io/new-world/maps/aeternum?locationIds=114080) elite area |
 | [Allies for the New Order] | Brightwood | |
