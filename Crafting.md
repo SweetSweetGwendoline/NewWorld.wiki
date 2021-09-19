@@ -1,10 +1,10 @@
-[📝 Trade Skill Recipes](https://docs.google.com/spreadsheets/d/139UvmN9GQusBQbomfw_MgqdDLxtpJGlcviC2AOMZcVQ/) by Mala Zedik
+[📝 Trade Skill Recipes](https://docs.google.com/spreadsheets/d/139UvmN9GQusBQbomfw_MgqdDLxtpJGlcviC2AOMZcVQ/) (by Mala Zedik)
 > All tradeskill recipes in one neat spreadsheet.
 
-[📝 Tradesman's Bible - Ch 2](https://docs.google.com/spreadsheets/d/1l_S7Ykl6QDmv-a7ntqZn8LUXq2Uo0mkLXb_ymAkxBi0/) by Tesh
+[📝 Tradesman's Bible - Ch 2](https://docs.google.com/spreadsheets/d/1l_S7Ykl6QDmv-a7ntqZn8LUXq2Uo0mkLXb_ymAkxBi0/) (by Tesh)
 > Lists all craftable station items that give exp when crafting. Used to determine which items are best for leveling at each station, the number of a certain item that needs to be made in order to level a set amount, the total required refined and raw resources, and an option to manually enter the desired amount of items.
 
-[📝 Refining & Crafting Calculators](https://docs.google.com/spreadsheets/d/1RgZuSTkXne7IBkcInheh01XJFpzDLkbcfsXMVvh32Gg/) by andyfr
+[📝 Refining & Crafting Calculators](https://docs.google.com/spreadsheets/d/1RgZuSTkXne7IBkcInheh01XJFpzDLkbcfsXMVvh32Gg/) (by andyfr)
 > Calculators for all refining tradeskills.
 
 <!--[📝 Crafting Calculations](https://docs.google.com/spreadsheets/d/12YQAIEIVjVhwQbYKOiEM3MxQ9OW6s6zM/)-->
