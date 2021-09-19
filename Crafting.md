@@ -2,7 +2,7 @@
 > All tradeskill recipes in one neat spreadsheet.
 
 [📝 Tesh's Tradesman's Bible - Ch 2](https://docs.google.com/spreadsheets/d/1l_S7Ykl6QDmv-a7ntqZn8LUXq2Uo0mkLXb_ymAkxBi0/)<br/>
-> Lists all craftable station items that give exp when crafting. Used to determine which items are best for leveling at each station, the number of a certain item that needs to be made in order to level a set amount, the total required refined and raw resources, and an option to manually enter the desired amount of items. Used for power leveling.
+> Lists all craftable station items that give exp when crafting. Used to determine which items are best for leveling at each station, the number of a certain item that needs to be made in order to level a set amount, the total required refined and raw resources, and an option to manually enter the desired amount of items.
 
 [📝 andyfr's Refining & Crafting Calculators](https://docs.google.com/spreadsheets/d/1RgZuSTkXne7IBkcInheh01XJFpzDLkbcfsXMVvh32Gg/)
 > Calculators for all refining tradeskills.
