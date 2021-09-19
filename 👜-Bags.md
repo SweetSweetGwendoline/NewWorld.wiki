@@ -15,9 +15,9 @@
 ## Bag Perks
 | Image | Perk | Effect |
 |:---:|:---:|:---|
-| ![] | **[Luck]** | +2.8% chance at rare items from chests and monsters. |
-| ![] | **[Extra Pockets]** | You can hold 95 more weight. |
-| ![] | **[Azoth Attuned]** | When you gain Azoth gain 4.8% more. |
+| ![lucky1] | **[Luck]** | +2.8% chance at rare items from chests and monsters. |
+| ![extrapockets1] | **[Extra Pockets]** | You can hold 95 more weight. |
+| ![voiddmg1] | **[Azoth Attuned]** | When you gain Azoth gain 4.8% more. |
 
 <!-- Bags -->
 [Coarse Leather Adventurer's Satchel]: https://nwdb.info/db/item/bagat2
@@ -44,3 +44,7 @@
 [bagat3]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/bags/bagat3.png
 [bagat4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/bags/bagat4.png
 [bagat5]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/bags/bagat5.png
+
+[lucky1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/perks/lucky1.png
+[extrapockets1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/perks/extrapockets1.png
+[voiddmg1]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/perks/voiddmg1.png
