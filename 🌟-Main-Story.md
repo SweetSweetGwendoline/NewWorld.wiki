@@ -25,6 +25,7 @@
 | [The Ritual] | Windsward | Go to [The altar within Amrine Temple](https://mapgenie.io/new-world/maps/aeternum?locationIds=97588) |
 | [Trial of the Gladiator] | Cutlass Keys<br/>Monarch's Bluffs | Level `24` + 1000 Reputation<br/>Talk to [Winifred Silas](https://nwdb.info/db/npc/1007_commander)<br/> Kill [Captain Hamidou](https://mapgenie.io/new-world/maps/aeternum?locationIds=113932) |
 | | Monarch's Bluffs | This is a good time to do [Deadman's Cove](https://mapgenie.io/new-world/maps/aeternum?locationIds=114080) elite area |
+| [Allies for the New Order] | Brightwood | |
 
 [The Old Man Who Cried Corruption]: https://nwdb.info/db/quest/0904_0901_thehermitfl
 [The Corruption "Expert"]: https://nwdb.info/db/quest/0404_0499_thehermitef
@@ -50,6 +51,7 @@
 [Chain of Command]: https://nwdb.info/db/quest/9903_0025_chainofcommand
 [Covenant Commitment]: https://nwdb.info/db/quest/9903_0026_heartsandsouls
 [The Syndicate's Support]: https://nwdb.info/db/quest/9901_0027_thesyndicatesupport
+[Allies for the New Order]: https://nwdb.info/db/quest/9901_0023_agreatmovement
 
 [Researcher's Request]: https://nwdb.info/db/quest/0410_0406_topofarcturus
 [Reclaiming What Was Lost]: https://nwdb.info/db/quest/0410_0408_reclaiming
