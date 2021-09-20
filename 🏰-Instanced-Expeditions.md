@@ -1,6 +1,6 @@
 | Icon | Level | Expedition | Key | Quests |
 |:---:|:---:|:---:|:---:|:---|
-| ![expedition_amrine] | `25` | [Amrine Excavation] | **[Amrine Tuning Orb]** | [Bones For Barkimedes (Expedition)]<br/>[Foreman's Ledger (Expedition)]<br/>[Seeing Clearly (Expedition)]<br/>[Bones For Barkimedes (Expedition) *] |
+| ![expedition_amrine] | `25` | [Amrine Excavation] | **[Amrine Tuning Orb]** | [Destiny Unearthed]<br/>[Bones For Barkimedes (Expedition)]<br/>[Foreman's Ledger (Expedition)]<br/>[Seeing Clearly (Expedition)]<br/>[Bones For Barkimedes (Expedition) *] |
 | ![expedition_obelisk] | `35` | [Starstone Barrows] | **[Starstone Tuning Orb]** | [Reaper's Locus (Expedition)]<br/>[Starstone of Shattering (Expedition)]<br/>[More Bones for Barkimedes (Expedition) *] |
 | ![expedition_depths] | `45` | [The Depths] | **[Depths Tuning Orb]** | [Archdeacon Azamela (Expedition)]<br/>[Meat For Nekumanesh (Expedition) *] |
 | ![expedition_shipyard] | `55` | [Dynasty Shipyard] | **[Dynasty Tuning Orb]** | [End of Her Reign (Expedition)]<br/>[Justice For The Dynasty (Expedition) *] |
@@ -33,6 +33,7 @@
 [expedition_lazarus]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/expeditions/expedition_lazarus.png
 
 <!-- Quests -->
+[Destiny Unearthed]: https://nwdb.info/db/quest/9901_0021_destinyunearthed
 [Bones For Barkimedes (Expedition)]: https://nwdb.info/db/quest/0699_0103_BarkimedesPup
 [Foreman's Ledger (Expedition)]: https://nwdb.info/db/quest/0411_0413_amrine
 [Seeing Clearly (Expedition)]: https://nwdb.info/db/quest/0611_0102_seeingclearly
