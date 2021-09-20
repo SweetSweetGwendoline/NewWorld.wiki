@@ -8,10 +8,10 @@
 | Image| Item | Engineering | Level | Gather Speed |
 |---|:---:|:---:|:---:|:---:|
 | ![1hsicklet1] | **[Flint Harvesting Sickle (T1)]** | `Engineering 0`<br/>`Workshop T1` | `0` | 100% |
-| ![1hsicklet2] | **[Iron Harvesting Sickle (T2)]** | `Engineering 0`<br/>`Workshop T2` | `5`-`19` | 225% |
-| ![1hsicklet3] | **[Steel Harvesting Sickle (T3)]** | `Engineering 50`<br/>`Workshop T3` | `20`-`39` | 350% |
-| ![1hsicklet4] | **[Starmetal Harvesting Sickle (T4)]** | `Engineering 100`<br/>`Workshop T4` | `40`-`59` | 550% |
-| ![1hsicklet5] | **[Orichalcum Harvesting Sickle (T5)]** | `Engineering 150`<br/>`Workshop T5` | `60` | 850% |
+| ![1hsicklet2] | **[Iron Harvesting Sickle (T2)]** | `Engineering 0`<br/>`Workshop T2` | `3`-`19` | 225% |
+| ![1hsicklet3] | **[Steel Harvesting Sickle (T3)]** | `Engineering 50`<br/>`Workshop T3` | `16`-`39` | 350% |
+| ![1hsicklet4] | **[Starmetal Harvesting Sickle (T4)]** | `Engineering 100`<br/>`Workshop T4` | `31`-`59` | 550% |
+| ![1hsicklet5] | **[Orichalcum Harvesting Sickle (T5)]** | `Engineering 150`<br/>`Workshop T5` | `49`-`60` | 850% |
 
 <!--
 ## 🏆 Harvesting Gathering Trophy
