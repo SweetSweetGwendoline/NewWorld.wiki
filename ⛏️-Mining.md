@@ -8,10 +8,10 @@
 | Image| Item | Engineering | Level | Gather Speed |
 |---|:---:|:---:|:---:|:---:|
 | ![1hpickt1] | **[Flint Mining Pick (T1)]** | `Engineering 0`<br/>`Workshop T1` | `0` | 100% |
-| ![2hpickt2] | **[Iron Mining Pickaxe (T2)]** | `Engineering 0`<br/>`Workshop T2` | `5`-`19` | 225% |
-| ![2hpickt3] | **[Steel Mining Pickaxe (T3)]** | `Engineering 50`<br/>`Workshop T3` | `20`-`39` | 350% |
-| ![2hpickt4] | **[Starmetal Mining Pickaxe (T4)]** | `Engineering 100`<br/>`Workshop T4` | `40`-`59` | 550% |
-| ![2hpickt5] | **[Orichalcum Mining Pickaxe (T5)]** | `Engineering 150`<br/>`Workshop T5` | `60` | 850% |
+| ![2hpickt2] | **[Iron Mining Pickaxe (T2)]** | `Engineering 0`<br/>`Workshop T2` | `3`-`19` | 125 - 225% |
+| ![2hpickt3] | **[Steel Mining Pickaxe (T3)]** | `Engineering 50`<br/>`Workshop T3` | `16`-`39` | 240 - 350% |
+| ![2hpickt4] | **[Starmetal Mining Pickaxe (T4)]** | `Engineering 100`<br/>`Workshop T4` | `31`-`59` | 380 - 550% |
+| ![2hpickt5] | **[Orichalcum Mining Pickaxe (T5)]** | `Engineering 150`<br/>`Workshop T5` | `49`-`60` | 558 - 850% |
 
 <!--
 ## 🏆 Mining Gathering Trophy
