@@ -8,10 +8,10 @@
 | Image| Item | Engineering | Level | Gather Speed |
 |---|:---:|:---:|:---:|:---:|
 | ![1hskinningknifet1] | **[Flint Skinning Knife (T1)]** | `Engineering 0`<br/>`Workshop T1` | `0` | 100% |
-| ![1hskinningknifet2] | **[Iron Skinning Knife (T2)]** | `Engineering 0`<br/>`Workshop T2` | `5`-`19` | 225% |
-| ![1hskinningknifet3] | **[Steel Skinning Knife (T3)]** | `Engineering 50`<br/>`Workshop T3` | `20`-`39` | 350% |
-| ![1hskinningknifet4] | **[Starmetal Skinning Knife (T4)]** | `Engineering 100`<br/>`Workshop T4` | `40`-`59` | 550% |
-| ![1hskinningknifet5] | **[Orichalcum Skinning Knife (T5)]** | `Engineering 150`<br/>`Workshop T5` | `60` | 850% |
+| ![1hskinningknifet2] | **[Iron Skinning Knife (T2)]** | `Engineering 0`<br/>`Workshop T2` | `3`-`19` | 125 - 225% |
+| ![1hskinningknifet3] | **[Steel Skinning Knife (T3)]** | `Engineering 50`<br/>`Workshop T3` | `16`-`39` | 240 - 350% |
+| ![1hskinningknifet4] | **[Starmetal Skinning Knife (T4)]** | `Engineering 100`<br/>`Workshop T4` | `31`-`59` | 380 - 550% |
+| ![1hskinningknifet5] | **[Orichalcum Skinning Knife (T5)]** | `Engineering 150`<br/>`Workshop T5` | `49`-`60` | 558 - 850% |
 
 <!--
 ## 🏆 Skinning Gathering Trophy
