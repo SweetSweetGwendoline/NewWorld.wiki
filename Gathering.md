@@ -9,3 +9,6 @@
 
 ## 🔪 Skinning
 ![Skinning](https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/cheatsheets/skinning_cheatsheet.png)
+
+## 🎣 Fishing
+![Fishing](https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/cheatsheets/fishing_cheatsheet.png)
