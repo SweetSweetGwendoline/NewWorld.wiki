@@ -4,6 +4,7 @@
     <ul>
       <li><a href="../wiki/%F0%9F%8E%93-Level-Rewards">🎓 Level Rewards</a></li>
       <li><a href="../wiki/%F0%9F%9B%A1%EF%B8%8F-Item-Affixes">🛡️ Item Affixes</a></li>
+      <li><a href="../wiki/%F0%9F%90%BB-Monster-Level">🐻 Monster Level</a></li>
     </ul>
   </li>
 
