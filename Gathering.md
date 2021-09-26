@@ -12,3 +12,5 @@
 
 ## 🎣 Fishing
 ![Fishing](https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/cheatsheets/fishing_cheatsheet.png)
+
+> by [Matsume1](https://www.reddit.com/r/newworldgame/comments/prcvrn/updated_new_world_gathering_infographics/)
