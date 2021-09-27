@@ -6,7 +6,7 @@
 | ![foodstrintt4] | **[Pesto-stuffed Turkey Breast]** | 18 | | | 12 | |
 | ![foodstrfoct4] | **[Fish and Chips]** | 18 | | | | 12 |
 | **Image** | **Constitution Food** | **[CON]** | **[STR]** | **[DEX]** | **[INT]** | **[FOC]** |
-| ![fooddcon4] | **[Stuffed Calamari]** | **30** | | | | |
+| ![fooddcont4] | **[Stuffed Calamari]** | **30** | | | | |
 | ![foodconstrt4] | **[Grilled Wolf Loin with Seasoned Squash]** | 18 | 12 | | | |
 | ![foodcondext4] | **[Blueberry Glazed Ham Hock with..]** | 18 | | 12 | | |
 | ![foodconintt4] | **[Turkey and Stuffing with Mushroom Gravy]** | 18 | | | 12 | |
