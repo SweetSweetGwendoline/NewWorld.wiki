@@ -6,7 +6,7 @@
 | ![foodstrintt2] | **[Roasted Carrots with Dill]** | 6 | | | 4 | |
 | ![foodstrfoct2] | **[Fruit Salad]** | 6 | | | | 4 |
 | **Image** | **Constitution Food** | **[CON]** | **[STR]** | **[DEX]** | **[INT]** | **[FOC]** |
-| ![fooddext2] | **[Tarragon Poultry Sliders]** | **10** | | | | |
+| ![foodcont2] | **[Tarragon Poultry Sliders]** | **10** | | | | |
 | ![foodconstrt2] | **[Seared Venison Steak]** | 6 | 4 | | | |
 | ![foodcondext2] | **[Spiced Melon Pie]** | 6 | | 4 | | |
 | ![foodconintt2] | **[Butter Poached Game]** | 6 | | | 4 | |
