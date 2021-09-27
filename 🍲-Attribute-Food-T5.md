@@ -6,7 +6,7 @@
 | ![foodstrintt5] | **[Spaghetti Bolognese]** | 24 | | | 16 | |
 | ![foodstrfoct5] | **[Honey Roasted Ham]** | 24 | | | | 16 |
 | **Image** | **Constitution Food** | **[CON]** | **[STR]** | **[DEX]** | **[INT]** | **[FOC]** |
-| ![fooddext5] | **[Roasted Rabbit with Seasoned Vegetables]** | **40** | | | | |
+| ![foodcont5] | **[Roasted Rabbit with Seasoned Vegetables]** | **40** | | | | |
 | ![foodconstrt5] | **[Turkey Thigh with Pan Gravy and..]** | 24 | 16 | | | |
 | ![foodcondext5] | **[Blackened Ray-Finned Barb with..]** | 24 | | 16 | | |
 | ![foodconintt5] | **[Pork Belly Fried Rice]** | 24 | | | 16 | |
