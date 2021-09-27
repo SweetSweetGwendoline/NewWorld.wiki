@@ -6,7 +6,7 @@
 | ![foodstrintt3] | **[Stuffed Squash]** | 12 | | | 8 | |
 | ![foodstrfoct3] | **[Blueberry Pie]** | 12 | | | | 8 |
 | **Image** | **Constitution Food** | **[CON]** | **[STR]** | **[DEX]** | **[INT]** | **[FOC]** |
-| ![fooddext3] | **[Game Meat with Citrus Glaze]** | **20** | | | | |
+| ![foodcont3] | **[Game Meat with Citrus Glaze]** | **20** | | | | |
 | ![foodconstrt3] | **[Coconut Crusted Fish Filet]** | 12 | 8 | | | |
 | ![foodcondext3] | **[Ravioli with Brown Butter and Sage]** | 12 | | 8 | | |
 | ![foodconintt3] | **[Pork Chops with Pan Gravy]** | 12 | | | 8 | |
