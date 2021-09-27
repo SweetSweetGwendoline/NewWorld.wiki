@@ -8,7 +8,7 @@
 | **Image** | **Constitution Food** | **[CON]** | **[STR]** | **[DEX]** | **[INT]** | **[FOC]** |
 | ![fooddext4] | **[Stuffed Calamari]** | **30** | | | | |
 | ![foodconstrt4] | **[Grilled Wolf Loin with Seasoned Squash]** | 18 | 12 | | | |
-| ![foodcondext4] | **[Blueberry Glazed Ham Hock with Steamed Vegetables]** | 18 | | 12 | | |
+| ![foodcondext4] | **[Blueberry Glazed Ham Hock with..]** | 18 | | 12 | | |
 | ![foodconintt4] | **[Turkey and Stuffing with Mushroom Gravy]** | 18 | | | 12 | |
 | ![foodconfoct4] | **[Wolf Loin Meat Pies]** | 18 | | | | 12 |
 | **Image** | **Dexterity Food** | **[DEX]** | **[STR]** | **[CON]** | **[INT]** | **[FOC]** |
@@ -53,7 +53,7 @@
 [foodcont4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodcont4.png
 [Grilled Wolf Loin with Seasoned Squash]: https://nwdb.info/db/item/foodconstrt4
 [foodconstrt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodconstrt4.png
-[Blueberry Glazed Ham Hock with Steamed Vegetables]: https://nwdb.info/db/item/foodcondext4
+[Blueberry Glazed Ham Hock with..]: https://nwdb.info/db/item/foodcondext4
 [foodcondext4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodcondext4.png
 [Turkey and Stuffing with Mushroom Gravy]: https://nwdb.info/db/item/foodconintt4
 [foodconintt4]: https://github.com/SweetSweetGwendoline/NewWorld/blob/main/img/food/foodconintt4.png
