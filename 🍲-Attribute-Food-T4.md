@@ -1,34 +1,34 @@
 | Image | Strength Food | [STR] | [CON] | [DEX] | [INT] | [FOC] |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ![foodstrt4] | **[Clam Chowder]** | **30** | | | | |
-| ![foodstrdext4] | **[Bear Flank Pinwheels]** | 112 | 12 | | | |
-| ![foodstrcont4] | **[Venison Roast]** | 112 | | 12 | | |
-| ![foodstrintt4] | **[Pesto-stuffed Turkey Breast]** | 112 | | | 12 | |
-| ![foodstrfoct4] | **[Fish and Chips]** | 112 | | | | 12 |
+| ![foodstrdext4] | **[Bear Flank Pinwheels]** | 18 | 12 | | | |
+| ![foodstrcont4] | **[Venison Roast]** | 18 | | 12 | | |
+| ![foodstrintt4] | **[Pesto-stuffed Turkey Breast]** | 18 | | | 12 | |
+| ![foodstrfoct4] | **[Fish and Chips]** | 18 | | | | 12 |
 | **Image** | **Constitution Food** | **[CON]** | **[STR]** | **[DEX]** | **[INT]** | **[FOC]** |
 | ![fooddext4] | **[Stuffed Calamari]** | **30** | | | | |
-| ![foodconstrt4] | **[Grilled Wolf Loin with Seasoned Squash]** | 112 | 12 | | | |
-| ![foodcondext4] | **[Blueberry Glazed Ham Hock with Steamed Vegetables]** | 112 | | 12 | | |
-| ![foodconintt4] | **[Turkey and Stuffing with Mushroom Gravy]** | 112 | | | 12 | |
-| ![foodconfoct4] | **[Wolf Loin Meat Pies]** | 112 | | | | 12 |
+| ![foodconstrt4] | **[Grilled Wolf Loin with Seasoned Squash]** | 18 | 12 | | | |
+| ![foodcondext4] | **[Blueberry Glazed Ham Hock with Steamed Vegetables]** | 18 | | 12 | | |
+| ![foodconintt4] | **[Turkey and Stuffing with Mushroom Gravy]** | 18 | | | 12 | |
+| ![foodconfoct4] | **[Wolf Loin Meat Pies]** | 18 | | | | 12 |
 | **Image** | **Dexterity Food** | **[DEX]** | **[STR]** | **[CON]** | **[INT]** | **[FOC]** |
 | ![fooddext4] | **[Seafood Bisque]** | **30** | | | | |
-| ![fooddexstrt4] | **[French Toast]** | 112 | 12 | | | |
-| ![fooddexcont4] | **[Filet with Mint and Cracked Barley]** | 112 | | 12 | | |
-| ![fooddexintt4] | **[Roasted Wolf Loin]** | 112 | | | 12 | |
-| ![fooddexfoct4] | **[Paella]** | 112 | | | | 12 |
+| ![fooddexstrt4] | **[French Toast]** | 18 | 12 | | | |
+| ![fooddexcont4] | **[Filet with Mint and Cracked Barley]** | 18 | | 12 | | |
+| ![fooddexintt4] | **[Roasted Wolf Loin]** | 18 | | | 12 | |
+| ![fooddexfoct4] | **[Paella]** | 18 | | | | 12 |
 | **Image** | **Intelligence Food** | **[INT]** | **[STR]** | **[CON]** | **[DEX]**| **[FOC]** |
 | ![foodintt4] | **[Calamari and Tomato Stew]** | **30** | | | | |
-| ![foodintstrt4] | **[Venison Tenderloin with Herb Butter]** | 112 | 12 | | | |
-| ![foodintcont4] | **[Turkey Breast with Cranberry Glaze]** | 112 | | 12 | | |
-| ![foodintdext4] | **[Braised Wolf Loin]** | 112 | | | 12 | |
-| ![foodintfoct4] | **[Salted Ham with Apple Butter]** | 112 | | | | 12 |
+| ![foodintstrt4] | **[Venison Tenderloin with Herb Butter]** | 18 | 12 | | | |
+| ![foodintcont4] | **[Turkey Breast with Cranberry Glaze]** | 18 | | 12 | | |
+| ![foodintdext4] | **[Braised Wolf Loin]** | 18 | | | 12 | |
+| ![foodintfoct4] | **[Salted Ham with Apple Butter]** | 18 | | | | 12 |
 | **Image** | **Focus Food** | **[FOC]** | **[STR]** | **[CON]** | **[DEX]** | **[INT]** |
 | ![foodfoct4] | **[Turkey Pot Pie]** | **30** | | | | |
-| ![foodfocstrt4] | **[Caviar Crostini]** | 112 | 12 | | | |
-| ![foodfoccont4] | **[Orange Thyme Turkey Breast]** | 112 | | 12 | | |
-| ![foodfocdext4] | **[Berry Glazed Roasted Ham]** | 112 | | | 12 | |
-| ![foodfocintt4] | **[Cordon Bleu]** | 112 | | | | 12 |
+| ![foodfocstrt4] | **[Caviar Crostini]** | 18 | 12 | | | |
+| ![foodfoccont4] | **[Orange Thyme Turkey Breast]** | 18 | | 12 | | |
+| ![foodfocdext4] | **[Berry Glazed Roasted Ham]** | 18 | | | 12 | |
+| ![foodfocintt4] | **[Cordon Bleu]** | 18 | | | | 12 |
 
 [STR]: https://nwdb.info/db/perk/perkid_stat_armorsoldier
 [CON]: https://nwdb.info/db/perk/perkid_stat_armorsentry
